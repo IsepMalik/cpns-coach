@@ -101,6 +101,23 @@
         "summary": "40 Pedagogik • 60 Mapel IPA (100 soal)",
         "durationMin": 90
       }
+    },
+    {
+      "id": "paket-apl-01",
+      "title": "Paket APL 01 (SMKN 7) — Full SKD & SKB Analisis Pengujian Lab",
+      "description": "Paket lengkap mandiri khusus Guru Analisis Pengujian Laboratorium (APL) SMKN 7 Bandung: SKD 110 soal baru (30 TWK, 35 TIU, 45 TKP) dan SKB 100 soal (40 Pedagogik SMK APL + 60 Profesional APL termasuk ISO/IEC 17025:2017).",
+      "skd": {
+        "id": "paket-apl-01-skd",
+        "file": "data/paket-apl-01-skd.json",
+        "summary": "30 TWK • 35 TIU • 45 TKP (110 soal)",
+        "durationMin": 100
+      },
+      "skb": {
+        "id": "paket-apl-01-skb",
+        "file": "data/paket-apl-01-skb.json",
+        "summary": "40 Pedagogik SMK • 60 APL + ISO 17025 (100 soal)",
+        "durationMin": 90
+      }
     }
   ]
 }

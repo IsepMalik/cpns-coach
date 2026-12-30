@@ -1,0 +1,3210 @@
+{
+  "id": "paket-apl-01-skb",
+  "type": "SKB",
+  "title": "Paket APL 01 (SMKN 7) — SKB Analisis Pengujian Laboratorium (100 Soal)",
+  "description": "Simulasi SKB khusus Guru Analisis Pengujian Laboratorium (APL) SMKN 7 Bandung: 40 Pedagogik SMK APL & 60 Profesional APL (Titrimetri, Gravimetri, Instrumen, Stoikiometri, ISO/IEC 17025:2017, Proksimat, Mikrobiologi) lengkap dengan pembahasan mendetail.",
+  "durationMin": 90,
+  "passing": {},
+  "questions": [
+    {
+      "id": 1,
+      "category": "PEDAGOGIK",
+      "topic": "Teori Belajar & Praktikum",
+      "text": "Dalam teori belajar Ausubel, guru APL menampilkan peta konsep alur titrasi asam-basa sebelum siswa masuk laboratorium. Strategi ini bertujuan membentuk...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hafalan mekanis rumus saja."
+        },
+        {
+          "key": "B",
+          "text": "Belajar bermakna dengan mengaitkan konsep baru ke pengetahuan awal stoikiometri siswa."
+        },
+        {
+          "key": "C",
+          "text": "Ketergantungan penuh pada instruksi lisan."
+        },
+        {
+          "key": "D",
+          "text": "Suasana kelas yang kaku dan pasif."
+        },
+        {
+          "key": "E",
+          "text": "Eliminasi peran praktikum nyata."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Advance organizer ala Ausubel menjembatani prasyarat (mol, molaritas, pH) dengan prosedur analisis titrimetri.",
+      "trick": "Ausubel = meaningful learning + advance organizer.",
+      "trap": "Bukan sekadar menghafal langkah tanpa memahami prinsip reaksi."
+    },
+    {
+      "id": 2,
+      "category": "PEDAGOGIK",
+      "topic": "Teori Belajar & Praktikum",
+      "text": "Saat melatih siswa melakukan pengenceran menggunakan pipet volume dan labu ukur, guru mula-mula mendemonstrasikan lalu membimbing langsung dan perlahan melepas siswa bekerja mandiri. Prinsip Vygotsky ini disebut...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pengondisian klasik"
+        },
+        {
+          "key": "B",
+          "text": "Scaffolding dalam ZPD"
+        },
+        {
+          "key": "C",
+          "text": "Reinforcement negatif"
+        },
+        {
+          "key": "D",
+          "text": "Trial and error murni"
+        },
+        {
+          "key": "E",
+          "text": "Hafalan bertingkat"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Scaffolding adalah bantuan bertahap yang dikurangi seiring meningkatnya keterampilan psikomotor siswa.",
+      "trick": "Bantu bertahap → lepas mandiri = scaffolding.",
+      "trap": "Jangan mengerjakan praktikum menggantikan siswa."
+    },
+    {
+      "id": 3,
+      "category": "PEDAGOGIK",
+      "topic": "Teori Belajar & Praktikum",
+      "text": "Menurut teori Bandura, cara paling efektif menanamkan budaya K3 dan ketelitian menimbang di neraca analitik pada siswa kelas X APL adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hanya menempel poster aturan tanpa praktik."
+        },
+        {
+          "key": "B",
+          "text": "Keteladanan dan demonstrasi konsisten (modeling) dari guru/laboran setiap kali berada di laboratorium."
+        },
+        {
+          "key": "C",
+          "text": "Memberikan hafalan pasal tanpa pengamatan."
+        },
+        {
+          "key": "D",
+          "text": "Mengancam dengan sanksi berat di hari pertama saja."
+        },
+        {
+          "key": "E",
+          "text": "Menyuruh siswa mencari video acak tanpa panduan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Siswa meniru perilaku kerja aman yang mereka lihat langsung dari figur panutan.",
+      "trick": "Bandura = modeling/keteladanan.",
+      "trap": "Guru yang lupa memakai goggles merusak disiplin K3 kelas."
+    },
+    {
+      "id": 4,
+      "category": "PEDAGOGIK",
+      "topic": "Teori Belajar & Praktikum",
+      "text": "Menurut Piaget, peserta didik SMK (usia 15–18 tahun) idealnya sudah mampu berpikir hipotetis-deduktif dalam merancang analisis kimia karena berada pada tahap...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sensorimotor"
+        },
+        {
+          "key": "B",
+          "text": "Praoperasional"
+        },
+        {
+          "key": "C",
+          "text": "Operasional konkret"
+        },
+        {
+          "key": "D",
+          "text": "Operasional formal"
+        },
+        {
+          "key": "E",
+          "text": "Refleks awal"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Operasional formal memungkinkan penalaran abstrak, pengontrolan variabel, dan perhitungan stoikiometri kompleks.",
+      "trick": "SMP–SMK = operasional formal.",
+      "trap": "Tetap bantu dengan visualisasi/data nyata bagi siswa yang masih bertransisi."
+    },
+    {
+      "id": 5,
+      "category": "PEDAGOGIK",
+      "topic": "Teori Belajar & Praktikum",
+      "text": "Guru APL meminta siswa membandingkan warna titik akhir titrasi dengan grafik kurva pH sebelum menurunkan rumus titik ekuivalen. Ini mengikuti tahapan Bruner...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Enaktif → Ikonik → Simbolik"
+        },
+        {
+          "key": "B",
+          "text": "Simbolik → Enaktif → Ikonik"
+        },
+        {
+          "key": "C",
+          "text": "Ikonik → Praoperasional → Verbal"
+        },
+        {
+          "key": "D",
+          "text": "Abstrak → Konkret → Acak"
+        },
+        {
+          "key": "E",
+          "text": "Hafalan → Ujian → Praktik"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pengamatan nyata (enaktif), grafik/visual (ikonik), lalu persamaan matematis (simbolik).",
+      "trick": "EIS = Enaktif – Ikonik – Simbolik.",
+      "trap": "Urutan ini mencegah rumus terasa 'tiba-tiba muncul'."
+    },
+    {
+      "id": 6,
+      "category": "PEDAGOGIK",
+      "topic": "Diferensiasi APL",
+      "text": "Pada praktikum penentuan kadar asam asetat dalam cuka dagang, guru menyiapkan lembar kerja bertingkat: panduan rinci untuk kelompok awal dan tantangan perancangan ulang pengenceran untuk kelompok mahir. Ini adalah diferensiasi...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Produk"
+        },
+        {
+          "key": "B",
+          "text": "Proses / scaffolding berbasis kesiapan"
+        },
+        {
+          "key": "C",
+          "text": "Nilai rapor"
+        },
+        {
+          "key": "D",
+          "text": "Disiplin"
+        },
+        {
+          "key": "E",
+          "text": "Absensi"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Menyesuaikan tingkat bantuan selama proses praktikum termasuk diferensiasi proses.",
+      "trick": "Panduan bertahap berbeda = diferensiasi proses.",
+      "trap": "Tujuan esensial ketepatan kadar tetap sama."
+    },
+    {
+      "id": 7,
+      "category": "PEDAGOGIK",
+      "topic": "Diferensiasi APL",
+      "text": "Membiarkan siswa menyajikan hasil proyek uji kualitas air sungai dalam bentuk laporan teknis, poster ilmiah, atau video presentasi laboratorium merupakan diferensiasi...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Konten"
+        },
+        {
+          "key": "B",
+          "text": "Proses"
+        },
+        {
+          "key": "C",
+          "text": "Produk"
+        },
+        {
+          "key": "D",
+          "text": "Lingkungan fisik"
+        },
+        {
+          "key": "E",
+          "text": "Jadwal PKL"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Variasi bentuk karya akhir hasil belajar disebut diferensiasi produk.",
+      "trick": "Bentuk karya akhir berbeda = produk.",
+      "trap": "Kriteria keabsahan data dan analisis wajib tetap seragam."
+    },
+    {
+      "id": 8,
+      "category": "PEDAGOGIK",
+      "topic": "Diferensiasi APL",
+      "text": "Pemetaan kemampuan awal siswa terkait konversi satuan (mg/L, ppm, %, molaritas) sebelum mengajar analisis spektrofotometri disebut...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Asesmen sumatif akhir"
+        },
+        {
+          "key": "B",
+          "text": "Asesmen diagnostik kognitif"
+        },
+        {
+          "key": "C",
+          "text": "Uji kompetensi keahlian"
+        },
+        {
+          "key": "D",
+          "text": "Penilaian sikap"
+        },
+        {
+          "key": "E",
+          "text": "Penilaian sejawat"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Diagnostik kognitif memetakan prasyarat numerasi kimia agar tidak menghambat praktikum instrumen.",
+      "trick": "Cek prasyarat di awal = diagnostik kognitif.",
+      "trap": "Hasilnya dipakai untuk pengelompokan dan remedial awal."
+    },
+    {
+      "id": 9,
+      "category": "PEDAGOGIK",
+      "topic": "Deep Learning APL",
+      "text": "Dimensi 'meaningful learning' dalam deep learning pada program APL paling nyata terlihat ketika siswa...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyalin SOP dari papan tulis tanpa pernah menyentuh alat."
+        },
+        {
+          "key": "B",
+          "text": "Menganalisis sampel air minum atau produk pangan lokal nyata lalu membandingkan hasilnya dengan baku mutu SNI."
+        },
+        {
+          "key": "C",
+          "text": "Menghafal daftar massa atom tanpa konteks."
+        },
+        {
+          "key": "D",
+          "text": "Mendengarkan ceramah satu jam penuh."
+        },
+        {
+          "key": "E",
+          "text": "Menebak angka perhitungan tanpa menimbang."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Mengaitkan pengujian lab dengan standar mutu nyata (SNI/BPOM) membuat belajar sangat bermakna.",
+      "trick": "Sampel nyata + standar mutu = meaningful.",
+      "trap": "Meningkatkan rasa tanggung jawab sebagai calon analis QC."
+    },
+    {
+      "id": 10,
+      "category": "PEDAGOGIK",
+      "topic": "Deep Learning APL",
+      "text": "Meluangkan 5 menit di akhir praktikum agar siswa menuliskan sumber galat (error) yang terjadi dan cara memperbaikinya melatih dimensi...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hafalan mekanis"
+        },
+        {
+          "key": "B",
+          "text": "Berkesadaran (mindful) dan metakognisi ilmiah"
+        },
+        {
+          "key": "C",
+          "text": "Kompetisi tidak sehat"
+        },
+        {
+          "key": "D",
+          "text": "Pasivitas siswa"
+        },
+        {
+          "key": "E",
+          "text": "Administrasi semata"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Refleksi galat eksperimen mengasah ketelitian profesional analis laboratorium.",
+      "trick": "Refleksi galat = mindful & metakognisi.",
+      "trap": "Esensial dalam budaya kerja QC."
+    },
+    {
+      "id": 11,
+      "category": "PEDAGOGIK",
+      "topic": "Kurikulum SMK Fase E-F",
+      "text": "Pada Kurikulum Merdeka SMK, mata pelajaran Dasar-dasar Program Keahlian Kimia Analisis berada di kelas X, yaitu...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fase C"
+        },
+        {
+          "key": "B",
+          "text": "Fase D"
+        },
+        {
+          "key": "C",
+          "text": "Fase E"
+        },
+        {
+          "key": "D",
+          "text": "Fase F"
+        },
+        {
+          "key": "E",
+          "text": "Fase A"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kelas X SMK = Fase E; kelas XI dan XII SMK = Fase F (konsentrasi keahlian APL).",
+      "trick": "SMK X = Fase E | SMK XI–XII = Fase F.",
+      "trap": "SMP adalah Fase D."
+    },
+    {
+      "id": 12,
+      "category": "PEDAGOGIK",
+      "topic": "Kurikulum SMK Fase E-F",
+      "text": "Alur penyusunan perangkat ajar yang benar pada Kurikulum Merdeka SMK adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Modul Ajar → ATP → TP → CP"
+        },
+        {
+          "key": "B",
+          "text": "CP → TP → ATP → Modul Ajar"
+        },
+        {
+          "key": "C",
+          "text": "Nilai Rapor → CP → ATP"
+        },
+        {
+          "key": "D",
+          "text": "UKK → CP → Soal Pilihan Ganda"
+        },
+        {
+          "key": "E",
+          "text": "Jadwal PKL → Hapus CP → Modul"
+        }
+      ],
+      "answer": "B",
+      "explanation": "CP ditetapkan pemerintah per fase lalu diturunkan menjadi TP, diurutkan menjadi ATP, dan dijabarkan dalam Modul Ajar.",
+      "trick": "CP → TP → ATP → Modul Ajar.",
+      "trap": "Pada SMK, ATP diselaraskan juga dengan kebutuhan DUDI."
+    },
+    {
+      "id": 13,
+      "category": "PEDAGOGIK",
+      "topic": "Teaching Factory & PKL",
+      "text": "Ciri utama penerapan model Teaching Factory (TeFa) pada program keahlian APL adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pembelajaran hanya berisi teori di ruang kelas tanpa standar mutu."
+        },
+        {
+          "key": "B",
+          "text": "Praktik pengujian dirancang menyerupai alur kerja industri/lab uji sesungguhnya dengan standar kualitas, waktu, dan layanan nyata."
+        },
+        {
+          "key": "C",
+          "text": "Siswa hanya mencuci alat gelas sepanjang semester."
+        },
+        {
+          "key": "D",
+          "text": "Menghapus keterlibatan dunia kerja/industri."
+        },
+        {
+          "key": "E",
+          "text": "Tidak memakai SOP pengujian."
+        }
+      ],
+      "answer": "B",
+      "explanation": "TeFa menyatukan pembelajaran dan budaya kerja industri untuk menyiapkan lulusan siap kerja.",
+      "trick": "TeFa = atmosfer, SOP, dan standar mutu industri nyata.",
+      "trap": "Bisa berupa layanan uji air/pangan atau produk kimia sesuai standar."
+    },
+    {
+      "id": 14,
+      "category": "PEDAGOGIK",
+      "topic": "Teaching Factory & PKL",
+      "text": "Salah satu bentuk penyelarasan (link and match) kurikulum APL dengan industri mitra yang paling tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengabaikan perkembangan instrumen laboratorium modern."
+        },
+        {
+          "key": "B",
+          "text": "Sinkronisasi ATP dengan SKKNI/kebutuhan industri, guru tamu praktisi QC, dan magang/upskilling guru di lab industri."
+        },
+        {
+          "key": "C",
+          "text": "Membeli alat tanpa melatih penggunaannya."
+        },
+        {
+          "key": "D",
+          "text": "Menghapus kegiatan PKL."
+        },
+        {
+          "key": "E",
+          "text": "Menggunakan SOP 30 tahun lalu tanpa evaluasi."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kemitraan aktif memastikan lulusan menguasai kompetensi aktual dunia kerja.",
+      "trick": "Link & Match = sinkron kurikulum + praktisi + upskilling + PKL.",
+      "trap": "Kunci keunggulan SMK."
+    },
+    {
+      "id": 15,
+      "category": "PEDAGOGIK",
+      "topic": "Teaching Factory & PKL",
+      "text": "Tujuan utama monitoring berkala guru pembimbing ke lokasi Praktik Kerja Lapangan (PKL) siswa APL adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sekadar berlibur ke pabrik mitra."
+        },
+        {
+          "key": "B",
+          "text": "Memastikan kesesuaian penugasan dengan kompetensi APL, keselamatan kerja (K3), perkembangan karakter, dan komunikasi dengan pembimbing industri."
+        },
+        {
+          "key": "C",
+          "text": "Mengambil sampel bahan kimia gratis."
+        },
+        {
+          "key": "D",
+          "text": "Menggantikan kerja teknisi pabrik."
+        },
+        {
+          "key": "E",
+          "text": "Memberi nilai akhir tanpa berdiskusi."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Monitoring menjamin pengalaman PKL bermakna, aman, dan selaras CP Fase F.",
+      "trick": "Cek kompetensi + K3 + progres + komunikasi DUDI.",
+      "trap": "Dokumentasikan dalam jurnal PKL."
+    },
+    {
+      "id": 16,
+      "category": "PEDAGOGIK",
+      "topic": "Teaching Factory & PKL",
+      "text": "Model Project-Based Learning (PjBL) di kelas XI APL sangat tepat diterapkan dengan contoh tugas...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyalin definisi spektrofotometer 5 kali."
+        },
+        {
+          "key": "B",
+          "text": "Proyek pengujian dan penyusunan laporan hasil uji mutu air minum isi ulang di sekitar sekolah sesuai standar baku mutu."
+        },
+        {
+          "key": "C",
+          "text": "Menghafal nomor atom 1–50."
+        },
+        {
+          "key": "D",
+          "text": "Membaca katalog alat tanpa diskusi."
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakan kuis benar-salah saja."
+        }
+      ],
+      "answer": "B",
+      "explanation": "PjBL menghasilkan produk nyata (laporan hasil uji/sertifikat analisis) dari masalah autentik.",
+      "trick": "PjBL = pertanyaan mendasar → proses uji → produk nyata.",
+      "trap": "Melatih tanggung jawab teknis dan komunikasi ilmiah."
+    },
+    {
+      "id": 17,
+      "category": "PEDAGOGIK",
+      "topic": "Teaching Factory & PKL",
+      "text": "Peran guru pada tahap pembimbingan analisis data dalam Problem-Based Learning (PBL) ketika siswa menghadapi hasil titrasi yang terlalu menyimpang adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Langsung mengganti data siswa dengan angka ideal."
+        },
+        {
+          "key": "B",
+          "text": "Mengajak siswa menelusuri kemungkinan sumber kesalahan (kalibrasi buret, gelembung udara, pembacaan meniskus, atau larutan baku)."
+        },
+        {
+          "key": "C",
+          "text": "Membiarkan siswa memalsukan data."
+        },
+        {
+          "key": "D",
+          "text": "Menghukum siswa tanpa penjelasan."
+        },
+        {
+          "key": "E",
+          "text": "Menghapus percobaan dari nilai."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Integritas data ilmiah wajib ditanamkan sejak di SMK; penyimpangan adalah bahan belajar troubleshooting.",
+      "trick": "Integritas lab = telusuri galat, jangan manipulasi data.",
+      "trap": "Skill kritis bagi analis QC di industri."
+    },
+    {
+      "id": 18,
+      "category": "PEDAGOGIK",
+      "topic": "Teaching Factory & PKL",
+      "text": "Penilaian akhir mata pelajaran PKL pada Kurikulum Merdeka SMK melibatkan kolaborasi antara...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Siswa saja."
+        },
+        {
+          "key": "B",
+          "text": "Pembimbing dunia kerja/industri dan guru pembimbing sekolah berdasarkan capaian kompetensi nyata."
+        },
+        {
+          "key": "C",
+          "text": "Petugas keamanan sekolah saja."
+        },
+        {
+          "key": "D",
+          "text": "Orang tua tanpa data kerja."
+        },
+        {
+          "key": "E",
+          "text": "Pengawas ujian nasional."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Asesmen PKL berbasis performa riil di tempat kerja yang dikonfirmasi kedua pembimbing.",
+      "trick": "Nilai PKL = kolaborasi DUDI + sekolah.",
+      "trap": "Mengacu pada lembar observasi kompetensi."
+    },
+    {
+      "id": 19,
+      "category": "PEDAGOGIK",
+      "topic": "Teaching Factory & PKL",
+      "text": "Dalam program penyelarasan industri, manfaat utama siswa mengikuti sertifikasi kompetensi skema Analis Kimia di LSP-P1 adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menambah tumpukan kertas saja."
+        },
+        {
+          "key": "B",
+          "text": "Memberikan pengakuan resmi kompetensi (sertifikat BNSP) yang relevan dengan kebutuhan rekrutmen industri."
+        },
+        {
+          "key": "C",
+          "text": "Membebaskan siswa dari belajar K3."
+        },
+        {
+          "key": "D",
+          "text": "Menghilangkan kewajiban ujian sekolah."
+        },
+        {
+          "key": "E",
+          "text": "Menggantikan ijazah SMP."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sertifikat kompetensi BNSP/LSP-P1 memvalidasi keahlian praktis sesuai SKKNI.",
+      "trick": "LSP-P1 = pengakuan kompetensi standar SKKNI/BNSP.",
+      "trap": "Dikeluarkan oleh asesor bersertifikat."
+    },
+    {
+      "id": 20,
+      "category": "PEDAGOGIK",
+      "topic": "Teaching Factory & PKL",
+      "text": "Jika mitra DUDI mengusulkan penambahan pelatihan penanganan instrumen HPLC dasar bagi siswa, sikap sekolah yang adaptif adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak karena tidak ada di buku lama."
+        },
+        {
+          "key": "B",
+          "text": "Mengkaji relevansi dengan CP, merancang penguatan materi/kunjungan industri atau virtual demo sesuai ketersediaan sarana."
+        },
+        {
+          "key": "C",
+          "text": "Menyuruh siswa membeli alat HPLC pribadi."
+        },
+        {
+          "key": "D",
+          "text": "Mengabaikan masukan industri."
+        },
+        {
+          "key": "E",
+          "text": "Menghentikan kerja sama PKL."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Keterbukaan pada teknologi industri terkini memperkuat daya serap lulusan.",
+      "trick": "Responsif + realistis terhadap sarana.",
+      "trap": "Bisa dijembatani lewat kunjungan lab atau simulasi."
+    },
+    {
+      "id": 21,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen UKK & LSP",
+      "text": "Instrumen asesmen paling autentik untuk menilai keterampilan siswa mengoperasikan pipet volumetrik dan membaca meniskus saat UKK adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Soal pilihan ganda 100 nomor."
+        },
+        {
+          "key": "B",
+          "text": "Daftar cek (checklist) observasi unjuk kerja langsung disertai rubrik ketelitian dan K3."
+        },
+        {
+          "key": "C",
+          "text": "Uraian sejarah ditemukannya kaca."
+        },
+        {
+          "key": "D",
+          "text": "Tes hafalan nama penemu."
+        },
+        {
+          "key": "E",
+          "text": "Survei hobi siswa."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Keterampilan praktik laboratorium dinilai langsung dari performa kerja nyata (observasi unjuk kerja).",
+      "trick": "Psikomotor lab = observasi unjuk kerja + rubrik.",
+      "trap": "Pilihan ganda hanya menguji pengetahuan teori."
+    },
+    {
+      "id": 22,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen UKK & LSP",
+      "text": "Keunggulan rubrik analitik dibanding penilaian holistik saat menilai laporan hasil pengujian laboratorium adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lebih cepat tanpa membaca isi."
+        },
+        {
+          "key": "B",
+          "text": "Memberi rincian skor dan umpan balik terpisah pada aspek preparasi, data mentah, perhitungan, ketelitian satuan, dan kesimpulan."
+        },
+        {
+          "key": "C",
+          "text": "Menghilangkan kriteria objektif."
+        },
+        {
+          "key": "D",
+          "text": "Semua siswa otomatis lulus."
+        },
+        {
+          "key": "E",
+          "text": "Hanya menilai warna sampul."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Rubrik analitik memandu siswa mengetahui tepat di bagian mana kekurangannya.",
+      "trick": "Analitik = rinci per indikator.",
+      "trap": "Mendukung transparansi penilaian kompetensi."
+    },
+    {
+      "id": 23,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen UKK & LSP",
+      "text": "Dalam konteks asesmen kompetensi berbasis LSP-P1, prinsip 'valid, reliabel, fleksibel, dan adil' menuntut asesor untuk...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi nilai tinggi kepada siswa favorit."
+        },
+        {
+          "key": "B",
+          "text": "Mengumpulkan bukti kompetensi sesuai skema (V), konsisten antarasesi (R), sesuai konteks (F), dan bebas bias (A)."
+        },
+        {
+          "key": "C",
+          "text": "Menguji di luar skema yang ditetapkan."
+        },
+        {
+          "key": "D",
+          "text": "Melarang siswa bertanya prosedur ujian."
+        },
+        {
+          "key": "E",
+          "text": "Mengabaikan kesiapan K3."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Keempat prinsip VATM/VRF-Adil adalah fondasi asesmen kompetensi terpercaya.",
+      "trick": "Valid – Reliabel – Fleksibel – Adil.",
+      "trap": "Wajib bebas konflik kepentingan."
+    },
+    {
+      "id": 24,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen UKK & LSP",
+      "text": "Keputusan hasil asesmen kompetensi di LSP-P1 menggunakan istilah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Juara 1 dan Juara 2"
+        },
+        {
+          "key": "B",
+          "text": "Kompeten (K) atau Belum Kompeten (BK)"
+        },
+        {
+          "key": "C",
+          "text": "A+ dan D-"
+        },
+        {
+          "key": "D",
+          "text": "Lulus Bersyarat Tanpa Bukti"
+        },
+        {
+          "key": "E",
+          "text": "Cukup Baik Saja"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Asesmen berbasis kompetensi (acuan patokan/SKKNI) menetapkan K atau BK berdasarkan bukti lengkap.",
+      "trick": "LSP = Kompeten (K) / Belum Kompeten (BK).",
+      "trap": "Bukan sistem peringkat norma."
+    },
+    {
+      "id": 25,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen UKK & LSP",
+      "text": "Validitas isi soal ujian teori APL dijaga dengan cara...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun kisi-kisi (blueprint) yang mencocokkan proporsi soal dengan tujuan pembelajaran dan cakupan materi."
+        },
+        {
+          "key": "B",
+          "text": "Membuat soal acak tanpa melihat silabus."
+        },
+        {
+          "key": "C",
+          "text": "Menggunakan kalimat ambigu agar sulit."
+        },
+        {
+          "key": "D",
+          "text": "Menghindari soal hitungan sama sekali."
+        },
+        {
+          "key": "E",
+          "text": "Memakai satu soal yang sama berulang-ulang."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kisi-kisi menjamin tes benar-benar mengukur kompetensi yang diajarkan.",
+      "trick": "Validitas isi = kisi-kisi selaras TP.",
+      "trap": "Esensial dalam evaluasi sumatif."
+    },
+    {
+      "id": 26,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen UKK & LSP",
+      "text": "Jika suatu tes memberikan skor yang konsisten ketika diujikan ulang pada kelompok yang sama dengan kondisi setara, tes tersebut memiliki...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Reliabilitas tinggi"
+        },
+        {
+          "key": "B",
+          "text": "Bias tinggi"
+        },
+        {
+          "key": "C",
+          "text": "Kesukaran nol"
+        },
+        {
+          "key": "D",
+          "text": "Validitas rendah pasti"
+        },
+        {
+          "key": "E",
+          "text": "Daya pembeda negatif"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Reliabilitas menggambarkan keajegan/konsistensi pengukuran.",
+      "trick": "Konsisten/ajeg = reliabel.",
+      "trap": "Validitas menggambarkan ketepatan sasaran ukur."
+    },
+    {
+      "id": 27,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen UKK & LSP",
+      "text": "Saat melakukan penilaian terhadap laporan praktikum siswa, 'assessment as learning' dapat diwujudkan melalui...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pengawasan ketat dari luar sekolah."
+        },
+        {
+          "key": "B",
+          "text": "Penilaian diri menggunakan ceklis sebelum laporan dikumpulkan sehingga siswa memeriksa kelengkapan data, satuan, dan kesimpulannya sendiri."
+        },
+        {
+          "key": "C",
+          "text": "Ujian akhir tertutup tanpa umpan balik."
+        },
+        {
+          "key": "D",
+          "text": "Pencatatan keterlambatan."
+        },
+        {
+          "key": "E",
+          "text": "Penetapan nilai tanpa komentar."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Self-assessment melatih kemandirian kontrol mutu pribadi (self-QC).",
+      "trick": "As learning = self/peer assessment reflektif.",
+      "trap": "Sangat cocok dengan profesi analis."
+    },
+    {
+      "id": 28,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen UKK & LSP",
+      "text": "Jika siswa menunjukkan nilai praktikum baik tetapi 15% siswa masih keliru dalam perhitungan normalitas dan pengenceran, langkah remedial terbaik adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengulang seluruh kelas selama satu bulan."
+        },
+        {
+          "key": "B",
+          "text": "Bimbingan kelompok kecil atau individu terfokus pada latihan perhitungan normalitas dan pengenceran."
+        },
+        {
+          "key": "C",
+          "text": "Langsung menaikkan nilai tanpa bimbingan."
+        },
+        {
+          "key": "D",
+          "text": "Menghukum menyalin rumus 100 kali."
+        },
+        {
+          "key": "E",
+          "text": "Menghapus materi normalitas dari rapor."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Jika <20% siswa belum tuntas, gunakan pendampingan individu/kelompok kecil terarah.",
+      "trick": "<20% = bimbingan individu/kecil; >50% = ulang klasikal.",
+      "trap": "Fokus tepat pada konsep yang lemah."
+    },
+    {
+      "id": 29,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen UKK & LSP",
+      "text": "Soal pilihan ganda berbasis stimulus tabel kurva kalibrasi spektrofotometer untuk menghitung konsentrasi sampel berada pada level kognitif...",
+      "options": [
+        {
+          "key": "A",
+          "text": "C1 Mengingat"
+        },
+        {
+          "key": "B",
+          "text": "C2 Memahami"
+        },
+        {
+          "key": "C",
+          "text": "C3 Menerapkan / C4 Menganalisis"
+        },
+        {
+          "key": "D",
+          "text": "Menyalin"
+        },
+        {
+          "key": "E",
+          "text": "Menghafal definisi"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Mengolah data kurva kalibrasi dan menyimpulkan konsentrasi menuntut penerapan dan analisis.",
+      "trick": "Olah data + hitung/tafsir = C3–C4.",
+      "trap": "Lebih bermutu daripada sekadar menanyakan definisi."
+    },
+    {
+      "id": 30,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen UKK & LSP",
+      "text": "Untuk menilai keterampilan troubleshooting siswa ketika pH meter tidak stabil, bentuk soal paling tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Studi kasus kontekstual yang meminta siswa menganalisis kemungkinan penyebab (buffer kalibrasi, elektroda kotor, suhu) dan langkah perbaikan."
+        },
+        {
+          "key": "B",
+          "text": "Menanyakan tahun lahir penemu pH meter."
+        },
+        {
+          "key": "C",
+          "text": "Menanyakan ejaan kata elektroda."
+        },
+        {
+          "key": "D",
+          "text": "Meminta mewarnai gambar pH meter."
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan warna kabel alat."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Studi kasus mencerminkan situasi nyata yang dihadapi analis di laboratorium.",
+      "trick": "Uji nalar praktis = studi kasus lab.",
+      "trap": "Mengukur kompetensi HOTS terapan."
+    },
+    {
+      "id": 31,
+      "category": "PEDAGOGIK",
+      "topic": "K3 Lab & Limbah B3",
+      "text": "Prinsip paling penting saat siswa mengencerkan asam pekat (seperti H₂SO₄ atau HCl) adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tuangkan air ke dalam asam pekat sekaligus."
+        },
+        {
+          "key": "B",
+          "text": "Tuangkan asam pekat perlahan ke dalam air dingin sambil diaduk di dalam lemari asam (fume hood) dengan APD lengkap."
+        },
+        {
+          "key": "C",
+          "text": "Dilakukan di meja tanpa ventilasi sambil mencium baunya."
+        },
+        {
+          "key": "D",
+          "text": "Menutup labu rapat lalu mengocok keras."
+        },
+        {
+          "key": "E",
+          "text": "Memakai pipet dengan mulut."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pelarutan asam pekat bersifat sangat eksotermik; menuangkan asam ke air menyerap panas aman dan mencegah percikan.",
+      "trick": "Asam masuk Air + Lemari Asam + APD.",
+      "trap": "Jauhkan dari wajah dan jangan pernah pipet mulut!"
+    },
+    {
+      "id": 32,
+      "category": "PEDAGOGIK",
+      "topic": "K3 Lab & Limbah B3",
+      "text": "Fungsi utama lemari asam (fume hood) pada laboratorium kimia analisis adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyimpan makanan dan minuman siswa."
+        },
+        {
+          "key": "B",
+          "text": "Menghisap dan membuang uap/gas berbahaya saat mereaksikan atau menuang bahan kimia mudah menguap/korosif."
+        },
+        {
+          "key": "C",
+          "text": "Tempat mengeringkan pakaian basah."
+        },
+        {
+          "key": "D",
+          "text": "Menggantikan neraca analitik."
+        },
+        {
+          "key": "E",
+          "text": "Tempat mengisi daya ponsel."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fume hood melindungi saluran napas analis dari paparan uap toksik/korosif.",
+      "trick": "Uap bahaya/asam pekat = lemari asam.",
+      "trap": "Pastikan kaca geser (sash) di posisi aman."
+    },
+    {
+      "id": 33,
+      "category": "PEDAGOGIK",
+      "topic": "K3 Lab & Limbah B3",
+      "text": "Tindakan pengelolaan limbah cair laboratorium kimia yang mengandung pelarut organik atau logam berat yang benar adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Langsung dibuang ke wastafel umum sekolah."
+        },
+        {
+          "key": "B",
+          "text": "Dipisahkan berdasarkan karakteristiknya ke jeriken limbah B3 berlabel jelas untuk diolah/diserahkan kepada pengelola limbah B3 berizin."
+        },
+        {
+          "key": "C",
+          "text": "Dituang ke selokan belakang sekolah saat malam."
+        },
+        {
+          "key": "D",
+          "text": "Dicampur acak dalam satu botol tanpa label."
+        },
+        {
+          "key": "E",
+          "text": "Dibakar terbuka di lapangan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pemilahan dan pelabelan limbah B3 wajib mengikuti aturan lingkungan untuk mencegah pencemaran air tanah.",
+      "trick": "Pilah + wadah berlabel + pengelola B3 berizin.",
+      "trap": "Mencampur limbah sembarangan berisiko reaksi eksotermik/ledakan."
+    },
+    {
+      "id": 34,
+      "category": "PEDAGOGIK",
+      "topic": "K3 Lab & Limbah B3",
+      "text": "Jika bahan kimia cair memercik ke mata siswa selama praktikum, langkah pertolongan pertama paling cepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menutup mata dengan kain kering."
+        },
+        {
+          "key": "B",
+          "text": "Segera membilas mata di eyewash station/air mengalir bersih selama minimal 15 menit sambil membuka kelopak mata, lalu rujuk tenaga medis."
+        },
+        {
+          "key": "C",
+          "text": "Meneteskan obat tetes mata biasa tanpa dibilas."
+        },
+        {
+          "key": "D",
+          "text": "Menyuruh siswa menggosok mata keras."
+        },
+        {
+          "key": "E",
+          "text": "Menunggu istirahat siang."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pembilasan segera dengan air mengalir sangat menentukan untuk mengurangi kerusakan kornea.",
+      "trick": "Eyewash ≥15 menit + medis.",
+      "trap": "Jangan menggosok mata!"
+    },
+    {
+      "id": 35,
+      "category": "PEDAGOGIK",
+      "topic": "K3 Lab & Limbah B3",
+      "text": "Saat siswa membawa jas laboratorium ke ruang kelas teori atau kantin seusai praktikum, guru perlu mengingatkan karena...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jas lab berisiko membawa kontaminasi residu bahan kimia ke area makan/ruang bersih."
+        },
+        {
+          "key": "B",
+          "text": "Hanya masalah gaya berpakaian."
+        },
+        {
+          "key": "C",
+          "text": "Jas lab harus selalu dipakai tidur."
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada risiko sama sekali."
+        },
+        {
+          "key": "E",
+          "text": "Membuat kantin makin ramai."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Zat kimia mikro pada jas lab bisa berpindah ke makanan (kontaminasi silang).",
+      "trick": "Jas lab hanya di area lab.",
+      "trap": "Kebiasaan dasar keselamatan industri."
+    },
+    {
+      "id": 36,
+      "category": "PEDAGOGIK",
+      "topic": "K3 Lab & Limbah B3",
+      "text": "Dokumen wajib di laboratorium yang memuat 16 bagian informasi bahaya, penyimpanan, tumpahan, dan P3K setiap bahan kimia adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "SDS / MSDS (Safety Data Sheet)"
+        },
+        {
+          "key": "B",
+          "text": "Daftar hadir rapat"
+        },
+        {
+          "key": "C",
+          "text": "Kalender akademik"
+        },
+        {
+          "key": "D",
+          "text": "Jadwal piket"
+        },
+        {
+          "key": "E",
+          "text": "Kuitansi listrik"
+        }
+      ],
+      "answer": "A",
+      "explanation": "SDS GHS standar terdiri dari 16 seksi yang menjadi rujukan cepat keselamatan bahan.",
+      "trick": "SDS = 16 bagian info aman bahan kimia.",
+      "trap": "Wajib tersedia dan mudah diakses di lab."
+    },
+    {
+      "id": 37,
+      "category": "PEDAGOGIK",
+      "topic": "PTK & Etika Guru APL",
+      "text": "Langkah pertama dalam siklus Penelitian Tindakan Kelas (PTK) untuk meningkatkan ketelitian pembacaan buret siswa adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Refleksi akhir"
+        },
+        {
+          "key": "B",
+          "text": "Perencanaan tindakan (Planning)"
+        },
+        {
+          "key": "C",
+          "text": "Publikasi jurnal"
+        },
+        {
+          "key": "D",
+          "text": "Penghapusan data"
+        },
+        {
+          "key": "E",
+          "text": "Pemberian sanksi"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Siklus PTK (Kemmis & McTaggart): Perencanaan → Tindakan → Observasi → Refleksi.",
+      "trick": "R – T – O – R.",
+      "trap": "Dimulai dari identifikasi masalah nyata dan perencanaan solusi."
+    },
+    {
+      "id": 38,
+      "category": "PEDAGOGIK",
+      "topic": "PTK & Etika Guru APL",
+      "text": "Manfaat kolaborator/observer saat guru melaksanakan PTK di laboratorium adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengurangi bias pengamatan sehingga aktivitas siswa terekam lebih objektif."
+        },
+        {
+          "key": "B",
+          "text": "Menggantikan nilai siswa."
+        },
+        {
+          "key": "C",
+          "text": "Mencari kesalahan pribadi guru."
+        },
+        {
+          "key": "D",
+          "text": "Menghilangkan tahap refleksi."
+        },
+        {
+          "key": "E",
+          "text": "Mempersulit jalannya praktikum."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Sulit bagi guru yang sedang aktif memandu praktikum untuk mencatat seluruh detail observasi sendiri.",
+      "trick": "Observer = data proses lebih objektif.",
+      "trap": "Mendukung validitas triangulasi data."
+    },
+    {
+      "id": 39,
+      "category": "PEDAGOGIK",
+      "topic": "PTK & Etika Guru APL",
+      "text": "Guru APL tidak boleh membiarkan siswa saling menertawakan ketika hasil titrasi temannya terlalu pekat (over-titration), karena...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Merusak iklim aman psikologis sehingga siswa takut mencoba dan berpotensi memanipulasi data."
+        },
+        {
+          "key": "B",
+          "text": "Over-titration adalah kejahatan besar."
+        },
+        {
+          "key": "C",
+          "text": "Data tidak perlu dianalisis."
+        },
+        {
+          "key": "D",
+          "text": "Lebih baik diam saja."
+        },
+        {
+          "key": "E",
+          "text": "Hanya guru yang boleh tertawa."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Budaya belajar aman dan jujur sangat penting agar siswa berani mengakui galat eksperimen.",
+      "trick": "Aman salah → jujur data → makin terampil.",
+      "trap": "Fondasi integritas ilmuwan/analis."
+    },
+    {
+      "id": 40,
+      "category": "PEDAGOGIK",
+      "topic": "PTK & Etika Guru APL",
+      "text": "Memanfaatkan simulasi virtual titrasi sebelum praktikum nyata di kelas APL sangat baik karena...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membantu siswa mengenali titik akhir, variabel, dan alur hitung tanpa memboroskan bahan kimia serta risiko kecelakaan."
+        },
+        {
+          "key": "B",
+          "text": "Menghapus total kebutuhan keterampilan memegang buret."
+        },
+        {
+          "key": "C",
+          "text": "Menambah limbah B3."
+        },
+        {
+          "key": "D",
+          "text": "Membuat siswa bingung."
+        },
+        {
+          "key": "E",
+          "text": "Tidak relevan dengan SMK."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Blended lab (simulasi → praktik nyata) menghemat bahan habis pakai sekaligus meningkatkan kesiapan siswa.",
+      "trick": "Virtual dulu → praktik nyata lebih siap & hemat.",
+      "trap": "Tetap wajib praktik langsung di SMK."
+    },
+    {
+      "id": 41,
+      "category": "APL",
+      "topic": "Titrimetri Asam-Basa",
+      "text": "Dalam titrasi asam kuat dengan basa kuat, kondisi ketika jumlah mol ekivalen asam tepat sama dengan mol ekivalen basa disebut...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Titik akhir titrasi"
+        },
+        {
+          "key": "B",
+          "text": "Titik ekuivalen"
+        },
+        {
+          "key": "C",
+          "text": "Titik jenuh"
+        },
+        {
+          "key": "D",
+          "text": "Titik didih"
+        },
+        {
+          "key": "E",
+          "text": "Titik leleh"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Titik ekuivalen adalah kondisi stoikiometris teoretis; titik akhir adalah saat indikator berubah warna secara teramati.",
+      "trick": "Ekuivalen = teoretis; Akhir = perubahan warna indikator.",
+      "trap": "Selisih keduanya disebut kesalahan titrasi."
+    },
+    {
+      "id": 42,
+      "category": "APL",
+      "topic": "Titrimetri Asam-Basa",
+      "text": "Indikator fenolftalein (PP) paling cocok digunakan pada titrasi asam lemah (misal CH₃COOH) dengan basa kuat (NaOH) karena trayek pH perubahan warnanya berada di kisaran...",
+      "options": [
+        {
+          "key": "A",
+          "text": "3,1 – 4,4"
+        },
+        {
+          "key": "B",
+          "text": "4,4 – 6,2"
+        },
+        {
+          "key": "C",
+          "text": "8,3 – 10,0"
+        },
+        {
+          "key": "D",
+          "text": "1,0 – 2,0"
+        },
+        {
+          "key": "E",
+          "text": "12,0 – 14,0"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Titrasi asam lemah + basa kuat menghasilkan garam bersifat basa sehingga titik ekuivalennya >7 (cocok dengan PP 8,3–10,0).",
+      "trick": "Asam lemah + Basa kuat → pH > 7 → PP (8,3–10,0).",
+      "trap": "Metil jingga cocok untuk basa lemah + asam kuat (pH < 7)."
+    },
+    {
+      "id": 43,
+      "category": "APL",
+      "topic": "Titrimetri Asam-Basa",
+      "text": "Sebanyak 25 mL larutan HCl dititrasi tepat habis oleh 20 mL larutan NaOH 0,1 M. Konsentrasi HCl tersebut adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,04 M"
+        },
+        {
+          "key": "B",
+          "text": "0,06 M"
+        },
+        {
+          "key": "C",
+          "text": "0,08 M"
+        },
+        {
+          "key": "D",
+          "text": "0,10 M"
+        },
+        {
+          "key": "E",
+          "text": "0,125 M"
+        }
+      ],
+      "answer": "C",
+      "explanation": "V₁·M₁ = V₂·M₂ → 25·M₁ = 20·0,1 → M₁ = 2 / 25 = 0,08 M.",
+      "trick": "Valensi sama: V₁M₁ = V₂M₂.",
+      "trap": "Jangan terbalik menaruh volume HCl dan NaOH."
+    },
+    {
+      "id": 44,
+      "category": "APL",
+      "topic": "Titrimetri - Larutan Baku",
+      "text": "Zat yang digunakan sebagai larutan baku primer dalam titrasi harus memiliki sifat berikut, KECUALI...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kemurnian tinggi (>99,9%)"
+        },
+        {
+          "key": "B",
+          "text": "Stabil dan tidak higroskopis"
+        },
+        {
+          "key": "C",
+          "text": "Mudah bereaksi dengan CO₂ dan uap air di udara"
+        },
+        {
+          "key": "D",
+          "text": "Memiliki massa ekivalen besar untuk menekan galat timbang"
+        },
+        {
+          "key": "E",
+          "text": "Mudah larut dalam pelarut"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Baku primer tidak boleh menyerap air/CO₂ udara agar massanya stabil saat ditimbang (contoh: asam oksalat, KHP, Na₂CO₃ anhidrat).",
+      "trick": "Baku primer = murni, stabil, tidak higroskopis.",
+      "trap": "NaOH bersifat higroskopis sehingga merupakan baku sekunder."
+    },
+    {
+      "id": 45,
+      "category": "APL",
+      "topic": "Titrimetri - Standardisasi",
+      "text": "Larutan NaOH wajib distandardisasi terlebih dahulu sebelum digunakan sebagai titran karena...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Warnanya biru pekat."
+        },
+        {
+          "key": "B",
+          "text": "Bersifat higroskopis (mudah menyerap uap air) dan mudah bereaksi dengan CO₂ udara."
+        },
+        {
+          "key": "C",
+          "text": "Tidak larut dalam air."
+        },
+        {
+          "key": "D",
+          "text": "Selalu berwujud gas."
+        },
+        {
+          "key": "E",
+          "text": "Memiliki kemurnian 100% stabil selamanya."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Massa NaOH berubah saat ditimbang sehingga konsentrasi awalnya hanya perkiraan dan harus dibakukan dengan baku primer (misal KHP/asam oksalat).",
+      "trick": "NaOH = baku sekunder (higroskopis + serap CO₂).",
+      "trap": "Gunakan kalium hidrogen ftalat (KHP) atau asam oksalat."
+    },
+    {
+      "id": 46,
+      "category": "APL",
+      "topic": "Titrimetri Redoks",
+      "text": "Pada titrasi permanganometri menggunakan larutan KMnO₄ dalam suasana asam kuat, indikator luar tidak diperlukan karena...",
+      "options": [
+        {
+          "key": "A",
+          "text": "KMnO₄ tidak berwarna sama sekali."
+        },
+        {
+          "key": "B",
+          "text": "KMnO₄ berfungsi sebagai auto-indikator (berubah dari ungu menjadi tak berwarna saat tereduksi menjadi Mn²⁺)."
+        },
+        {
+          "key": "C",
+          "text": "Reaksi selalu menghasilkan endapan putih."
+        },
+        {
+          "key": "D",
+          "text": "Dilakukan tanpa cahaya."
+        },
+        {
+          "key": "E",
+          "text": "Tidak ada perubahan bilangan oksidasi."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kelebihan satu tetes KMnO₄ memberikan warna merah muda seulas permanen sebagai tanda titik akhir.",
+      "trick": "Permanganometri = auto-indikator (ungu → bening/pink seulas).",
+      "trap": "Gunakan H₂SO₄ encer, hindari HCl karena Cl⁻ ikut teroksidasi."
+    },
+    {
+      "id": 47,
+      "category": "APL",
+      "topic": "Titrimetri Redoks",
+      "text": "Indikator spesifik yang digunakan pada titrasi iodometri/iodimetri karena membentuk kompleks biru tua dengan iodin (I₂) adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fenolftalein"
+        },
+        {
+          "key": "B",
+          "text": "Amilum (kanji)"
+        },
+        {
+          "key": "C",
+          "text": "Metil merah"
+        },
+        {
+          "key": "D",
+          "text": "EBT"
+        },
+        {
+          "key": "E",
+          "text": "Kalium kromat"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Amilum ditambahkan menjelang titik akhir (warna kuning pucat) agar kompleks biru-iod tidak mengunci I₂ terlalu kuat.",
+      "trick": "Iodometri/Iodimetri = indikator amilum (biru tua).",
+      "trap": "Jangan menambah amilum terlalu awal saat iodin masih sangat pekat."
+    },
+    {
+      "id": 48,
+      "category": "APL",
+      "topic": "Titrimetri Redoks",
+      "text": "Perbedaan utama antara iodimetri dan iodometri adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Iodimetri memakai titran langsung larutan standar I₂; iodometri membebaskan I₂ dari I⁻ lalu dititrasi dengan Na₂S₂O₃."
+        },
+        {
+          "key": "B",
+          "text": "Iodimetri hanya untuk logam berat."
+        },
+        {
+          "key": "C",
+          "text": "Iodometri tidak pernah memakai indikator amilum."
+        },
+        {
+          "key": "D",
+          "text": "Keduanya tidak melibatkan reaksi redoks."
+        },
+        {
+          "key": "E",
+          "text": "Iodimetri dilakukan tanpa buret."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Iodimetri = titrasi langsung oksidator (I₂); Iodometri = titrasi tidak langsung memakai tiosulfat.",
+      "trick": "Iodimetri = langsung I₂ | Iodometri = tak langsung tiosulfat.",
+      "trap": "Kunci: huruf 'i' (langsung) vs 'o' (tidak langsung)."
+    },
+    {
+      "id": 49,
+      "category": "APL",
+      "topic": "Titrimetri Kompleksometri",
+      "text": "Penentuan kesadahan total air (ion Ca²⁺ dan Mg²⁺) secara kompleksometri umumnya menggunakan titran EDTA dengan indikator...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fenolftalein"
+        },
+        {
+          "key": "B",
+          "text": "Eriochrome Black T (EBT) pada pH sekitar 10"
+        },
+        {
+          "key": "C",
+          "text": "Amilum"
+        },
+        {
+          "key": "D",
+          "text": "Kalium permanganat"
+        },
+        {
+          "key": "E",
+          "text": "Metil jingga"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Buffer amonia-amonium klorida menjaga pH ~10; titik akhir ditandai perubahan warna merah anggur menjadi biru murni.",
+      "trick": "Kesadahan Ca²⁺/Mg²⁺ = EDTA + EBT + buffer pH 10.",
+      "trap": "Merah anggur → biru murni."
+    },
+    {
+      "id": 50,
+      "category": "APL",
+      "topic": "Titrimetri Argentometri",
+      "text": "Metode argentometri Mohr untuk penentuan ion klorida (Cl⁻) menggunakan titran AgNO₃ dan indikator...",
+      "options": [
+        {
+          "key": "A",
+          "text": "EBT"
+        },
+        {
+          "key": "B",
+          "text": "Kalium kromat (K₂CrO₄) yang membentuk endapan merah bata Ag₂CrO₄ pada titik akhir"
+        },
+        {
+          "key": "C",
+          "text": "Fenolftalein"
+        },
+        {
+          "key": "D",
+          "text": "Amilum"
+        },
+        {
+          "key": "E",
+          "text": "Tiosianat saja"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Metode Mohr dilakukan pada pH netral hingga sedikit basa (6,5–9); jika terlalu asam kromat berubah menjadi dikromat.",
+      "trick": "Mohr = AgNO₃ + K₂CrO₄ → merah bata.",
+      "trap": "Volhard memakai suasana asam dan indikator Fe³⁺."
+    },
+    {
+      "id": 51,
+      "category": "APL",
+      "topic": "Titrimetri Argentometri",
+      "text": "Dalam argentometri metode Volhard (titrasi balik penentuan halida), suasana larutan harus dijaga dalam kondisi...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Basa sangat kuat"
+        },
+        {
+          "key": "B",
+          "text": "Asam (umumnya HNO₃) agar ion Fe³⁺ indikator tidak mengendap sebagai Fe(OH)₃"
+        },
+        {
+          "key": "C",
+          "text": "Netral tanpa pelarut"
+        },
+        {
+          "key": "D",
+          "text": "Alkali pH 12"
+        },
+        {
+          "key": "E",
+          "text": "Suhu 150°C"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ion Fe³⁺ bereaksi dengan SCN⁻ berlebih membentuk kompleks merah darah [FeSCN]²⁺.",
+      "trick": "Volhard = asam (HNO₃) + indikator Fe³⁺ (merah darah).",
+      "trap": "Jangan lupa menyaring endapan AgCl bila perlu."
+    },
+    {
+      "id": 52,
+      "category": "APL",
+      "topic": "Titrimetri - Volume",
+      "text": "Kesalahan pembacaan meniskus bawah pada buret yang menyebabkan volume titran tercatat lebih besar akan mengakibatkan hasil perhitungan kadar analit menjadi...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lebih rendah dari sebenarnya"
+        },
+        {
+          "key": "B",
+          "text": "Lebih tinggi dari sebenarnya"
+        },
+        {
+          "key": "C",
+          "text": "Tidak berubah"
+        },
+        {
+          "key": "D",
+          "text": "Selalu nol"
+        },
+        {
+          "key": "E",
+          "text": "Menjadi negatif"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Karena mol analit berbanding lurus dengan volume titran, volume terbaca berlebih membuat kadar tampak lebih tinggi.",
+      "trick": "Baca meniskus sejajar mata untuk larutan bening.",
+      "trap": "Kesalahan paralaks adalah galat sistematis/acak umum."
+    },
+    {
+      "id": 53,
+      "category": "APL",
+      "topic": "Gravimetri",
+      "text": "Dalam analisis gravimetri pengendapan, proses membiarkan endapan tetap kontak dengan larutan induknya sambil dipanaskan perlahan agar kristal tumbuh lebih besar dan murni disebut...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Filtrasi cepat"
+        },
+        {
+          "key": "B",
+          "text": "Digesti (aging/pematangan endapan)"
+        },
+        {
+          "key": "C",
+          "text": "Sublimasi"
+        },
+        {
+          "key": "D",
+          "text": "Pengenceran"
+        },
+        {
+          "key": "E",
+          "text": "Titrasi balik"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Digesti mengurangi kopresipitasi dan memudahkan penyaringan sehingga endapan tidak lolos pori kertas saring.",
+      "trick": "Digesti = pematangan kristal endapan.",
+      "trap": "Dilakukan sebelum penyaringan."
+    },
+    {
+      "id": 54,
+      "category": "APL",
+      "topic": "Gravimetri",
+      "text": "Tujuan pemijaran endapan di dalam tanur (furnace) dan pendinginan di dalam desikator sebelum penimbangan hingga bobot konstan adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menambah kelembapan agar berat naik."
+        },
+        {
+          "key": "B",
+          "text": "Mengubah endapan ke bentuk kimia stabil bebas air dan mencegah penyerapan uap air udara saat dingin."
+        },
+        {
+          "key": "C",
+          "text": "Mencairkan cawan porselen."
+        },
+        {
+          "key": "D",
+          "text": "Melarutkan kembali endapan."
+        },
+        {
+          "key": "E",
+          "text": "Menurunkan titik leleh kaca."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Desikator berisi silika gel menjaga lingkungan kering agar hasil timbang tidak bertambah karena higroskopis.",
+      "trick": "Tanur = bobot stabil | Desikator = dingin bebas lembap.",
+      "trap": "Timbang ulang sampai selisih ≤0,2–0,5 mg (bobot konstan)."
+    },
+    {
+      "id": 55,
+      "category": "APL",
+      "topic": "Gravimetri",
+      "text": "Pencucian endapan AgCl pada gravimetri sebaiknya dilakukan dengan larutan asam nitrat encer (bukan air murni panas berlebih) untuk...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melarutkan seluruh endapan."
+        },
+        {
+          "key": "B",
+          "text": "Mencegah terjadinya peptisasi (endapan berubah kembali menjadi koloid halus yang lolos kertas saring)."
+        },
+        {
+          "key": "C",
+          "text": "Menaikkan suhu air."
+        },
+        {
+          "key": "D",
+          "text": "Mengubah AgCl menjadi logam perak."
+        },
+        {
+          "key": "E",
+          "text": "Menambah pengotor."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Elektrolit encer menjaga koagulasi partikel endapan tetap rapat selama pencucian.",
+      "trick": "Cegah peptisasi = cuci dengan elektrolit encer.",
+      "trap": "Peptisasi menyebabkan kehilangan hasil analit."
+    },
+    {
+      "id": 56,
+      "category": "APL",
+      "topic": "Gravimetri",
+      "text": "Faktor gravimetri (FG) secara umum didefinisikan sebagai...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ar/Mr zat dicari dibagi Ar/Mr zat yang ditimbang (dikalikan faktor stoikiometri unsur)."
+        },
+        {
+          "key": "B",
+          "text": "Massa sampel dibagi volume air."
+        },
+        {
+          "key": "C",
+          "text": "Absorbansi dibagi panjang kuvet."
+        },
+        {
+          "key": "D",
+          "text": "Volume titran dibagi normalitas."
+        },
+        {
+          "key": "E",
+          "text": "Standar deviasi dibagi rata-rata."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Massa analit = massa endapan × FG. Contoh: FG Cl dalam AgCl = Ar Cl / Mr AgCl.",
+      "trick": "FG = dicari ÷ ditimbang.",
+      "trap": "Jangan terbalik pembilang dan penyebutnya."
+    },
+    {
+      "id": 57,
+      "category": "APL",
+      "topic": "Spektrofotometri UV-Vis",
+      "text": "Menurut Hukum Lambert-Beer ($A = \\varepsilon \\cdot b \\cdot c$), hubungan antara absorbansi ($A$) dan konsentrasi larutan ($c$) pada panjang gelombang tetap dan tebal kuvet sama adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berbanding terbalik"
+        },
+        {
+          "key": "B",
+          "text": "Berbanding lurus secara linear pada rentang konsentrasi tertentu"
+        },
+        {
+          "key": "C",
+          "text": "Selalu kuadratik"
+        },
+        {
+          "key": "D",
+          "text": "Tidak saling berhubungan"
+        },
+        {
+          "key": "E",
+          "text": "Konstan nol"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pada larutan encer monokromatik, grafik A terhadap c membentuk garis lurus melewati titik nol.",
+      "trick": "A = ε b c (linear!).",
+      "trap": "Penyimpangan linearitas bisa terjadi pada larutan terlalu pekat."
+    },
+    {
+      "id": 58,
+      "category": "APL",
+      "topic": "Spektrofotometri UV-Vis",
+      "text": "Suatu zat memiliki absorptivitas molar ε = 0,5 L/(mol·cm) dan diukur dalam kuvet setebal 1,0 cm pada konsentrasi 0,8 mol/L. Berapakah nilai absorbansinya?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,2"
+        },
+        {
+          "key": "B",
+          "text": "0,4"
+        },
+        {
+          "key": "C",
+          "text": "0,6"
+        },
+        {
+          "key": "D",
+          "text": "0,8"
+        },
+        {
+          "key": "E",
+          "text": "1,3"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A = ε × b × c = 0,5 × 1,0 × 0,8 = 0,4.",
+      "trick": "Kalikan langsung ε × b × c.",
+      "trap": "Pastikan satuan konsentrasi dan ε serasi."
+    },
+    {
+      "id": 59,
+      "category": "APL",
+      "topic": "Spektrofotometri UV-Vis",
+      "text": "Larutan standar 10 ppm memberikan absorbansi 0,30 pada spektrofotometer UV-Vis. Jika sampel diukur pada kondisi identik memberikan absorbansi 0,60, konsentrasi sampel adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 ppm"
+        },
+        {
+          "key": "B",
+          "text": "10 ppm"
+        },
+        {
+          "key": "C",
+          "text": "15 ppm"
+        },
+        {
+          "key": "D",
+          "text": "20 ppm"
+        },
+        {
+          "key": "E",
+          "text": "30 ppm"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Karena A sebanding lurus dengan c: c_sampel = (0,60 / 0,30) × 10 = 20 ppm.",
+      "trick": "A dua kali lipat → c dua kali lipat.",
+      "trap": "Pastikan masih berada dalam rentang linear kurva kalibrasi."
+    },
+    {
+      "id": 60,
+      "category": "APL",
+      "topic": "Spektrofotometri UV-Vis",
+      "text": "Fungsi larutan blanko pada pengukuran spektrofotometri UV-Vis adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meningkatkan absorbansi sampel."
+        },
+        {
+          "key": "B",
+          "text": "Mengenolkan serapan dari pelarut, reagen, dan kuvet sehingga absorbansi terukur murni berasal dari analit."
+        },
+        {
+          "key": "C",
+          "text": "Mengganti lampu tungsten."
+        },
+        {
+          "key": "D",
+          "text": "Mendinginkan sampel."
+        },
+        {
+          "key": "E",
+          "text": "Menambah kekeruhan larutan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Blanko berisi seluruh komponen pelarut dan reagen kecuali analit yang diuji.",
+      "trick": "Blanko = set nol (100% T) bebas analit.",
+      "trap": "Wajib diukur sebelum standar dan sampel."
+    },
+    {
+      "id": 61,
+      "category": "APL",
+      "topic": "Spektrofotometri UV-Vis",
+      "text": "Untuk pengukuran daerah ultraviolet (panjang gelombang < 350 nm), bahan kuvet yang wajib digunakan adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Plastik polistirena biasa"
+        },
+        {
+          "key": "B",
+          "text": "Kuvet kuarsa (quartz)"
+        },
+        {
+          "key": "C",
+          "text": "Kaca bening biasa"
+        },
+        {
+          "key": "D",
+          "text": "Kertas saring"
+        },
+        {
+          "key": "E",
+          "text": "Keramik putih"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kaca biasa dan plastik menyerap radiasi UV sehingga mengganggu pengukuran; kuarsa transparan terhadap sinar UV.",
+      "trick": "UV = Kuarsa | Vis = Kaca/Plastik.",
+      "trap": "Sangat sering ditanyakan di tes analis kimia!"
+    },
+    {
+      "id": 62,
+      "category": "APL",
+      "topic": "Spektrofotometri UV-Vis",
+      "text": "Pemilihan panjang gelombang maksimum ($\\lambda_{\\text{maks}}$) bertujuan untuk memperoleh...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sensitivitas pengukuran tertinggi dan meminimalkan galat perubahan panjang gelombang."
+        },
+        {
+          "key": "B",
+          "text": "Absorbansi paling rendah."
+        },
+        {
+          "key": "C",
+          "text": "Warna paling pudar."
+        },
+        {
+          "key": "D",
+          "text": "Waktu ukur terlama."
+        },
+        {
+          "key": "E",
+          "text": "Kurva yang melengkung tajam."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Di puncak serapan, sedikit pergeseran λ tidak mengubah absorbansi secara drastis sehingga akurasi dan kepekaan optimal.",
+      "trick": "λ maks = paling peka & puncak paling datar.",
+      "trap": "Menurunkan penyimpangan Hukum Beer."
+    },
+    {
+      "id": 63,
+      "category": "APL",
+      "topic": "AAS",
+      "text": "Spektrofotometer Serapan Atom (AAS) paling spesifik digunakan dalam laboratorium lingkungan/pangan untuk menganalisis kadar...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jenis bakteri koliform"
+        },
+        {
+          "key": "B",
+          "text": "Logam-logam renik (seperti Pb, Cd, Cu, Zn, Fe)"
+        },
+        {
+          "key": "C",
+          "text": "Kadar air oven"
+        },
+        {
+          "key": "D",
+          "text": "Massa jenis alkohol"
+        },
+        {
+          "key": "E",
+          "text": "Titik didih minyak"
+        }
+      ],
+      "answer": "B",
+      "explanation": "AAS mengukur serapan radiasi oleh atom bebas netral logam pada nyala/tungku grafit; tiap unsur memakai lampu katoda berongga (HCL) spesifik.",
+      "trick": "AAS = analisis logam renik (lampu HCL).",
+      "trap": "Wajib destruksi sampel padat sebelum dibaca."
+    },
+    {
+      "id": 64,
+      "category": "APL",
+      "topic": "Elektrokimia - pH Meter",
+      "text": "Hal penting saat mengkalibrasi pH meter untuk rentang sampel asam-netral-basa yang luas adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cukup membilas elektroda dengan air keran."
+        },
+        {
+          "key": "B",
+          "text": "Menggunakan minimal dua atau tiga larutan buffer standar (misal pH 4,0; 7,0; dan 10,0) sesuai rentang sampel."
+        },
+        {
+          "key": "C",
+          "text": "Membiarkan elektroda mengering semalaman."
+        },
+        {
+          "key": "D",
+          "text": "Menggosok bohlam kaca elektroda dengan amplas."
+        },
+        {
+          "key": "E",
+          "text": "Menambah garam dapur ke buffer."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kalibrasi multi-titik memastikan kemiringan (slope) elektroda akurat; simpan elektroda dalam larutan KCl 3 M.",
+      "trick": "Kalibrasi buffer pH 4–7–10; simpan di KCl.",
+      "trap": "Jangan biarkan membran kaca kering atau tergores."
+    },
+    {
+      "id": 65,
+      "category": "APL",
+      "topic": "Elektrokimia - Konduktometer",
+      "text": "Konduktometer mengukur daya hantar listrik larutan yang berbanding lurus dengan...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kadar gula murni"
+        },
+        {
+          "key": "B",
+          "text": "Total konsentrasi ion terlarut (TDS/salinitas) dalam larutan"
+        },
+        {
+          "key": "C",
+          "text": "Warna larutan"
+        },
+        {
+          "key": "D",
+          "text": "Tekanan uap"
+        },
+        {
+          "key": "E",
+          "text": "Suhu luar gedung"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Makin banyak ion bebas terlarut, makin tinggi konduktivitas listrik (µS/cm atau mS/cm).",
+      "trick": "Konduktivitas = jumlah ion bebas.",
+      "trap": "Air ultra-murni memiliki konduktivitas sangat rendah."
+    },
+    {
+      "id": 66,
+      "category": "APL",
+      "topic": "Kromatografi - KLT",
+      "text": "Dalam Kromatografi Lapis Tipis (KLT/TLC), nilai faktor retensi ($R_f$) dihitung dengan rumus...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jarak tempuh eluen dibagi jarak tempuh noda"
+        },
+        {
+          "key": "B",
+          "text": "Jarak tempuh noda (analit) dibagi jarak tempuh fase gerak (eluen) dari garis awal"
+        },
+        {
+          "key": "C",
+          "text": "Luas noda dikali tebal pelat"
+        },
+        {
+          "key": "D",
+          "text": "Waktu retensi dibagi suhu"
+        },
+        {
+          "key": "E",
+          "text": "Massa sampel dibagi volume pelarut"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Nilai $R_f$ selalu berada antara 0 dan 1 (tidak mungkin > 1).",
+      "trick": "Rf = jarak noda ÷ jarak eluen (0 ≤ Rf ≤ 1).",
+      "trap": "Jangan sampai terbalik pembilang dan penyebut."
+    },
+    {
+      "id": 67,
+      "category": "APL",
+      "topic": "Kromatografi - GC/HPLC",
+      "text": "Perbedaan utama antara Gas Chromatography (GC) dan HPLC adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "GC menggunakan fase gerak gas (untuk senyawa mudah menguap dan stabil termal); HPLC menggunakan fase gerak cair bertekanan tinggi."
+        },
+        {
+          "key": "B",
+          "text": "HPLC hanya untuk zat gas mulia."
+        },
+        {
+          "key": "C",
+          "text": "GC tidak memiliki detektor."
+        },
+        {
+          "key": "D",
+          "text": "Keduanya tidak memakai kolom pemisah."
+        },
+        {
+          "key": "E",
+          "text": "HPLC hanya berjalan tanpa pompa."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pemilihan GC vs HPLC ditentukan oleh volatilitas dan stabilitas panas analit.",
+      "trick": "GC = gas (volatil) | HPLC = cair (non-volatil/termolabil).",
+      "trap": "Parameter identifikasi utama: waktu retensi (tR)."
+    },
+    {
+      "id": 68,
+      "category": "APL",
+      "topic": "Kromatografi - Potensiometri",
+      "text": "Dalam titrasi potensiometri, penentuan titik ekuivalen dilakukan secara akurat dengan melihat...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Perubahan warna kertas lakmus."
+        },
+        {
+          "key": "B",
+          "text": "Lonjakan potensial maksimum (grafik turunan pertama ΔE/ΔV) atau perpotongan nol turunan kedua."
+        },
+        {
+          "key": "C",
+          "text": "Banyaknya busa yang terbentuk."
+        },
+        {
+          "key": "D",
+          "text": "Suhu ruangan saja."
+        },
+        {
+          "key": "E",
+          "text": "Kekeruhan tabung."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Potensiometri sangat berguna untuk sampel berwarna pekat atau keruh ketika indikator visual sulit diamati.",
+      "trick": "Potensiometri = lonjakan ΔE/ΔV → cocok sampel keruh/berwarna.",
+      "trap": "Tidak tergantung mata mengamati warna."
+    },
+    {
+      "id": 69,
+      "category": "APL",
+      "topic": "Larutan & Stoikiometri",
+      "text": "Konsentrasi molar (M) larutan yang dibuat dengan melarutkan 4 gram NaOH (Mr = 40 g/mol) dalam air hingga volume tepat 500 mL adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,05 M"
+        },
+        {
+          "key": "B",
+          "text": "0,1 M"
+        },
+        {
+          "key": "C",
+          "text": "0,2 M"
+        },
+        {
+          "key": "D",
+          "text": "0,4 M"
+        },
+        {
+          "key": "E",
+          "text": "0,5 M"
+        }
+      ],
+      "answer": "C",
+      "explanation": "mol = 4 / 40 = 0,1 mol. Volume = 0,5 L. M = 0,1 / 0,5 = 0,2 M.",
+      "trick": "M = (gram/Mr) × (1000/mL).",
+      "trap": "Cek cepat: 0,1 × 2 = 0,2 M."
+    },
+    {
+      "id": 70,
+      "category": "APL",
+      "topic": "Larutan & Stoikiometri",
+      "text": "Sebanyak 40 gram NaOH (Mr = 40) dilarutkan dalam 1 liter larutan. Molaritasnya adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,5 M"
+        },
+        {
+          "key": "B",
+          "text": "1,0 M"
+        },
+        {
+          "key": "C",
+          "text": "2,0 M"
+        },
+        {
+          "key": "D",
+          "text": "4,0 M"
+        },
+        {
+          "key": "E",
+          "text": "10 M"
+        }
+      ],
+      "answer": "B",
+      "explanation": "mol = 40 / 40 = 1 mol dalam 1 L → 1,0 M.",
+      "trick": "n = g/Mr; M = n/V.",
+      "trap": "Karena valensi NaOH = 1, normalitasnya juga 1,0 N."
+    },
+    {
+      "id": 71,
+      "category": "APL",
+      "topic": "Larutan & Stoikiometri",
+      "text": "Hubungan antara Normalitas (N) dan Molaritas (M) untuk larutan asam sulfat ($H_2SO_4$) dalam reaksi asam-basa sempurna adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "N = M"
+        },
+        {
+          "key": "B",
+          "text": "N = 2 × M"
+        },
+        {
+          "key": "C",
+          "text": "N = M / 2"
+        },
+        {
+          "key": "D",
+          "text": "N = 4 × M"
+        },
+        {
+          "key": "E",
+          "text": "N = 98 × M"
+        }
+      ],
+      "answer": "B",
+      "explanation": "H₂SO₄ melepas 2 ion H⁺ (ekivalen = 2), sehingga N = M × a = 2M.",
+      "trick": "N = M × valensi/ekivalen.",
+      "trap": "HCl (valensi 1) memiliki N = M."
+    },
+    {
+      "id": 72,
+      "category": "APL",
+      "topic": "Larutan & Stoikiometri",
+      "text": "Berapa volume larutan induk 0,5 M yang harus dipipet untuk membuat 100 mL larutan standar 0,05 M?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 mL"
+        },
+        {
+          "key": "B",
+          "text": "10 mL"
+        },
+        {
+          "key": "C",
+          "text": "20 mL"
+        },
+        {
+          "key": "D",
+          "text": "25 mL"
+        },
+        {
+          "key": "E",
+          "text": "50 mL"
+        }
+      ],
+      "answer": "B",
+      "explanation": "V₁·M₁ = V₂·M₂ → V₁ × 0,5 = 100 × 0,05 → V₁ = 5 / 0,5 = 10 mL.",
+      "trick": "Pengenceran = V₁M₁ = V₂M₂.",
+      "trap": "Tanda batas labu ukur tetap 100 mL (bukan tambah 100 mL air!)."
+    },
+    {
+      "id": 73,
+      "category": "APL",
+      "topic": "Larutan & Stoikiometri",
+      "text": "Satuan ppm (part per million) dalam larutan encer berbasis air setara dengan...",
+      "options": [
+        {
+          "key": "A",
+          "text": "g/L"
+        },
+        {
+          "key": "B",
+          "text": "mg/L (atau µg/mL)"
+        },
+        {
+          "key": "C",
+          "text": "mg/mL"
+        },
+        {
+          "key": "D",
+          "text": "kg/L"
+        },
+        {
+          "key": "E",
+          "text": "mol/L"
+        }
+      ],
+      "answer": "B",
+      "explanation": "1 ppm = 1 bagian per 1.000.000 = 1 mg/kg ≈ 1 mg/L untuk larutan encer (ρ ≈ 1 g/mL).",
+      "trick": "ppm = mg/L | ppb = µg/L.",
+      "trap": "Sangat sering dipakai di baku mutu air!"
+    },
+    {
+      "id": 74,
+      "category": "APL",
+      "topic": "Larutan & Stoikiometri",
+      "text": "Jika 50 mg zat terlarut berada tepat dalam 1 L larutan air, konsentrasinya adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 ppm"
+        },
+        {
+          "key": "B",
+          "text": "50 ppm"
+        },
+        {
+          "key": "C",
+          "text": "500 ppm"
+        },
+        {
+          "key": "D",
+          "text": "0,5 ppm"
+        },
+        {
+          "key": "E",
+          "text": "5.000 ppm"
+        }
+      ],
+      "answer": "B",
+      "explanation": "50 mg / 1 L = 50 ppm.",
+      "trick": "mg ÷ L = ppm.",
+      "trap": "Cepat dan bebas salah."
+    },
+    {
+      "id": 75,
+      "category": "APL",
+      "topic": "Alat Gelas & Kalibrasi",
+      "text": "Alat gelas laboratorium yang dirancang paling akurat untuk membuat larutan standar dengan volume tepat (ketelitian tinggi) adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gelas kimia (beaker glass)"
+        },
+        {
+          "key": "B",
+          "text": "Labu Erlenmeyer"
+        },
+        {
+          "key": "C",
+          "text": "Labu ukur (volumetric flask)"
+        },
+        {
+          "key": "D",
+          "text": "Tabung reaksi"
+        },
+        {
+          "key": "E",
+          "text": "Corong kaca"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Labu ukur bertanda batas tunggal terkalibrasi (TC = To Contain); gelas kimia dan Erlenmeyer hanya perkiraan volume.",
+      "trick": "Buat volume tepat = Labu ukur (TC).",
+      "trap": "Skala beaker glass tidak untuk kuantitatif akurat."
+    },
+    {
+      "id": 76,
+      "category": "APL",
+      "topic": "Alat Gelas & Kalibrasi",
+      "text": "Arti tanda 'TD' (To Deliver) atau 'Ex' pada pipet volumetrik adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tahan dipanaskan di tanur."
+        },
+        {
+          "key": "B",
+          "text": "Dirancang untuk mengalirkan tepat sejumlah volume yang tertera saat digunakan sesuai prosedur (sisa tetes di ujung tidak ditiup paksa)."
+        },
+        {
+          "key": "C",
+          "text": "Hanya untuk menampung padatan."
+        },
+        {
+          "key": "D",
+          "text": "Harus dikeringkan di oven 200°C."
+        },
+        {
+          "key": "E",
+          "text": "Tidak boleh terkena air."
+        }
+      ],
+      "answer": "B",
+      "explanation": "TC/In = memuat tepat volume; TD/Ex = mengeluarkan tepat volume.",
+      "trick": "TD/Ex = pipet & buret (jangan ditiup sisa ujung).",
+      "trap": "Meniup sisa di pipet volumetrik merusak akurasi!"
+    },
+    {
+      "id": 77,
+      "category": "APL",
+      "topic": "Alat Gelas & Kalibrasi",
+      "text": "Peralatan gelas kuantitatif berlabel Kelas A memiliki keunggulan dibanding Kelas B karena...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toleransi kesalahan volume jauh lebih kecil dan biasanya dilengkapi sertifikat kalibrasi pabrikan."
+        },
+        {
+          "key": "B",
+          "text": "Boleh dijatuhkan tanpa pecah."
+        },
+        {
+          "key": "C",
+          "text": "Warnanya selalu merah."
+        },
+        {
+          "key": "D",
+          "text": "Lebih murah untuk mainan."
+        },
+        {
+          "key": "E",
+          "text": "Tidak perlu dibersihkan."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Lab pengujian terakreditasi mewajibkan alat gelas Kelas A untuk analisis kuantitatif kritis.",
+      "trick": "Kelas A = toleransi sempit & lebih presisi.",
+      "trap": "Tetap lakukan verifikasi kalibrasi berkala."
+    },
+    {
+      "id": 78,
+      "category": "APL",
+      "topic": "Penimbangan Analitik",
+      "text": "Langkah benar sebelum menimbang sampel dengan neraca analitik ketelitian 0,1 mg adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menaruh bahan kimia panas langsung di atas piring timbang."
+        },
+        {
+          "key": "B",
+          "text": "Memastikan neraca datar (waterpass di tengah), pintu kaca tertutup saat baca angka, dan suhu wadah sama dengan suhu ruang."
+        },
+        {
+          "key": "C",
+          "text": "Mengetuk-ngetuk piring timbang dengan spatula."
+        },
+        {
+          "key": "D",
+          "text": "Membuka jendela AC tepat mengarah ke neraca."
+        },
+        {
+          "key": "E",
+          "text": "Menimbang tanpa wadah alas."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Arus konveksi dari sampel panas menggeser pembacaan bobot tampak lebih ringan.",
+      "trick": "Waterpass + suhu ruang + pintu kaca tutup.",
+      "trap": "Gunakan fungsi tare untuk berat wadah."
+    },
+    {
+      "id": 79,
+      "category": "APL",
+      "topic": "ISO/IEC 17025:2017",
+      "text": "Standar internasional ISO/IEC 17025:2017 menetapkan persyaratan umum untuk...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sistem manajemen lingkungan pabrik tekstil."
+        },
+        {
+          "key": "B",
+          "text": "Kompetensi, ketidakberpihakan, dan pengoperasian yang konsisten bagi laboratorium pengujian dan laboratorium kalibrasi."
+        },
+        {
+          "key": "C",
+          "text": "Desain gedung sekolah dasar."
+        },
+        {
+          "key": "D",
+          "text": "Sertifikasi keamanan pangan restoran."
+        },
+        {
+          "key": "E",
+          "text": "Penjualan ritel daring."
+        }
+      ],
+      "answer": "B",
+      "explanation": "ISO/IEC 17025 adalah acuan utama akreditasi laboratorium uji dan kalibrasi (di Indonesia diakreditasi oleh KAN).",
+      "trick": "17025 = lab uji & kalibrasi (kompetensi + imparsial + konsisten).",
+      "trap": "Berbeda dari ISO 9001 (mutu umum) atau ISO 14001 (lingkungan)."
+    },
+    {
+      "id": 80,
+      "category": "APL",
+      "topic": "ISO/IEC 17025:2017",
+      "text": "Klausul 4 dalam ISO/IEC 17025:2017 secara khusus mengatur dua persyaratan umum utama, yaitu...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pembelian bahan dan pengiriman."
+        },
+        {
+          "key": "B",
+          "text": "Ketidakberpihakan (impartiality) dan kerahasiaan (confidentiality)."
+        },
+        {
+          "key": "C",
+          "text": "Desain logo dan pemasaran."
+        },
+        {
+          "key": "D",
+          "text": "Penggajian dan cuti pegawai."
+        },
+        {
+          "key": "E",
+          "text": "Arsitektur bangunan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Laboratorium wajib mengidentifikasi risiko ketidakberpihakan secara berkelanjutan dan menjaga kerahasiaan seluruh informasi pelanggan.",
+      "trick": "Klausul 4 = Imparsialitas & Kerahasiaan.",
+      "trap": "Klausul 6 = sumber daya; Klausul 7 = proses; Klausul 8 = manajemen."
+    },
+    {
+      "id": 81,
+      "category": "APL",
+      "topic": "ISO/IEC 17025:2017",
+      "text": "Perbedaan pokok antara 'verifikasi metode' dan 'validasi metode' dalam Klausul 7.2 ISO/IEC 17025:2017 adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Verifikasi membuktikan lab mampu menerapkan metode standar (SNI/APHA) secara benar; validasi membuktikan kelayakan metode baru/non-standar/modifikasi."
+        },
+        {
+          "key": "B",
+          "text": "Validasi tidak butuh data eksperimen."
+        },
+        {
+          "key": "C",
+          "text": "Verifikasi hanya untuk membeli alat baru."
+        },
+        {
+          "key": "D",
+          "text": "Keduanya dilarang pada lab akreditasi."
+        },
+        {
+          "key": "E",
+          "text": "Verifikasi hanya dilakukan pelanggan."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Metode standar resmi = diverifikasi; metode buatan sendiri/modifikasi/di luar ruang lingkup = wajib divalidasi.",
+      "trick": "Standar = verifikasi | Non-standar/modifikasi = validasi.",
+      "trap": "Sangat sering keluar dalam soal mutu laboratorium!"
+    },
+    {
+      "id": 82,
+      "category": "APL",
+      "topic": "ISO/IEC 17025:2017",
+      "text": "Konsep 'ketertelusuran metrologi' (metrological traceability) dalam ISO/IEC 17025:2017 berarti...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Alat harus dicuci setiap minggu."
+        },
+        {
+          "key": "B",
+          "text": "Hasil pengukuran dapat dikaitkan ke acuan standar (SI) melalui rantai kalibrasi tidak terputus yang terdokumentasi beserta ketidakpastiannya."
+        },
+        {
+          "key": "C",
+          "text": "Setiap analis harus menulis tanda tangan di papan."
+        },
+        {
+          "key": "D",
+          "text": "Semua sampel disimpan di gudang selama 100 tahun."
+        },
+        {
+          "key": "E",
+          "text": "Harga alat harus paling mahal."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Di Indonesia, ketertelusuran kalibrasi umumnya mengacu ke laboratorium terakreditasi KAN atau BSN.",
+      "trick": "Traceability = rantai kalibrasi tak terputus ke SI.",
+      "trap": "Mencakup juga penggunaan Certified Reference Material (CRM)."
+    },
+    {
+      "id": 83,
+      "category": "APL",
+      "topic": "ISO/IEC 17025:2017",
+      "text": "Setiap laboratorium terakreditasi ISO/IEC 17025:2017 wajib mengevaluasi 'ketidakpastian pengukuran' (measurement uncertainty) agar...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyembunyikan hasil yang buruk."
+        },
+        {
+          "key": "B",
+          "text": "Memberikan rentang keraguan wajar yang melekat secara ilmiah pada hasil uji sehingga interpretasi lolos/gagal baku mutu lebih tepat."
+        },
+        {
+          "key": "C",
+          "text": "Mempersulit pelanggan membaca laporan."
+        },
+        {
+          "key": "D",
+          "text": "Menambah jumlah halaman sertifikat."
+        },
+        {
+          "key": "E",
+          "text": "Menghilangkan kewajiban kalibrasi."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sumber ketidakpastian bisa berasal dari penimbangan, labu ukur, pipet, kemurnian standar, kurva kalibrasi, dan repitabilitas.",
+      "trick": "MU = rentang keraguan ilmiah hasil uji.",
+      "trap": "Penting saat nilai hasil uji dekat batas spesifikasi."
+    },
+    {
+      "id": 84,
+      "category": "APL",
+      "topic": "ISO/IEC 17025:2017",
+      "text": "Salah satu bentuk pemastian keabsahan hasil uji secara eksternal (Klausul 7.7.2 ISO/IEC 17025:2017) adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berpartisipasi dalam uji profisiensi (proficiency testing) atau perbandingan antarlaboratorium."
+        },
+        {
+          "key": "B",
+          "text": "Mengubah hasil laporan agar sama dengan harapan pelanggan."
+        },
+        {
+          "key": "C",
+          "text": "Menghapus logbook pemakaian alat."
+        },
+        {
+          "key": "D",
+          "text": "Menolak audit eksternal."
+        },
+        {
+          "key": "E",
+          "text": "Tidak pernah memakai blanko."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kinerja uji profisiensi lazimnya dinilai memakai skor z (|z| ≤ 2 memuaskan).",
+      "trick": "Uji profisiensi = QC eksternal (|z| ≤ 2 bagus).",
+      "trap": "Cek internal misalnya blanko, duplikat, CRM, control chart."
+    },
+    {
+      "id": 85,
+      "category": "APL",
+      "topic": "ISO/IEC 17025:2017",
+      "text": "Dalam dokumen rekaman teknis ISO/IEC 17025:2017, jika terjadi kesalahan tulis pada buku logbook pengujian, cara koreksi yang benar adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghapus total dengan cairan koreksi (tipe-X)."
+        },
+        {
+          "key": "B",
+          "text": "Mencoret satu garis tunggal (data asli tetap terbaca), menulis nilai benar di sampingnya, lalu membubuhkan paraf dan tanggal."
+        },
+        {
+          "key": "C",
+          "text": "Menyobek halaman tersebut dan membuangnya."
+        },
+        {
+          "key": "D",
+          "text": "Menumpuk tinta tebal sampai hitam."
+        },
+        {
+          "key": "E",
+          "text": "Memalsukan lembar baru tanpa keterangan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Integritas rekaman teknis (ALCOA+) melarang penghapusan atau penyobekan catatan asli.",
+      "trick": "Coret 1 garis + tulis benar + paraf + tanggal.",
+      "trap": "Dilarang memakai tipe-X pada rekaman lab!"
+    },
+    {
+      "id": 86,
+      "category": "APL",
+      "topic": "ISO/IEC 17025:2017",
+      "text": "Pada Klausul 8 ISO/IEC 17025:2017, evaluasi menyeluruh yang dilakukan pimpinan puncak laboratorium secara berkala untuk menilai kesesuaian dan efektivitas sistem manajemen disebut...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Titrasi balik"
+        },
+        {
+          "key": "B",
+          "text": "Tinjauan manajemen (management review)"
+        },
+        {
+          "key": "C",
+          "text": "Digesti sampel"
+        },
+        {
+          "key": "D",
+          "text": "Kromatografi"
+        },
+        {
+          "key": "E",
+          "text": "Uji organoleptik"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tinjauan manajemen menelaah hasil audit internal, tindakan korektif, umpan balik pelanggan, uji profisiensi, serta risiko dan peluang.",
+      "trick": "Evaluasi berkala pimpinan = tinjauan manajemen.",
+      "trap": "Dilaksanakan terjadwal (umumnya minimal 1 kali setahun)."
+    },
+    {
+      "id": 87,
+      "category": "APL",
+      "topic": "QC & Statistik Lab",
+      "text": "Perbedaan antara akurasi dan presisi dalam kontrol mutu hasil analisis adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Akurasi = kedekatan hasil dengan nilai benar (true value); Presisi = kedekatan/keterulangan antarhasil pengukuran sesama ulangan."
+        },
+        {
+          "key": "B",
+          "text": "Presisi = selalu benar walau menyebar."
+        },
+        {
+          "key": "C",
+          "text": "Akurasi hanya melihat jumlah ulangan."
+        },
+        {
+          "key": "D",
+          "text": "Keduanya bermakna sama persis."
+        },
+        {
+          "key": "E",
+          "text": "Presisi diukur dari warna sampel."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pengukuran yang ideal memiliki akurasi tinggi (%recovery dekat 100%) dan presisi tinggi (%RSD kecil).",
+      "trick": "Akurasi = dekat nilai benar | Presisi = antarulangan rapat.",
+      "trap": "Bisa presisi tinggi namun tidak akurat jika alat belum dikalibrasi."
+    },
+    {
+      "id": 88,
+      "category": "APL",
+      "topic": "QC & Statistik Lab",
+      "text": "Jika rata-rata lima kali pengukuran adalah 50,0 ppm dengan simpangan baku (SD) 2,5 ppm, maka nilai %RSD (Relative Standard Deviation) adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "2,5%"
+        },
+        {
+          "key": "B",
+          "text": "4,0%"
+        },
+        {
+          "key": "C",
+          "text": "5,0%"
+        },
+        {
+          "key": "D",
+          "text": "10,0%"
+        },
+        {
+          "key": "E",
+          "text": "20,0%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "%RSD = (SD / rata-rata) × 100% = (2,5 / 50,0) × 100% = 5,0%.",
+      "trick": "%RSD = (SD ÷ mean) × 100%.",
+      "trap": "Makin kecil %RSD, makin baik presisinya."
+    },
+    {
+      "id": 89,
+      "category": "APL",
+      "topic": "Proksimat - Kadar Air",
+      "text": "Sampel makanan seberat 2,0 gram dikeringkan dalam oven 105°C hingga bobot konstan sebesar 1,8 gram. Kadar air sampel tersebut (basis basah) adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "5%"
+        },
+        {
+          "key": "B",
+          "text": "8%"
+        },
+        {
+          "key": "C",
+          "text": "10%"
+        },
+        {
+          "key": "D",
+          "text": "12%"
+        },
+        {
+          "key": "E",
+          "text": "20%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kadar air = ((2,0 - 1,8) / 2,0) × 100% = (0,2 / 2,0) × 100% = 10%.",
+      "trick": "Air = (awal - akhir) ÷ awal × 100%.",
+      "trap": "Cek basis basah vs basis kering."
+    },
+    {
+      "id": 90,
+      "category": "APL",
+      "topic": "Proksimat - Kadar Abu",
+      "text": "Sampel tepung 5,0 gram diabukan dalam tanur 550–600°C menghasilkan sisa abu seberat 0,25 gram. Kadar abu sampel adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "2%"
+        },
+        {
+          "key": "B",
+          "text": "4%"
+        },
+        {
+          "key": "C",
+          "text": "5%"
+        },
+        {
+          "key": "D",
+          "text": "10%"
+        },
+        {
+          "key": "E",
+          "text": "25%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kadar abu = (0,25 / 5,0) × 100% = 5%.",
+      "trick": "Abu = (sisa abu ÷ sampel awal) × 100%.",
+      "trap": "Kadar abu menggambarkan total kandungan mineral."
+    },
+    {
+      "id": 91,
+      "category": "APL",
+      "topic": "Proksimat - Protein Kjeldahl",
+      "text": "Urutan tiga tahap utama penentuan kadar protein kasar menggunakan metode Kjeldahl adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Titrasi → Destilasi → Destruksi"
+        },
+        {
+          "key": "B",
+          "text": "Destruksi → Destilasi → Titrasi"
+        },
+        {
+          "key": "C",
+          "text": "Destilasi → Filtrasi → Pengabuan"
+        },
+        {
+          "key": "D",
+          "text": "Pengovenan → Ekstraksi → Pewarnaan"
+        },
+        {
+          "key": "E",
+          "text": "Destruksi → Ekstraksi → Penguapan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Destruksi (H₂SO₄ pekat + katalis) mengubah N organik → (NH₄)₂SO₄; Destilasi membebaskan NH₃ yang ditangkap asam borat; Titrasi menentukan kadar N lalu dikali faktor konversi protein.",
+      "trick": "D – D – T (Destruksi – Destilasi – Titrasi).",
+      "trap": "Faktor konversi umum protein = 6,25."
+    },
+    {
+      "id": 92,
+      "category": "APL",
+      "topic": "Proksimat - Lemak Soxhlet",
+      "text": "Metode ekstraksi kontinyu untuk menentukan kadar lemak total sampel pangan kering menggunakan pelarut organik nonpolar (seperti n-heksana/dietil eter) adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Metode Kjeldahl"
+        },
+        {
+          "key": "B",
+          "text": "Metode Soxhlet"
+        },
+        {
+          "key": "C",
+          "text": "Metode Mohr"
+        },
+        {
+          "key": "D",
+          "text": "Metode Volhard"
+        },
+        {
+          "key": "E",
+          "text": "Metode MPN"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Prinsip Soxhlet adalah pelarutan lemak secara siklik dengan refluks dan penguapan pelarut hingga diperoleh bobot lemak konstan.",
+      "trick": "Lemak = Soxhlet (pelarut nonpolar).",
+      "trap": "Wajib dikerjakan jauh dari api terbuka karena pelarut mudah terbakar."
+    },
+    {
+      "id": 93,
+      "category": "APL",
+      "topic": "Proksimat - Lemak Hitung",
+      "text": "Ekstraksi Soxhlet pada 2,0 gram sampel menghasilkan bobot lemak 0,1 gram. Kadar lemak sampel tersebut adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "2%"
+        },
+        {
+          "key": "B",
+          "text": "4%"
+        },
+        {
+          "key": "C",
+          "text": "5%"
+        },
+        {
+          "key": "D",
+          "text": "10%"
+        },
+        {
+          "key": "E",
+          "text": "15%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kadar lemak = (0,1 / 2,0) × 100% = 5%.",
+      "trick": "(massa lemak ÷ massa sampel) × 100%.",
+      "trap": "Sangat cepat."
+    },
+    {
+      "id": 94,
+      "category": "APL",
+      "topic": "Proksimat - Karbohidrat",
+      "text": "Pada analisis proksimat pangan sederhana, kadar karbohidrat total 'by difference' dihitung dengan rumus...",
+      "options": [
+        {
+          "key": "A",
+          "text": "100% - (%air + %abu + %protein + %lemak)"
+        },
+        {
+          "key": "B",
+          "text": "%air + %lemak"
+        },
+        {
+          "key": "C",
+          "text": "%protein × 6,25"
+        },
+        {
+          "key": "D",
+          "text": "%abu ÷ %air"
+        },
+        {
+          "key": "E",
+          "text": "100% × %lemak"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Sisa persentase setelah seluruh komponen makro lainnya ditentukan secara analitik disebut karbohidrat by difference.",
+      "trick": "Karbo = 100% - (A+A+P+L).",
+      "trap": "Mudah dan sering dipakai di laporan QC pangan."
+    },
+    {
+      "id": 95,
+      "category": "APL",
+      "topic": "Mikrobiologi - Sterilisasi",
+      "text": "Kondisi standar sterilisasi basah menggunakan autoklaf untuk mematikan mikroba termasuk endospora bakteri adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "60°C selama 10 menit"
+        },
+        {
+          "key": "B",
+          "text": "121°C pada tekanan ~15 psi (1 atm lebih) selama 15–20 menit"
+        },
+        {
+          "key": "C",
+          "text": "0°C selama 24 jam"
+        },
+        {
+          "key": "D",
+          "text": "37°C selama 1 jam"
+        },
+        {
+          "key": "E",
+          "text": "25°C tanpa tekanan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Uap jenuh bertekanan tinggi jauh lebih efektif membunuh spora daripada air mendidih biasa 100°C.",
+      "trick": "Autoklaf = 121°C | 15 psi | 15 menit.",
+      "trap": "Cek efektivitas memakai indikator tape/biologis."
+    },
+    {
+      "id": 96,
+      "category": "APL",
+      "topic": "Mikrobiologi - Aseptik",
+      "text": "Penanganan cawan petri dan inokulasi bakteri dilakukan di dalam Laminar Air Flow (LAF) atau dekat api Bunsen untuk...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mempercepat pertumbuhan jamur liar."
+        },
+        {
+          "key": "B",
+          "text": "Mencegah kontaminasi mikroorganisme dari udara sekitar ke sampel/media."
+        },
+        {
+          "key": "C",
+          "text": "Mengeringkan sampel hingga hangus."
+        },
+        {
+          "key": "D",
+          "text": "Mengubah pH media."
+        },
+        {
+          "key": "E",
+          "text": "Memanaskan tangan analis."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Teknik aseptik menjaga kemurnian kultur dan keabsahan hasil uji mikrobiologi.",
+      "trick": "LAF / dekat Bunsen = cegah kontaminasi.",
+      "trap": "Untuk mikroba patogen berisiko gunakan Biosafety Cabinet (BSC)."
+    },
+    {
+      "id": 97,
+      "category": "APL",
+      "topic": "Mikrobiologi - Pewarnaan Gram",
+      "text": "Pada hasil pewarnaan Gram yang berhasil, bakteri Gram positif tampak berwarna ... sedangkan Gram negatif tampak berwarna ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Merah muda ; Ungu"
+        },
+        {
+          "key": "B",
+          "text": "Ungu/biru tua ; Merah muda/merah"
+        },
+        {
+          "key": "C",
+          "text": "Hijau ; Kuning"
+        },
+        {
+          "key": "D",
+          "text": "Hitam ; Putih"
+        },
+        {
+          "key": "E",
+          "text": "Cokelat ; Bening"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dinding peptidoglikan tebal Gram positif menahan kompleks kristal violet–iodin sehingga tetap ungu.",
+      "trick": "Positif = Ungu (kristal violet) | Negatif = Merah muda (safranin).",
+      "trap": "Urutan zat: Kristal violet → Iodin → Alkohol → Safranin."
+    },
+    {
+      "id": 98,
+      "category": "APL",
+      "topic": "Mikrobiologi - Media",
+      "text": "Media pertumbuhan mikroba yang bersifat selektif dan diferensial sekaligus untuk mendeteksi bakteri koliform/Escherichia coli adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Air suling biasa"
+        },
+        {
+          "key": "B",
+          "text": "Agar MacConkey atau EMB (Eosin Methylene Blue)"
+        },
+        {
+          "key": "C",
+          "text": "Larutan garam dapur"
+        },
+        {
+          "key": "D",
+          "text": "Minyak goreng"
+        },
+        {
+          "key": "E",
+          "text": "Cuka makan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pada EMB, koloni E. coli sering menunjukkan kilap hijau metalik khas.",
+      "trick": "Koliform/E. coli = EMB / MacConkey.",
+      "trap": "PCA dipakai untuk hitung total (TPC/ALT)."
+    },
+    {
+      "id": 99,
+      "category": "APL",
+      "topic": "Mikrobiologi - TPC/ALT",
+      "text": "Pada uji Angka Lempeng Total (ALT/TPC), dijumpai 150 koloni pada cawan petri dengan pengenceran $10^{-2}$ dari 1 mL sampel cair. Jumlah koloni sampel adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1,5 × 10² CFU/mL"
+        },
+        {
+          "key": "B",
+          "text": "1,5 × 10³ CFU/mL"
+        },
+        {
+          "key": "C",
+          "text": "1,5 × 10⁴ CFU/mL"
+        },
+        {
+          "key": "D",
+          "text": "1,5 × 10⁵ CFU/mL"
+        },
+        {
+          "key": "E",
+          "text": "150 CFU/mL"
+        }
+      ],
+      "answer": "C",
+      "explanation": "CFU/mL = jumlah koloni × (1 / faktor pengenceran) = 150 × 10² = 15.000 = 1,5 × 10⁴ CFU/mL.",
+      "trick": "Koloni × kebalikan pengenceran.",
+      "trap": "Rentang cawan yang layak dihitung umumnya 25–250 (atau 30–300) koloni."
+    },
+    {
+      "id": 100,
+      "category": "APL",
+      "topic": "Mikrobiologi - MPN",
+      "text": "Metode Most Probable Number (MPN) dalam laboratorium pengujian air paling lazim digunakan untuk mendeteksi dan memperkirakan jumlah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ion besi terlarut"
+        },
+        {
+          "key": "B",
+          "text": "Bakteri koliform / fecal coliform (indikator cemaran tinja)"
+        },
+        {
+          "key": "C",
+          "text": "Kadar abu total"
+        },
+        {
+          "key": "D",
+          "text": "Massa jenis air"
+        },
+        {
+          "key": "E",
+          "text": "Panjang gelombang sinar"
+        }
+      ],
+      "answer": "B",
+      "explanation": "MPN menggunakan seri tabung berisi media cair dan tabung Durham untuk mengamati kekeruhan serta pembentukan gas.",
+      "trick": "MPN = koliform (tabung Durham + gas).",
+      "trap": "Hasil dibaca menggunakan tabel indeks MPN standar."
+    }
+  ]
+}
