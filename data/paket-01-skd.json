@@ -1,0 +1,3714 @@
+{
+  "id": "paket-01-skd",
+  "type": "SKD",
+  "title": "Paket 01 — SKD Lengkap (110 Soal)",
+  "description": "Simulasi SKD penuh standar KepmenPANRB 674/2026: 30 TWK, 35 TIU, dan 45 TKP dengan durasi 100 menit serta pembahasan mendetail (konsep, rumus cepat, dan jebakan).",
+  "durationMin": 100,
+  "passing": {
+    "TWK": 65,
+    "TIU": 80,
+    "TKP": 166
+  },
+  "questions": [
+    {
+      "id": 1,
+      "category": "TWK",
+      "topic": "Integritas",
+      "text": "Saat menjadi panitia pengadaan alat tulis kantor, seorang rekan menyarankan menaikkan angka kuitansi sedikit agar selisihnya dapat menutup biaya konsumsi rapat mendadak tanpa revisi anggaran. Sikap paling berintegritas adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyetujui selama tidak ada uang yang masuk ke kantong pribadi."
+        },
+        {
+          "key": "B",
+          "text": "Menolak usulan tersebut dan mengusulkan penyelesaian biaya konsumsi melalui mekanisme revisi atau pos anggaran resmi."
+        },
+        {
+          "key": "C",
+          "text": "Membiarkan rekan tersebut mengurus kuitansi agar diri sendiri tidak terlibat langsung."
+        },
+        {
+          "key": "D",
+          "text": "Menyetujui dengan membuat catatan pribadi sebagai bukti pertanggungjawaban."
+        },
+        {
+          "key": "E",
+          "text": "Menunda seluruh pengadaan hingga tahun anggaran berikutnya."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Integritas menuntut kepatuhan penuh pada hukum dan prosedur administrasi. Manipulasi kuitansi (mark-up) tetap dikategorikan pelanggaran keuangan meski digunakan untuk kepentingan organisasi.",
+      "trick": "Tolak segala bentuk mark-up atau SPJ fiktif tanpa memandang tujuannya.",
+      "trap": "Opsi A menjebak dengan dalih 'bukan untuk pribadi' — dalam aturan antikorupsi, niat baik tidak membenarkan cara curang."
+    },
+    {
+      "id": 2,
+      "category": "TWK",
+      "topic": "Integritas",
+      "text": "Seorang wali murid menitipkan amplop berisi uang di meja kerja Anda sebagai tanda terima kasih setelah layanan administrasi selesai dengan cepat. Langkah paling tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerimanya untuk disumbangkan ke kas kelas."
+        },
+        {
+          "key": "B",
+          "text": "Menyimpannya sementara lalu memakainya saat ada kegiatan sekolah."
+        },
+        {
+          "key": "C",
+          "text": "Menolak atau mengembalikan secara santun; bila pemberi sudah pergi dan sulit dihubungi, melaporkannya ke Unit Pengendalian Gratifikasi (UPG) atau atasan."
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan lain menyimpannya agar tidak dianggap menerima sendiri."
+        },
+        {
+          "key": "E",
+          "text": "Menerimanya diam-diam karena nilainya tidak terlalu besar."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Segala pemberian terkait jabatan atau layanan berpotensi menjadi gratifikasi. ASN wajib menolak secara santun dan melaporkan melalui mekanisme UPG apabila pengembalian langsung tidak memungkinkan.",
+      "trick": "Kunci gratifikasi: tolak santun → kembalikan → lapor UPG.",
+      "trap": "Nominal kecil maupun dipakai untuk kas bersama tetap tidak menggugurkan status gratifikasi."
+    },
+    {
+      "id": 3,
+      "category": "TWK",
+      "topic": "Integritas",
+      "text": "Rekan kerja meminta kata sandi akun e-Kinerja Anda untuk mengunduh format dokumen karena akunnya sedang terkunci. Sikap yang tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberikan kata sandi sementara lalu menggantinya minggu depan."
+        },
+        {
+          "key": "B",
+          "text": "Menolak memberikan kata sandi, namun membantu mengunduhkan dokumen yang dibutuhkan melalui akun Anda sendiri."
+        },
+        {
+          "key": "C",
+          "text": "Menulis kata sandi pada catatan tempel di meja bersama."
+        },
+        {
+          "key": "D",
+          "text": "Menyetujui jika rekan berjanji tidak membuka menu lain."
+        },
+        {
+          "key": "E",
+          "text": "Meminta operator menyamakan kata sandi semua pegawai."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kredensial akun ASN bersifat pribadi dan melekat pada tanggung jawab hukum pemiliknya. Membantu kebutuhan rekan tetap bisa dilakukan tanpa menyerahkan akses akun.",
+      "trick": "Pisahkan antara menjaga rahasia akun dan sikap kooperatif membantu tugas.",
+      "trap": "Opsi A sering terasa 'solutif', padahal membuka celah penyalahgunaan akun."
+    },
+    {
+      "id": 4,
+      "category": "TWK",
+      "topic": "Integritas",
+      "text": "Anda menemukan kekeliruan kecil pada data laporan yang telah Anda kirimkan ke pimpinan sebelum rapat dimulai. Tindakan paling mencerminkan kejujuran profesional adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkan laporan tersebut berharap tidak ada yang memperhatikan."
+        },
+        {
+          "key": "B",
+          "text": "Menyalahkan rekan yang mengirim data mentah."
+        },
+        {
+          "key": "C",
+          "text": "Segera mengoreksi data, melapor jujur kepada pimpinan sebelum rapat, dan mengirim versi revisi dengan keterangan jelas."
+        },
+        {
+          "key": "D",
+          "text": "Diam-diam mengganti file di folder tanpa memberi tahu siapa pun."
+        },
+        {
+          "key": "E",
+          "text": "Menunggu hingga rapat selesai baru memperbaiki bila ditanya."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Integritas mencakup keberanian mengakui kesalahan lebih dini dan memperbaikinya secara transparan agar pimpinan tidak mengambil keputusan dari data keliru.",
+      "trick": "Salah data → koreksi cepat → lapor terbuka → kirim revisi berlabel.",
+      "trap": "Mengganti file diam-diam (D) berisiko membuat pimpinan memegang versi lama saat rapat."
+    },
+    {
+      "id": 5,
+      "category": "TWK",
+      "topic": "Integritas",
+      "text": "Seorang rekan meminta Anda menitip absensi kehadirannya hari ini dengan alasan kemarin ia lembur hingga malam sehingga merasa 'impas'. Sikap paling tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membantu sekali ini saja karena menghargai pengorbanan lemburnya."
+        },
+        {
+          "key": "B",
+          "text": "Menolak dengan sopan dan menyarankan ia mengajukan izin atau keterangan resmi sesuai prosedur kepegawaian."
+        },
+        {
+          "key": "C",
+          "text": "Melakukan titip absen sambil mencatatnya di buku pribadi."
+        },
+        {
+          "key": "D",
+          "text": "Mengabaikan pesannya tanpa membalas apa pun."
+        },
+        {
+          "key": "E",
+          "text": "Melaporkannya langsung ke inspektorat sebelum memberi peringatan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Presensi adalah bukti akuntabilitas jam kerja. Lembur tidak dapat dijadikan alasan memanipulasi kehadiran pada hari lain di luar mekanisme resmi.",
+      "trick": "Kejujuran administratif bersifat mutlak, bukan transaksi 'impas'.",
+      "trap": "Opsi A memicu pembenaran pelanggaran disiplin."
+    },
+    {
+      "id": 6,
+      "category": "TWK",
+      "topic": "Integritas",
+      "text": "Dalam sebuah pengadaan, perusahaan milik kerabat Anda ikut menjadi salah satu peserta penawaran. Sebagai pejabat pemeriksa berkas, tindakan terbaik adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap menilai berkas kerabat tersebut dengan standar lebih longgar."
+        },
+        {
+          "key": "B",
+          "text": "Mengungkapkan potensi benturan kepentingan kepada pimpinan dan mengundurkan diri dari proses penilaian untuk menjaga objektivitas."
+        },
+        {
+          "key": "C",
+          "text": "Diam saja karena Anda yakin bisa bersikap adil."
+        },
+        {
+          "key": "D",
+          "text": "Membocorkan standar penilaian kepada kerabat agar bersaing sehat."
+        },
+        {
+          "key": "E",
+          "text": "Langsung menggugurkan perusahaan kerabat tanpa alasan administratif."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Benturan kepentingan (conflict of interest) wajib diungkapkan secara terbuka dan dihindari melalui pengunduran diri dari pengambilan keputusan terkait.",
+      "trick": "Ada hubungan keluarga dalam tender/seleksi = lapor & tarik diri.",
+      "trap": "Opsi C ('yakin bisa adil') tetap melanggar prinsip pencegahan benturan kepentingan."
+    },
+    {
+      "id": 7,
+      "category": "TWK",
+      "topic": "Pancasila",
+      "text": "Keputusan pembagian jadwal piket dan tugas kepanitiaan sekolah diambil melalui rapat bersama agar setiap guru dapat menyampaikan aspirasi hingga tercapai mufakat. Nilai ini merupakan pengamalan sila...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ketuhanan Yang Maha Esa"
+        },
+        {
+          "key": "B",
+          "text": "Kemanusiaan yang Adil dan Beradab"
+        },
+        {
+          "key": "C",
+          "text": "Persatuan Indonesia"
+        },
+        {
+          "key": "D",
+          "text": "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan"
+        },
+        {
+          "key": "E",
+          "text": "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Musyawarah untuk mufakat, menghargai pendapat orang lain, dan menerima keputusan bersama adalah ciri khas Sila ke-4.",
+      "trick": "Kata kunci: musyawarah, rapat, voting, mufakat → Sila ke-4.",
+      "trap": "Jangan tertukar dengan Sila ke-3 (persatuan) yang fokus pada keutuhan bangsa."
+    },
+    {
+      "id": 8,
+      "category": "TWK",
+      "topic": "Pancasila",
+      "text": "Pemerintah memprioritaskan pembangunan jaringan internet dan distribusi buku ke sekolah-sekolah di wilayah 3T agar mutu pendidikan merata. Kebijakan ini paling kuat mencerminkan sila...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sila ke-1"
+        },
+        {
+          "key": "B",
+          "text": "Sila ke-2"
+        },
+        {
+          "key": "C",
+          "text": "Sila ke-3"
+        },
+        {
+          "key": "D",
+          "text": "Sila ke-4"
+        },
+        {
+          "key": "E",
+          "text": "Sila ke-5"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Pemerataan fasilitas publik, pengurangan ketimpangan, dan jaminan akses setara bagi seluruh rakyat adalah inti Sila ke-5: Keadilan Sosial.",
+      "trick": "Kata kunci: pemerataan, fasilitas publik, kesejahteraan, 3T → Sila ke-5.",
+      "trap": "Sila ke-2 menekankan martabat & hak asasi kemanusiaan individu, sedangkan Sila ke-5 menekankan distribusi keadilan sosial."
+    },
+    {
+      "id": 9,
+      "category": "TWK",
+      "topic": "Pancasila",
+      "text": "Seorang ASN memfasilitasi rekan kerja berbeda agama agar dapat menjalankan ibadah tepat waktu tanpa hambatan pada saat kegiatan kedinasan berlangsung. Tindakan ini mengamalkan sila...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sila ke-1"
+        },
+        {
+          "key": "B",
+          "text": "Sila ke-2"
+        },
+        {
+          "key": "C",
+          "text": "Sila ke-3"
+        },
+        {
+          "key": "D",
+          "text": "Sila ke-4"
+        },
+        {
+          "key": "E",
+          "text": "Sila ke-5"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Menghormati kebebasan beribadah dan menjaga kerukunan antarumat beragama merupakan wujud nyata Sila ke-1.",
+      "trick": "Kata kunci: ibadah, toleransi agama, kebebasan berkeyakinan → Sila ke-1.",
+      "trap": "Toleransi budaya/suku mengarah ke Sila ke-3, sedangkan ibadah/agama mengarah ke Sila ke-1."
+    },
+    {
+      "id": 10,
+      "category": "TWK",
+      "topic": "Pancasila",
+      "text": "Ketika terjadi bencana alam di provinsi lain, pegawai di sebuah instansi secara sukarela menggalang bantuan tanpa memandang asal suku maupun agama korban. Sikap ini paling sesuai dengan sila...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sila ke-1"
+        },
+        {
+          "key": "B",
+          "text": "Sila ke-2"
+        },
+        {
+          "key": "C",
+          "text": "Sila ke-3"
+        },
+        {
+          "key": "D",
+          "text": "Sila ke-4"
+        },
+        {
+          "key": "E",
+          "text": "Sila ke-5"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kepedulian kemanusiaan, tenggang rasa, dan menolong sesama manusia atas dasar kesetaraan martabat mencerminkan Sila ke-2: Kemanusiaan yang Adil dan Beradab.",
+      "trick": "Kata kunci: solidaritas kemanusiaan, donasi bencana, anti-diskriminasi → Sila ke-2.",
+      "trap": "Hati-hati tertukar dengan Sila ke-5; donasi sukarela antarmanusia lebih erat dengan nilai kemanusiaan (Sila ke-2)."
+    },
+    {
+      "id": 11,
+      "category": "TWK",
+      "topic": "Pancasila",
+      "text": "Mengutamakan kepentingan bangsa dan negara di atas kepentingan pribadi maupun golongan saat muncul perbedaan sikap di masyarakat merupakan penerapan sila...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sila ke-1"
+        },
+        {
+          "key": "B",
+          "text": "Sila ke-2"
+        },
+        {
+          "key": "C",
+          "text": "Sila ke-3"
+        },
+        {
+          "key": "D",
+          "text": "Sila ke-4"
+        },
+        {
+          "key": "E",
+          "text": "Sila ke-5"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Menempatkan persatuan, kesatuan, dan kepentingan bersama bangsa di atas kepentingan sempit adalah esensi Sila ke-3.",
+      "trick": "Kata kunci: keutuhan NKRI, kepentingan bangsa > golongan → Sila ke-3.",
+      "trap": "Opsi sila ke-4 lebih tepat bila menekankan mekanisme rapat atau musyawarah."
+    },
+    {
+      "id": 12,
+      "category": "TWK",
+      "topic": "Pancasila",
+      "text": "Kedudukan Pancasila sebagai dasar negara (philosophische grondslag) memiliki konsekuensi hukum bahwa...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pancasila hanya menjadi pedoman moral yang tidak mengikat undang-undang."
+        },
+        {
+          "key": "B",
+          "text": "Seluruh peraturan perundang-undangan di Indonesia tidak boleh bertentangan dengan nilai-nilai Pancasila."
+        },
+        {
+          "key": "C",
+          "text": "Pancasila dapat diubah sewaktu-waktu melalui peraturan pemerintah."
+        },
+        {
+          "key": "D",
+          "text": "UUD 1945 berkedudukan lebih tinggi dari nilai dasar Pancasila."
+        },
+        {
+          "key": "E",
+          "text": "Peraturan daerah boleh mengabaikan Pancasila selama disetujui DPRD."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sebagai sumber dari segala sumber hukum negara, setiap norma hukum mulai dari UUD, UU, hingga Perda wajib selaras dengan Pancasila.",
+      "trick": "Dasar negara = sumber dari segala sumber hukum.",
+      "trap": "Pancasila bersifat tetap dan tidak dapat diubah seperti pasal-pasal batang tubuh."
+    },
+    {
+      "id": 13,
+      "category": "TWK",
+      "topic": "UUD 1945",
+      "text": "Pasal 7C UUD 1945 menegaskan bahwa Presiden tidak dapat membubarkan Dewan Perwakilan Rakyat (DPR). Tujuan utama ketentuan ini adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjadikan DPR sebagai lembaga tertinggi di atas Presiden."
+        },
+        {
+          "key": "B",
+          "text": "Menjaga keseimbangan kekuasaan (checks and balances) agar tidak ada dominasi satu lembaga atas lembaga lain."
+        },
+        {
+          "key": "C",
+          "text": "Menghapus hak Presiden dalam mengajukan rancangan undang-undang."
+        },
+        {
+          "key": "D",
+          "text": "Membuat Presiden bertanggung jawab kepada DPR setiap bulan."
+        },
+        {
+          "key": "E",
+          "text": "Mengurangi peran Mahkamah Konstitusi dalam sistem ketatanegaraan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pasca-amandemen UUD 1945, kedudukan Presiden dan DPR setara dan saling mengawasi dalam sistem presidensial.",
+      "trick": "Pasal 7C = perlindungan independensi DPR & prinsip checks and balances.",
+      "trap": "MPR pun kini bukan lagi lembaga tertinggi negara, melainkan setara dengan lembaga tinggi lain."
+    },
+    {
+      "id": 14,
+      "category": "TWK",
+      "topic": "UUD 1945",
+      "text": "Pasal 31 ayat (1) UUD 1945 menyatakan setiap warga negara berhak mendapat pendidikan. Implikasi langsung bagi negara adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan seluruh pembiayaan pendidikan dasar kepada masyarakat."
+        },
+        {
+          "key": "B",
+          "text": "Menjamin akses pendidikan bagi warga dan mengalokasikan anggaran pendidikan sekurang-kurangnya 20% dari APBN dan APBD."
+        },
+        {
+          "key": "C",
+          "text": "Membatasi pendidikan menengah hanya untuk daerah berpenduduk padat."
+        },
+        {
+          "key": "D",
+          "text": "Menghapus keberadaan satuan pendidikan swasta."
+        },
+        {
+          "key": "E",
+          "text": "Mewajibkan siswa bekerja untuk membiayai sekolah dasar."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hak pendidikan warga diiringi kewajiban negara membiayai pendidikan dasar dan memprioritaskan anggaran pendidikan minimal 20% APBN/APBD (Pasal 31 ayat 4).",
+      "trick": "Pasal 31 ayat (4): minimal 20% anggaran pendidikan.",
+      "trap": "Pastikan tidak tertukar dengan Pasal 34 (fakir miskin & jaminan sosial)."
+    },
+    {
+      "id": 15,
+      "category": "TWK",
+      "topic": "UUD 1945",
+      "text": "Lembaga negara yang berwenang menguji undang-undang terhadap Undang-Undang Dasar 1945 (judicial review) adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mahkamah Agung"
+        },
+        {
+          "key": "B",
+          "text": "Mahkamah Konstitusi"
+        },
+        {
+          "key": "C",
+          "text": "Komisi Yudisial"
+        },
+        {
+          "key": "D",
+          "text": "DPR"
+        },
+        {
+          "key": "E",
+          "text": "BPK"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sesuai Pasal 24C UUD 1945, Mahkamah Konstitusi berwenang menguji UU terhadap UUD. Adapun peraturan di bawah UU terhadap UU diuji oleh Mahkamah Agung.",
+      "trick": "UU vs UUD → MK. Di bawah UU (PP/Perpres/Perda) vs UU → MA.",
+      "trap": "Pasangan paling sering ditukar di TWK adalah kewenangan MK dan MA."
+    },
+    {
+      "id": 16,
+      "category": "TWK",
+      "topic": "UUD 1945",
+      "text": "Dalam sistem presidensial Indonesia pasca-amandemen, Presiden dan Wakil Presiden dipilih secara langsung oleh rakyat dengan tujuan utama...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghapus seluruh peran partai politik dalam pemilu."
+        },
+        {
+          "key": "B",
+          "text": "Memperkuat legitimasi demokratis serta stabilitas pemerintahan presidensial."
+        },
+        {
+          "key": "C",
+          "text": "Menjadikan Presiden kebal terhadap seluruh mekanisme hukum."
+        },
+        {
+          "key": "D",
+          "text": "Menghilangkan fungsi pengawasan DPR terhadap anggaran negara."
+        },
+        {
+          "key": "E",
+          "text": "Mengalihkan kewenangan yudikatif kepada eksekutif."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Mandat langsung dari rakyat menjadikan Presiden tidak mudah dijatuhkan oleh dinamika koalisi di parlemen kecuali melalui mekanisme konstitusional (impeachment).",
+      "trick": "Pemilu langsung Presiden = legitimasi kuat + masa jabatan tetap (fixed term).",
+      "trap": "Partai politik tetap berperan sebagai pengusung pasangan calon."
+    },
+    {
+      "id": 17,
+      "category": "TWK",
+      "topic": "UUD 1945",
+      "text": "Bentuk negara Indonesia menurut Pasal 1 ayat (1) UUD 1945 adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Negara serikat dengan pemerintahan parlementer."
+        },
+        {
+          "key": "B",
+          "text": "Negara kesatuan yang berbentuk republik."
+        },
+        {
+          "key": "C",
+          "text": "Negara federasi yang berbentuk monarki konstitusional."
+        },
+        {
+          "key": "D",
+          "text": "Negara persemakmuran dengan sistem presidensial."
+        },
+        {
+          "key": "E",
+          "text": "Negara konfederasi dengan otonomi mutlak."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pasal 1 ayat (1) UUD 1945 menegaskan secara eksplisit: Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.",
+      "trick": "Bentuk negara = Kesatuan; Bentuk pemerintahan = Republik.",
+      "trap": "Jangan tertukar antara 'bentuk negara' (kesatuan) dan 'sistem pemerintahan' (presidensial)."
+    },
+    {
+      "id": 18,
+      "category": "TWK",
+      "topic": "NKRI & Otonomi",
+      "text": "Dalam penyelenggaraan otonomi daerah, urusan pemerintahan absolut yang tetap menjadi kewenangan penuh pemerintah pusat mencakup...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kebersihan kota dan pengelolaan taman."
+        },
+        {
+          "key": "B",
+          "text": "Pertahanan, keamanan, politik luar negeri, yustisi, moneter/fiskal nasional, dan agama."
+        },
+        {
+          "key": "C",
+          "text": "Pengelolaan pasar rakyat daerah."
+        },
+        {
+          "key": "D",
+          "text": "Penyelenggaraan parkir dan retribusi daerah."
+        },
+        {
+          "key": "E",
+          "text": "Pemeliharaan jalan desa dan irigasi lokal."
+        }
+      ],
+      "answer": "B",
+      "explanation": "UU Pemerintahan Daerah membagi 6 urusan absolut yang mutlak dipegang pusat untuk menjaga keutuhan NKRI.",
+      "trick": "Hafalan 6 urusan pusat: Pol-Han-Kam-Yus-Mon-Ag (Politik LN, Pertahanan, Keamanan, Yustisi, Moneter/Fiskal, Agama).",
+      "trap": "Pendidikan dan kesehatan merupakan urusan konkuren (dibagi pusat dan daerah)."
+    },
+    {
+      "id": 19,
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "text": "Beredar pesan berantai yang menyudutkan suatu suku sehingga memicu ketegangan di grup warga. Tindakan yang paling mencerminkan sikap nasionalisme digital adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikut meneruskan pesan dengan catatan 'harap dicek'."
+        },
+        {
+          "key": "B",
+          "text": "Memverifikasi fakta dari sumber resmi, menghentikan penyebaran hoaks, dan mengajak menjaga kerukunan."
+        },
+        {
+          "key": "C",
+          "text": "Membalas provokasi dengan komentar kasar di media sosial."
+        },
+        {
+          "key": "D",
+          "text": "Menonaktifkan seluruh sarana komunikasi agar tidak terlibat."
+        },
+        {
+          "key": "E",
+          "text": "Hanya membela kelompok sendiri tanpa memeriksa kebenaran berita."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Nasionalisme di ruang digital diwujudkan melalui saring sebelum sharing agar tidak memicu disintegrasi bangsa.",
+      "trick": "Hoaks SARA → verifikasi → hentikan rantai → jaga persatuan.",
+      "trap": "Meneruskan dengan label 'mohon dicek' (A) tetap menyebarkan konten provokatif."
+    },
+    {
+      "id": 20,
+      "category": "TWK",
+      "topic": "Nasionalisme",
+      "text": "Makna paling penting dari Sumpah Pemuda 28 Oktober 1928 dalam perjalanan bangsa Indonesia adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyatukan seluruh partai politik menjadi satu partai tunggal."
+        },
+        {
+          "key": "B",
+          "text": "Mengubah pola perjuangan dari kedaerahan menjadi kesadaran persatuan nasional lintas suku dan daerah."
+        },
+        {
+          "key": "C",
+          "text": "Menghapus penggunaan seluruh bahasa daerah di Indonesia."
+        },
+        {
+          "key": "D",
+          "text": "Mendeklarasikan berdirinya pemerintahan negara Indonesia."
+        },
+        {
+          "key": "E",
+          "text": "Membentuk aliansi militer dengan negara tetangga."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sumpah Pemuda menjadi titik balik kebangkitan nasional karena menegaskan satu tanah air, satu bangsa, dan menjunjung bahasa persatuan.",
+      "trick": "Sumpah Pemuda = transformasi kedaerahan → nasional.",
+      "trap": "Opsi C salah karena bahasa daerah tetap dilestarikan sebagai kekayaan budaya."
+    },
+    {
+      "id": 21,
+      "category": "TWK",
+      "topic": "Bhinneka Tunggal Ika",
+      "text": "Dalam sebuah rapat kegiatan hari besar nasional di sekolah dengan latar budaya beragam, muncul perbedaan pendapat mengenai konsep acara. Sikap paling tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memilih konsep budaya mayoritas tanpa mendengar usulan lain."
+        },
+        {
+          "key": "B",
+          "text": "Membatalkan acara agar tidak ada perdebatan."
+        },
+        {
+          "key": "C",
+          "text": "Mengadakan musyawarah terbuka untuk merancang konsep inklusif yang menghormati keberagaman."
+        },
+        {
+          "key": "D",
+          "text": "Menyerahkan keputusan sepihak pada satu guru paling senior."
+        },
+        {
+          "key": "E",
+          "text": "Membuat acara terpisah untuk masing-masing suku."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bhinneka Tunggal Ika menuntut pengelolaan perbedaan secara inklusif dan setara agar memperkuat persatuan.",
+      "trick": "Keberagaman → dialog inklusif → persatuan.",
+      "trap": "Memisah acara per kelompok (E) justru menumbuhkan segregasi."
+    },
+    {
+      "id": 22,
+      "category": "TWK",
+      "topic": "Bela Negara",
+      "text": "Wujud bela negara yang paling relevan bagi seorang guru ASN dalam menjalankan tugas keseharian adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berdebat politik praktis di ruang guru selama jam dinas."
+        },
+        {
+          "key": "B",
+          "text": "Menyajikan pembelajaran bermutu, menjaga netralitas ASN, serta menanamkan nilai kebangsaan kepada siswa."
+        },
+        {
+          "key": "C",
+          "text": "Menolak seluruh teknologi pendidikan buatan luar negeri."
+        },
+        {
+          "key": "D",
+          "text": "Menyimpan bahan ajar agar tidak dipakai rekan lain."
+        },
+        {
+          "key": "E",
+          "text": "Mendahulukan agenda pribadi dibandingkan jam mengajar."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bela negara nonfisik diwujudkan dengan pengabdian sesuai profesi secara profesional, disiplin, dan berorientasi pada kemajuan bangsa.",
+      "trick": "Bela negara modern = pengabdian sesuai profesi + cinta tanah air yang rasional.",
+      "trap": "Opsi C menggambarkan sikap chauvinistik/menutup diri, bukan bela negara."
+    },
+    {
+      "id": 23,
+      "category": "TWK",
+      "topic": "Netralitas ASN",
+      "text": "Seorang kerabat yang mencalonkan diri pada pemilihan kepala daerah meminta Anda mengarahkan rekan kantor mendukungnya lewat grup kerja. Sikap terbaik adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membantu diam-diam di luar jam kerja."
+        },
+        {
+          "key": "B",
+          "text": "Menolak dengan santun dan menjelaskan kewajiban netralitas ASN."
+        },
+        {
+          "key": "C",
+          "text": "Meneruskan brosur kampanye ke grup tanpa berkomentar."
+        },
+        {
+          "key": "D",
+          "text": "Memasang dukungan di foto profil akun kedinasan."
+        },
+        {
+          "key": "E",
+          "text": "Mengajak rekan memilih calon lawan sebagai balasan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "ASN wajib bebas dari intervensi politik dan tidak berpihak kepada peserta pemilu/pilkada mana pun, baik di jam kerja maupun di luar jam kerja.",
+      "trick": "Netralitas ASN berlaku 24 jam, termasuk di media sosial pribadi.",
+      "trap": "Meneruskan brosur tanpa komentar (C) tetap dapat dinilai sebagai bentuk sosialisasi/kampanye."
+    },
+    {
+      "id": 24,
+      "category": "TWK",
+      "topic": "Anti-Korupsi",
+      "text": "Pimpinan menemukan penambahan hari perjalanan dinas fiktif pada laporan bawahan meski nilainya kecil. Tindakan sesuai prinsip antikorupsi adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menutup mata karena kinerjanya selama ini cukup baik."
+        },
+        {
+          "key": "B",
+          "text": "Menyuruh bawahan membagi selisih uang kepada tim."
+        },
+        {
+          "key": "C",
+          "text": "Menolak pengesahan laporan, mewajibkan perbaikan sesuai fakta, dan melakukan pembinaan disiplin sesuai ketentuan."
+        },
+        {
+          "key": "D",
+          "text": "Tetap menandatangani agar pencairan dana tidak tertunda."
+        },
+        {
+          "key": "E",
+          "text": "Membiarkan bendahara memotong gaji secara informal."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pemalsuan dokumen SPJ merupakan bentuk penyimpangan keuangan (fraud) tanpa memandang besar kecilnya nominal.",
+      "trick": "SPJ fiktif → tolak sahkan → koreksi fakta → pembinaan aturan.",
+      "trap": "Menoleransi nilai kecil adalah awal dari budaya korupsi yang lebih besar."
+    },
+    {
+      "id": 25,
+      "category": "TWK",
+      "topic": "Kalimat Efektif",
+      "text": "Manakah kalimat berikut yang paling EFEKTIF sesuai kaidah bahasa Indonesia baku?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bagi seluruh peserta rapat diwajibkan mengisi daftar hadir."
+        },
+        {
+          "key": "B",
+          "text": "Para guru-guru sedang menyusun perangkat ajar semester genap."
+        },
+        {
+          "key": "C",
+          "text": "Sekolah melaksanakan asesmen akhir semester secara terstruktur dan jujur."
+        },
+        {
+          "key": "D",
+          "text": "Agar supaya kegiatan berjalan tertib, maka panitia datang lebih awal."
+        },
+        {
+          "key": "E",
+          "text": "Rapat tersebut membahas tentang evaluasi program literasi sekolah."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Opsi C memiliki subjek (Sekolah), predikat (melaksanakan), objek (asesmen akhir semester), dan keterangan yang jelas serta hemat kata.",
+      "trick": "Cek 3 penyakit kalimat: tanpa subjek (kata 'Bagi'/'Dalam'), jamak ganda ('para guru-guru'), dan pleonasme ('agar supaya', 'membahas tentang').",
+      "trap": "Kata 'membahas' adalah kata kerja transitif, jadi langsung diikuti objek tanpa 'tentang'."
+    },
+    {
+      "id": 26,
+      "category": "TWK",
+      "topic": "Kalimat Efektif",
+      "text": "Perbaikan paling tepat untuk kalimat 'Para hadirin sekalian dimohon untuk dapat segera memasuki ruangan' adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hadirin dimohon segera memasuki ruangan."
+        },
+        {
+          "key": "B",
+          "text": "Para hadirin sekalian segera masuk ruangan."
+        },
+        {
+          "key": "C",
+          "text": "Kepada para hadirin agar segera memasuki ruangan."
+        },
+        {
+          "key": "D",
+          "text": "Hadirin semua dipersilakan untuk dapat masuk."
+        },
+        {
+          "key": "E",
+          "text": "Para hadirin diminta supaya segera masuk ruangan."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kata 'hadirin' sudah bermakna jamak sehingga penggunaan 'para' dan 'sekalian' mubazir. Frasa 'untuk dapat' juga cukup dipadatkan.",
+      "trick": "Hapus kata mubazir ganda: para + hadirin + sekalian → cukup 'Hadirin'.",
+      "trap": "Kata 'kepada' di awal kalimat (C) menghilangkan subjek kalimat."
+    },
+    {
+      "id": 27,
+      "category": "TWK",
+      "topic": "Ejaan Baku",
+      "text": "Manakah kelompok kata baku menurut KBBI yang SELURUHNYA tepat?",
+      "options": [
+        {
+          "key": "A",
+          "text": "apotik, resiko, aktifitas"
+        },
+        {
+          "key": "B",
+          "text": "apotek, risiko, aktivitas"
+        },
+        {
+          "key": "C",
+          "text": "apotek, resiko, aktivitas"
+        },
+        {
+          "key": "D",
+          "text": "apotik, risiko, aktivitas"
+        },
+        {
+          "key": "E",
+          "text": "apotek, risiko, aktifitas"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Penulisan baku yang diakui KBBI adalah apotek, risiko, dan aktivitas (serapan akhiran -ity menjadi -itas, namun bentuk aktif berubah menjadi v ketika mendapat akhiran -itas).",
+      "trick": "Ingat pasangan baku favorit CAT: apotek, risiko, aktivitas, praktik, izin, antre.",
+      "trap": "Opsi dengan 'resiko' dan 'aktifitas' adalah kesalahan ejaan sehari-hari paling umum."
+    },
+    {
+      "id": 28,
+      "category": "TWK",
+      "topic": "Ejaan Baku",
+      "text": "Penulisan kata depan dan imbuhan yang tepat terdapat pada kalimat...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Buku panduan itu sudah di simpan didalam lemari."
+        },
+        {
+          "key": "B",
+          "text": "Buku panduan itu sudah disimpan di dalam lemari."
+        },
+        {
+          "key": "C",
+          "text": "Buku panduan itu sudah di simpan di dalam lemari."
+        },
+        {
+          "key": "D",
+          "text": "Buku panduan itu sudah disimpan didalam lemari."
+        },
+        {
+          "key": "E",
+          "text": "Buku panduan itu sudah di-simpan di dalam lemari."
+        }
+      ],
+      "answer": "B",
+      "explanation": "'Disimpan' adalah kata kerja pasif (awalan di-) sehingga ditulis serangkai. 'Di dalam' menunjukkan keterangan tempat (kata depan) sehingga ditulis terpisah.",
+      "trick": "Tes cepat 'di': bisa diubah ke 'me-' → serangkai (disimpan/menyimpan). Menunjukkan tempat → pisah (di dalam).",
+      "trap": "Jangan memberi tanda hubung pada awalan di- kecuali diikuti huruf kapital/istilah asing tertentu."
+    },
+    {
+      "id": 29,
+      "category": "TWK",
+      "topic": "Bahasa Indonesia",
+      "text": "Ide pokok suatu paragraf umumnya dapat ditemukan pada...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kalimat utama yang merangkum inti pembahasan paragraf tersebut."
+        },
+        {
+          "key": "B",
+          "text": "Kalimat paling panjang di tengah paragraf."
+        },
+        {
+          "key": "C",
+          "text": "Kalimat terakhir yang berisi tanda tanya."
+        },
+        {
+          "key": "D",
+          "text": "Daftar contoh angka yang disebutkan secara berurutan."
+        },
+        {
+          "key": "E",
+          "text": "Judul buku tempat paragraf dikutip."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Ide pokok adalah gagasan inti yang mendasari pengembangan paragraf dan tercermin dalam kalimat utama (bisa di awal/deduktif, akhir/induktif, atau campuran).",
+      "trick": "Cari kalimat yang paling umum dan mencakup seluruh kalimat penjelas lainnya.",
+      "trap": "Kalimat yang berisi contoh rinci (misalnya/contohnya) selalu kalimat penjelas, bukan ide pokok."
+    },
+    {
+      "id": 30,
+      "category": "TWK",
+      "topic": "Anti-Radikalisme",
+      "text": "Ancaman radikalisme di lingkungan birokrasi perlu dicegah sejak dini. Sikap ASN yang paling tepat sebagai bentuk pencegahan adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyebarkan isu kecurigaan tanpa bukti kepada sesama pegawai."
+        },
+        {
+          "key": "B",
+          "text": "Menanamkan moderasi, memperkuat wawasan kebangsaan, serta membangun komunikasi kerja yang terbuka dan saling menghormati."
+        },
+        {
+          "key": "C",
+          "text": "Menolak seluruh kegiatan diskusi keagamaan di lingkungan kantor."
+        },
+        {
+          "key": "D",
+          "text": "Mengucilkan pegawai baru yang berbeda daerah asal."
+        },
+        {
+          "key": "E",
+          "text": "Membiarkan penyebaran narasi anti-Pancasila selama tidak mengganggu jam kerja."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pencegahan radikalisme dilakukan lewat penguatan ideologi Pancasila, literasi digital, toleransi, dan deteksi dini secara objektif.",
+      "trick": "Kunci anti-radikalisme: moderat + taat konstitusi + inklusif.",
+      "trap": "Bersikap reaktif atau menuduh tanpa bukti (A/D) justru merusak kohesi kerja."
+    },
+    {
+      "id": 31,
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "text": "Tentukan bilangan selanjutnya dari pola:\n5, 8, 14, 26, 50, ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "86"
+        },
+        {
+          "key": "B",
+          "text": "92"
+        },
+        {
+          "key": "C",
+          "text": "98"
+        },
+        {
+          "key": "D",
+          "text": "100"
+        },
+        {
+          "key": "E",
+          "text": "104"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Selisih antarbilangan berlipat dua: +3, +6, +12, +24, sehingga selisih berikutnya +48. Hasil: 50 + 48 = 98.",
+      "trick": "Pola alternatif: tiap suku = (suku sebelumnya × 2) − 2 → 50×2 − 2 = 98.",
+      "trap": "Hati-hati menjumlahkan +46 atau +50."
+    },
+    {
+      "id": 32,
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "text": "Tentukan bilangan selanjutnya dari pola:\n100, 96, 88, 76, 60, ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "38"
+        },
+        {
+          "key": "B",
+          "text": "40"
+        },
+        {
+          "key": "C",
+          "text": "42"
+        },
+        {
+          "key": "D",
+          "text": "44"
+        },
+        {
+          "key": "E",
+          "text": "48"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pengurangan bertambah 4 setiap langkah: −4, −8, −12, −16, sehingga langkah berikutnya −20. Hasil: 60 − 20 = 40.",
+      "trick": "Cek selalu selisih tingkat 1 lalu selisih tingkat 2 bila belum konstan.",
+      "trap": "Jangan sampai mengurangi 16 lagi (menghasilkan 44)."
+    },
+    {
+      "id": 33,
+      "category": "TIU",
+      "topic": "Deret Lompat",
+      "text": "Tentukan bilangan selanjutnya dari pola:\n2, 10, 4, 20, 8, 40, ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "12"
+        },
+        {
+          "key": "B",
+          "text": "14"
+        },
+        {
+          "key": "C",
+          "text": "16"
+        },
+        {
+          "key": "D",
+          "text": "50"
+        },
+        {
+          "key": "E",
+          "text": "80"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Terdapat dua seri berselang-seling: posisi ganjil (2, 4, 8, ...) selalu dikali 2 → 16. Posisi genap (10, 20, 40) juga dikali 2.",
+      "trick": "Jika angka naik-turun drastis, curigai pola lompat 1 (ganjil vs genap).",
+      "trap": "Opsi 80 adalah jebakan untuk posisi genap berikutnya, bukan posisi ganjil yang ditanyakan."
+    },
+    {
+      "id": 34,
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "text": "Tentukan bilangan selanjutnya dari pola:\n3, 6, 12, 24, 48, ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "72"
+        },
+        {
+          "key": "B",
+          "text": "84"
+        },
+        {
+          "key": "C",
+          "text": "96"
+        },
+        {
+          "key": "D",
+          "text": "100"
+        },
+        {
+          "key": "E",
+          "text": "108"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Deret geometri dengan rasio ×2: 3→6→12→24→48→96.",
+      "trick": "Rasio tetap r = 2 → suku berikutnya = 48 × 2 = 96.",
+      "trap": "Opsi 72 muncul bila keliru menjumlahkan 48 + 24."
+    },
+    {
+      "id": 35,
+      "category": "TIU",
+      "topic": "Deret Angka",
+      "text": "Tentukan bilangan selanjutnya dari pola:\n1, 1, 2, 3, 5, 8, 13, ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "18"
+        },
+        {
+          "key": "B",
+          "text": "20"
+        },
+        {
+          "key": "C",
+          "text": "21"
+        },
+        {
+          "key": "D",
+          "text": "24"
+        },
+        {
+          "key": "E",
+          "text": "26"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Deret Fibonacci: setiap suku merupakan jumlah dua suku tepat di depannya → 8 + 13 = 21.",
+      "trick": "Ciri Fibonacci: angka awal kembar (1, 1) lalu tumbuh dari penjumlahan dua suku sebelumnya.",
+      "trap": "Jangan menganggap polanya sekadar tambah ganjil/genap."
+    },
+    {
+      "id": 36,
+      "category": "TIU",
+      "topic": "Perbandingan Berbalik Nilai",
+      "text": "Renovasi perpustakaan sekolah dapat diselesaikan oleh 10 pekerja dalam 18 hari. Jika ditargetkan selesai dalam 12 hari, berapa TAMBAHAN pekerja yang dibutuhkan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 orang"
+        },
+        {
+          "key": "B",
+          "text": "4 orang"
+        },
+        {
+          "key": "C",
+          "text": "5 orang"
+        },
+        {
+          "key": "D",
+          "text": "8 orang"
+        },
+        {
+          "key": "E",
+          "text": "15 orang"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Total beban kerja = 10 × 18 = 180 hari-orang. Agar selesai 12 hari dibutuhkan 180 ÷ 12 = 15 pekerja total. Tambahan pekerja = 15 − 10 = 5 orang.",
+      "trick": "Rumus cepat tambahan: (Total baru) − (pekerja awal).",
+      "trap": "Opsi E (15 orang) adalah jebakan paling klasik — itu jumlah TOTAL, bukan tambahan!"
+    },
+    {
+      "id": 37,
+      "category": "TIU",
+      "topic": "Perbandingan Berbalik Nilai",
+      "text": "Sebuah kolam dapat dikuras habis oleh 6 pompa dalam 10 jam. Jika ingin habis dalam 4 jam, berapa TAMBAHAN pompa identik yang diperlukan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "6 pompa"
+        },
+        {
+          "key": "B",
+          "text": "8 pompa"
+        },
+        {
+          "key": "C",
+          "text": "9 pompa"
+        },
+        {
+          "key": "D",
+          "text": "12 pompa"
+        },
+        {
+          "key": "E",
+          "text": "15 pompa"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Total kerja = 6 × 10 = 60 pompa-jam. Untuk selesai 4 jam butuh 60 ÷ 4 = 15 pompa total. Tambahan = 15 − 6 = 9 pompa.",
+      "trick": "Semakin cepat waktu → semakin banyak pompa (berbalik nilai).",
+      "trap": "Lagi-lagi, baca kata 'TAMBAHAN' agar tidak terkecoh memilih 15 pompa."
+    },
+    {
+      "id": 38,
+      "category": "TIU",
+      "topic": "Perbandingan Berbalik Nilai",
+      "text": "Persediaan pakan ikan cukup untuk 20 ekor selama 15 hari. Jika ikan ditambah 10 ekor lagi, berapa hari persediaan pakan tersebut akan habis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "8 hari"
+        },
+        {
+          "key": "B",
+          "text": "9 hari"
+        },
+        {
+          "key": "C",
+          "text": "10 hari"
+        },
+        {
+          "key": "D",
+          "text": "12 hari"
+        },
+        {
+          "key": "E",
+          "text": "14 hari"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Total pakan = 20 × 15 = 300 porsi-hari. Jumlah ikan baru = 20 + 10 = 30 ekor. Lama habis = 300 ÷ 30 = 10 hari.",
+      "trick": "Selalu perhatikan apakah angka baru harus dijumlahkan dulu (20 + 10 = 30).",
+      "trap": "Jangan membagi 300 dengan 10 (itu ikan tambahannya, bukan total ikan)."
+    },
+    {
+      "id": 39,
+      "category": "TIU",
+      "topic": "Perbandingan Senilai",
+      "text": "Sebuah printer mampu mencetak 120 lembar dalam 4 menit. Berapa lembar yang dapat dicetak dalam 15 menit dengan kecepatan sama?",
+      "options": [
+        {
+          "key": "A",
+          "text": "360 lembar"
+        },
+        {
+          "key": "B",
+          "text": "400 lembar"
+        },
+        {
+          "key": "C",
+          "text": "450 lembar"
+        },
+        {
+          "key": "D",
+          "text": "480 lembar"
+        },
+        {
+          "key": "E",
+          "text": "520 lembar"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kecepatan cetak = 120 ÷ 4 = 30 lembar/menit. Dalam 15 menit = 30 × 15 = 450 lembar.",
+      "trick": "Cari nilai per 1 menit dulu agar hitungannya selalu bulat dan cepat.",
+      "trap": "Jangan sampai memakai rumus berbalik nilai untuk soal kecepatan produksi konstan."
+    },
+    {
+      "id": 40,
+      "category": "TIU",
+      "topic": "Perbandingan Senilai",
+      "text": "Jika 5 buku tulis seharga Rp35.000, berapakah harga 12 buku tulis yang sama?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp72.000"
+        },
+        {
+          "key": "B",
+          "text": "Rp78.000"
+        },
+        {
+          "key": "C",
+          "text": "Rp84.000"
+        },
+        {
+          "key": "D",
+          "text": "Rp88.000"
+        },
+        {
+          "key": "E",
+          "text": "Rp90.000"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Harga satuan = Rp35.000 ÷ 5 = Rp7.000. Harga 12 buku = 12 × Rp7.000 = Rp84.000.",
+      "trick": "Hitung harga 1 buah terlebih dahulu: 35k ÷ 5 = 7k → 7k × 12 = 84k.",
+      "trap": "Teliti perkalian 7 × 12 = 84 (jangan tertukar 78 atau 88)."
+    },
+    {
+      "id": 41,
+      "category": "TIU",
+      "topic": "Persentase & Diskon",
+      "text": "Sebuah tas dibanderol Rp160.000. Toko memberi diskon 25%, lalu pembeli memakai kupon potongan tambahan Rp8.000. Berapa persentase TOTAL POTONGAN terhadap harga awal?",
+      "options": [
+        {
+          "key": "A",
+          "text": "27%"
+        },
+        {
+          "key": "B",
+          "text": "28%"
+        },
+        {
+          "key": "C",
+          "text": "30%"
+        },
+        {
+          "key": "D",
+          "text": "32%"
+        },
+        {
+          "key": "E",
+          "text": "70%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Diskon 25% × 160.000 = Rp40.000. Total potongan = 40.000 + 8.000 = Rp48.000. Persentase = (48.000 ÷ 160.000) × 100% = 30%.",
+      "trick": "Ubah kupon ke persen: 8.000 ÷ 160.000 = 5%. Jadi 25% + 5% = 30%!",
+      "trap": "Opsi E (70%) adalah persentase harga yang harus DIBAYAR, bukan potongan."
+    },
+    {
+      "id": 42,
+      "category": "TIU",
+      "topic": "Persentase & Untung",
+      "text": "Pedagang membeli barang seharga Rp250.000 lalu menjualnya seharga Rp300.000. Berapa persentase keuntungannya terhadap harga beli?",
+      "options": [
+        {
+          "key": "A",
+          "text": "15%"
+        },
+        {
+          "key": "B",
+          "text": "16,7%"
+        },
+        {
+          "key": "C",
+          "text": "20%"
+        },
+        {
+          "key": "D",
+          "text": "25%"
+        },
+        {
+          "key": "E",
+          "text": "30%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Untung = Rp300.000 − Rp250.000 = Rp50.000. Persentase untung = (50.000 ÷ 250.000) × 100% = 20%.",
+      "trick": "Pembagi persentase untung/rugi SELALU harga beli (modal awal).",
+      "trap": "Opsi 16,7% muncul bila salah membagi 50.000 dengan harga jual 300.000."
+    },
+    {
+      "id": 43,
+      "category": "TIU",
+      "topic": "Persentase & Pajak",
+      "text": "Sebuah meja berharga Rp400.000 sebelum pajak. Jika dikenakan PPN 10%, berapa total yang harus dibayar pembeli?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp410.000"
+        },
+        {
+          "key": "B",
+          "text": "Rp420.000"
+        },
+        {
+          "key": "C",
+          "text": "Rp440.000"
+        },
+        {
+          "key": "D",
+          "text": "Rp450.000"
+        },
+        {
+          "key": "E",
+          "text": "Rp480.000"
+        }
+      ],
+      "answer": "C",
+      "explanation": "PPN 10% × Rp400.000 = Rp40.000. Total bayar = Rp400.000 + Rp40.000 = Rp440.000.",
+      "trick": "Tambah 10% = cukup kali 1,1 (geser koma satu kali lalu jumlahkan).",
+      "trap": "Jangan sampai mengurangi diskon (Rp360.000) padahal soal menyebut pajak (menambah harga)."
+    },
+    {
+      "id": 44,
+      "category": "TIU",
+      "topic": "Persentase",
+      "text": "Dari 40 siswa di kelas, sebanyak 30% memilih ekskul robotika. Berapa siswa yang TIDAK memilih ekskul robotika?",
+      "options": [
+        {
+          "key": "A",
+          "text": "12 siswa"
+        },
+        {
+          "key": "B",
+          "text": "18 siswa"
+        },
+        {
+          "key": "C",
+          "text": "24 siswa"
+        },
+        {
+          "key": "D",
+          "text": "28 siswa"
+        },
+        {
+          "key": "E",
+          "text": "32 siswa"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Yang tidak memilih = 100% − 30% = 70%. Jumlah = 70% × 40 = 28 siswa (atau 40 − 12 = 28 siswa).",
+      "trick": "Langsung hitung persentase komplemennya (70%) agar hanya 1 kali perkalian.",
+      "trap": "Opsi A (12 siswa) adalah yang MEMILIH robotika — baca kata 'TIDAK' dengan teliti."
+    },
+    {
+      "id": 45,
+      "category": "TIU",
+      "topic": "Hitung Cepat",
+      "text": "Hasil dari 25% × 80 + 150 ÷ 5 adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "40"
+        },
+        {
+          "key": "B",
+          "text": "45"
+        },
+        {
+          "key": "C",
+          "text": "50"
+        },
+        {
+          "key": "D",
+          "text": "55"
+        },
+        {
+          "key": "E",
+          "text": "60"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kerjakan perkalian dan pembagian dulu: (25% × 80 = 20) + (150 ÷ 5 = 30) = 50.",
+      "trick": "25% = 1/4, jadi 1/4 dari 80 langsung ketemu 20.",
+      "trap": "Jangan menjumlahkan 80 + 150 dulu sebelum perkalian/pembagian selesai."
+    },
+    {
+      "id": 46,
+      "category": "TIU",
+      "topic": "Jarak & Kecepatan",
+      "text": "Jarak Kota A ke Kota B adalah 210 km. Rio berangkat dari Kota A pukul 07.00 dengan kecepatan 50 km/jam, sedangkan Lila berangkat dari Kota B pada waktu yang sama menuju Kota A dengan kecepatan 55 km/jam. Pukul berapa mereka berpapasan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "08.30"
+        },
+        {
+          "key": "B",
+          "text": "08.45"
+        },
+        {
+          "key": "C",
+          "text": "09.00"
+        },
+        {
+          "key": "D",
+          "text": "09.15"
+        },
+        {
+          "key": "E",
+          "text": "09.30"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Berangkat bersamaan: Waktu = Jarak ÷ (v1 + v2) = 210 ÷ (50 + 55) = 210 ÷ 105 = 2 jam. Jadi 07.00 + 02.00 = 09.00.",
+      "trick": "Berpapasan = kecepatan DIJUMLAH.",
+      "trap": "Jangan mengurangi kecepatan (itu khusus soal menyusul)."
+    },
+    {
+      "id": 47,
+      "category": "TIU",
+      "topic": "Jarak & Kecepatan",
+      "text": "Jarak Kota K dan Kota L adalah 225 km. Arman berangkat dari K pukul 08.00 (50 km/jam). Setengah jam kemudian (08.30), Tari berangkat dari L menuju K (50 km/jam). Pukul berapa mereka berpapasan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10.00"
+        },
+        {
+          "key": "B",
+          "text": "10.15"
+        },
+        {
+          "key": "C",
+          "text": "10.30"
+        },
+        {
+          "key": "D",
+          "text": "10.45"
+        },
+        {
+          "key": "E",
+          "text": "11.00"
+        }
+      ],
+      "answer": "C",
+      "explanation": "1) Jarak curian Arman (0,5 jam) = 50 × 0,5 = 25 km. 2) Sisa jarak jam 08.30 = 225 − 25 = 200 km. 3) Waktu = 200 ÷ (50 + 50) = 2 jam. 4) Tambah ke jam orang kedua: 08.30 + 02.00 = 10.30.",
+      "trick": "Beda jam berangkat → kurangi jarak curian dulu, lalu tambah hasil ke jam ORANG KEDUA.",
+      "trap": "Jangan menambahkan 2 jam ke pukul 08.00 (itu menghasilkan 10.00 yang salah)."
+    },
+    {
+      "id": 48,
+      "category": "TIU",
+      "topic": "Jarak & Kecepatan",
+      "text": "Jarak Kota P dan Kota Q adalah 180 km. Dini berangkat dari P pukul 07.00 (40 km/jam). Nina berangkat dari Q pada waktu yang sama (50 km/jam). Pukul berapa mereka berpapasan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "08.30"
+        },
+        {
+          "key": "B",
+          "text": "08.45"
+        },
+        {
+          "key": "C",
+          "text": "09.00"
+        },
+        {
+          "key": "D",
+          "text": "09.15"
+        },
+        {
+          "key": "E",
+          "text": "09.30"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Waktu = 180 ÷ (40 + 50) = 180 ÷ 90 = 2 jam → 07.00 + 02.00 = 09.00.",
+      "trick": "Cek cepat: 40+50 = 90 km/jam, 180 km ditempuh dalam 2 jam.",
+      "trap": "Pastikan teliti membagi 180 dengan 90 = 2 jam tepat."
+    },
+    {
+      "id": 49,
+      "category": "TIU",
+      "topic": "Jarak & Kecepatan",
+      "text": "Wawan berangkat dari sekolah pukul 07.00 dengan kecepatan 40 km/jam. Danu menyusul dari tempat yang sama pukul 07.30 dengan kecepatan 60 km/jam. Pukul berapa Danu berhasil menyusul Wawan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "08.00"
+        },
+        {
+          "key": "B",
+          "text": "08.15"
+        },
+        {
+          "key": "C",
+          "text": "08.30"
+        },
+        {
+          "key": "D",
+          "text": "08.45"
+        },
+        {
+          "key": "E",
+          "text": "09.00"
+        }
+      ],
+      "answer": "C",
+      "explanation": "1) Jarak curian Wawan (0,5 jam) = 40 × 0,5 = 20 km. 2) Karena menyusul, kecepatan dikurangi: 60 − 40 = 20 km/jam. 3) Waktu = 20 ÷ 20 = 1 jam. 4) Tambah ke jam orang kedua: 07.30 + 01.00 = 08.30.",
+      "trick": "Menyusul = kecepatan DIKURANG (v2 − v1).",
+      "trap": "Jangan menjumlahkan kecepatan (itu untuk berpapasan)."
+    },
+    {
+      "id": 50,
+      "category": "TIU",
+      "topic": "Jarak & Kecepatan",
+      "text": "Sebuah bus menempuh jarak 150 km dengan kecepatan rata-rata 60 km/jam. Jika berangkat pukul 06.00 dan istirahat 15 menit di jalan, pukul berapa bus tiba?",
+      "options": [
+        {
+          "key": "A",
+          "text": "08.30"
+        },
+        {
+          "key": "B",
+          "text": "08.45"
+        },
+        {
+          "key": "C",
+          "text": "09.00"
+        },
+        {
+          "key": "D",
+          "text": "09.15"
+        },
+        {
+          "key": "E",
+          "text": "09.30"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Waktu tempuh murni = 150 ÷ 60 = 2,5 jam (2 jam 30 menit). Ditambah istirahat 15 menit = 2 jam 45 menit. Tiba pukul 06.00 + 02.45 = 08.45.",
+      "trick": "0,5 jam = 30 menit (bukan 50 menit!).",
+      "trap": "Banyak peserta salah mengubah 2,5 jam menjadi 2 jam 50 menit."
+    },
+    {
+      "id": 51,
+      "category": "TIU",
+      "topic": "Silogisme",
+      "text": "Perhatikan premis berikut:\n• Semua pegawai wajib mengikuti apel pagi.\n• Sebagian pegawai membawa sepeda.\n\nKesimpulan yang tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua orang yang membawa sepeda wajib apel pagi."
+        },
+        {
+          "key": "B",
+          "text": "Sebagian pegawai yang wajib apel pagi membawa sepeda."
+        },
+        {
+          "key": "C",
+          "text": "Semua pegawai membawa sepeda."
+        },
+        {
+          "key": "D",
+          "text": "Pegawai yang tidak membawa sepeda tidak wajib apel pagi."
+        },
+        {
+          "key": "E",
+          "text": "Tidak ada pegawai pembawa sepeda yang ikut apel pagi."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kombinasi premis 'Semua + Sebagian' selalu menghasilkan kesimpulan berawalan 'Sebagian' yang memuat irisan keduanya.",
+      "trick": "Rumus emas: Semua + Sebagian = Sebagian.",
+      "trap": "Opsi A salah karena terlalu luas (menggeneralisasi orang di luar pegawai)."
+    },
+    {
+      "id": 52,
+      "category": "TIU",
+      "topic": "Silogisme",
+      "text": "Perhatikan premis berikut:\n• Jika hari hujan deras, maka upacara bendera dibatalkan.\n• Pagi ini upacara bendera tidak dibatalkan.\n\nKesimpulan yang valid adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pagi ini hujan deras sebentar."
+        },
+        {
+          "key": "B",
+          "text": "Pagi ini tidak hujan deras."
+        },
+        {
+          "key": "C",
+          "text": "Upacara bendera dipindahkan ke aula."
+        },
+        {
+          "key": "D",
+          "text": "Besok upacara akan dibatalkan."
+        },
+        {
+          "key": "E",
+          "text": "Sebagian siswa tidak membawa payung."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Menggunakan Modus Tollens: P → Q, ¬Q, maka ¬P. Karena akibat (Q) tidak terjadi, maka syarat (P) juga tidak terjadi.",
+      "trick": "P → Q dan ¬Q selalu menyimpulkan ¬P.",
+      "trap": "Hindari opsi yang menambah informasi baru seperti 'sebentar' atau 'dipindahkan ke aula'."
+    },
+    {
+      "id": 53,
+      "category": "TIU",
+      "topic": "Silogisme",
+      "text": "Perhatikan premis berikut:\n• Semua guru IPA adalah pengajar sains.\n• Semua pengajar sains mengikuti bimtek laboratorium.\n\nKesimpulan yang tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua peserta bimtek laboratorium adalah guru IPA."
+        },
+        {
+          "key": "B",
+          "text": "Sebagian guru IPA tidak mengikuti bimtek laboratorium."
+        },
+        {
+          "key": "C",
+          "text": "Semua guru IPA mengikuti bimtek laboratorium."
+        },
+        {
+          "key": "D",
+          "text": "Hanya guru IPA yang mengikuti bimtek laboratorium."
+        },
+        {
+          "key": "E",
+          "text": "Tidak ada pengajar sains yang menjadi guru IPA."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Silogisme transitif: jika P → Q dan Q → R, maka P → R. Jadi semua guru IPA mengikuti bimtek laboratorium.",
+      "trick": "Coret penghubung tengah ('pengajar sains') lalu gabungkan sisanya.",
+      "trap": "Opsi A membalik implikasi secara keliru (tidak semua peserta bimtek pasti guru IPA)."
+    },
+    {
+      "id": 54,
+      "category": "TIU",
+      "topic": "Silogisme",
+      "text": "Perhatikan premis berikut:\n• Tidak ada siswa yang melanggar tata tertib mendapat penghargaan.\n• Dika mendapat penghargaan.\n\nKesimpulan yang tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dika adalah siswa yang melanggar tata tertib."
+        },
+        {
+          "key": "B",
+          "text": "Dika bukan siswa yang melanggar tata tertib."
+        },
+        {
+          "key": "C",
+          "text": "Semua siswa mendapat penghargaan."
+        },
+        {
+          "key": "D",
+          "text": "Dika tidak memiliki nilai bagus."
+        },
+        {
+          "key": "E",
+          "text": "Sebagian siswa yang mendapat penghargaan melanggar aturan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Premis pertama menyatakan himpunan pelanggar dan penerima penghargaan saling lepas. Karena Dika penerima penghargaan, ia pasti bukan pelanggar tata tertib.",
+      "trick": "Jika P dan Q saling lepas, maka anggota Q pasti bukan anggota P.",
+      "trap": "Jangan menambahkan asumsi tentang nilai akademik (D) yang tidak ada di premis."
+    },
+    {
+      "id": 55,
+      "category": "TIU",
+      "topic": "Silogisme",
+      "text": "Negasi (ingkaran) yang tepat dari pernyataan 'Semua peserta lulus ujian tepat waktu' adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak ada peserta yang lulus ujian tepat waktu."
+        },
+        {
+          "key": "B",
+          "text": "Semua peserta tidak lulus ujian tepat waktu."
+        },
+        {
+          "key": "C",
+          "text": "Ada peserta yang tidak lulus ujian tepat waktu."
+        },
+        {
+          "key": "D",
+          "text": "Sebagian peserta lulus ujian tepat waktu."
+        },
+        {
+          "key": "E",
+          "text": "Hanya satu peserta yang lulus ujian tepat waktu."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Ingkaran dari pernyataan universal ('Semua P adalah Q') adalah pernyataan eksistensial negatif ('Ada/Sebagian P yang bukan Q').",
+      "trick": "Negasi 'Semua' = 'Ada yang tidak', BUKAN 'Tidak ada'.",
+      "trap": "Opsi A dan B terlalu ekstrem sebagai negasi logika."
+    },
+    {
+      "id": 56,
+      "category": "TIU",
+      "topic": "Penalaran Analitik",
+      "text": "Lima siswa (Dina, Edo, Fani, Gilang, Hadi) menyelesaikan tugas dengan urutan:\n• Edo selesai lebih dulu dari Fani, tetapi setelah Dina.\n• Gilang selesai paling akhir.\n• Hadi selesai tepat sebelum Dina.\n\nSiapa yang selesai pada urutan KEDUA?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hadi"
+        },
+        {
+          "key": "B",
+          "text": "Dina"
+        },
+        {
+          "key": "C",
+          "text": "Edo"
+        },
+        {
+          "key": "D",
+          "text": "Fani"
+        },
+        {
+          "key": "E",
+          "text": "Gilang"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gabungkan semua petunjuk: (Hadi, Dina) + (Dina, Edo, Fani) + (..., Gilang) = 1. Hadi, 2. Dina, 3. Edo, 4. Fani, 5. Gilang. Urutan kedua = Dina.",
+      "trick": "Selalu tulis garis urutan 1–2–3–4–5 di kertas coretan.",
+      "trap": "Hadi ada di urutan pertama, bukan kedua."
+    },
+    {
+      "id": 57,
+      "category": "TIU",
+      "topic": "Penalaran Analitik",
+      "text": "Empat buku (Matematika, IPA, IPS, Bahasa) disusun di rak dari kiri ke kanan:\n• IPA di sebelah kiri IPS, namun di sebelah kanan Matematika.\n• Bahasa diletakkan paling kanan.\n\nBuku apa yang terletak di urutan KEDUA dari kiri?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Matematika"
+        },
+        {
+          "key": "B",
+          "text": "IPA"
+        },
+        {
+          "key": "C",
+          "text": "IPS"
+        },
+        {
+          "key": "D",
+          "text": "Bahasa"
+        },
+        {
+          "key": "E",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Susunan dari kiri ke kanan: 1. Matematika, 2. IPA, 3. IPS, 4. Bahasa. Urutan kedua dari kiri adalah IPA.",
+      "trick": "Terjemahkan 'di kiri' sebagai tanda '<', maka Matematika < IPA < IPS < Bahasa.",
+      "trap": "Periksa arah pertanyaan: dari KIRI, bukan dari kanan."
+    },
+    {
+      "id": 58,
+      "category": "TIU",
+      "topic": "Penalaran Analitik",
+      "text": "Tiga rekan (A, B, C) memiliki jadwal piket berbeda pada hari Senin, Rabu, dan Jumat.\n• A tidak piket hari Senin.\n• B piket tepat setelah hari piket A.\n\nPada hari apa C piket?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Senin"
+        },
+        {
+          "key": "B",
+          "text": "Selasa"
+        },
+        {
+          "key": "C",
+          "text": "Rabu"
+        },
+        {
+          "key": "D",
+          "text": "Jumat"
+        },
+        {
+          "key": "E",
+          "text": "Sabtu"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Karena B tepat setelah A dan A bukan Senin, maka A = Rabu dan B = Jumat. Tersisa C = Senin.",
+      "trick": "Cari pasangan berurutan (A lalu B) terlebih dahulu.",
+      "trap": "Hanya ada tiga hari yang disediakan: Senin, Rabu, Jumat."
+    },
+    {
+      "id": 59,
+      "category": "TIU",
+      "topic": "Penalaran Analitik",
+      "text": "Nilai ujian Ani lebih tinggi daripada Budi. Nilai Citra lebih rendah daripada Budi. Nilai Dedi lebih tinggi daripada Ani. Siapa yang mendapat nilai TERTINGGI?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ani"
+        },
+        {
+          "key": "B",
+          "text": "Budi"
+        },
+        {
+          "key": "C",
+          "text": "Citra"
+        },
+        {
+          "key": "D",
+          "text": "Dedi"
+        },
+        {
+          "key": "E",
+          "text": "Ani dan Dedi sama"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Urutan dari tertinggi ke terendah: Dedi > Ani > Budi > Citra. Jadi yang tertinggi adalah Dedi.",
+      "trick": "Gunakan simbol '>' berantai agar langsung terlihat ujung paling besar.",
+      "trap": "Jangan terburu-buru memilih Ani sebelum membaca kalimat terakhir tentang Dedi."
+    },
+    {
+      "id": 60,
+      "category": "TIU",
+      "topic": "Penalaran Analitik",
+      "text": "Sebuah rapat wajib diikuti oleh minimal 2 dari 4 guru (P, Q, R, S). Syarat: jika P hadir, maka Q juga harus hadir. Manakah susunan hadir yang DILARANG?",
+      "options": [
+        {
+          "key": "A",
+          "text": "P dan Q"
+        },
+        {
+          "key": "B",
+          "text": "Q dan R"
+        },
+        {
+          "key": "C",
+          "text": "R dan S"
+        },
+        {
+          "key": "D",
+          "text": "P dan R"
+        },
+        {
+          "key": "E",
+          "text": "P, Q, dan S"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Jika P hadir, Q WAJIB hadir. Pada opsi D (P dan R), P hadir tanpa Q sehingga melanggar aturan.",
+      "trick": "Uji langsung setiap opsi terhadap syarat 'jika P hadir → Q wajib hadir'.",
+      "trap": "Opsi B dan C sah karena tidak ada larangan jika P tidak hadir."
+    },
+    {
+      "id": 61,
+      "category": "TIU",
+      "topic": "Analogi Kata",
+      "text": "STETOSKOP : DOKTER = ... : ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Palu : Hakim"
+        },
+        {
+          "key": "B",
+          "text": "Buku : Perpustakaan"
+        },
+        {
+          "key": "C",
+          "text": "Pasien : Perawat"
+        },
+        {
+          "key": "D",
+          "text": "Papan : Kapur"
+        },
+        {
+          "key": "E",
+          "text": "Sekolah : Guru"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Relasi kata: [alat kerja khas] : [profesi penggunanya]. Palu adalah alat kerja khas hakim.",
+      "trick": "Buat kalimat penghubung: 'Stetoskop adalah alat kerja yang digunakan oleh dokter'.",
+      "trap": "Periksa urutan! Opsi C (Pasien : Perawat) adalah objek : profesi, bukan alat."
+    },
+    {
+      "id": 62,
+      "category": "TIU",
+      "topic": "Analogi Kata",
+      "text": "GURU : MENGAJAR = ... : ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dokter : Rumah Sakit"
+        },
+        {
+          "key": "B",
+          "text": "Koki : Memasak"
+        },
+        {
+          "key": "C",
+          "text": "Beras : Nasi"
+        },
+        {
+          "key": "D",
+          "text": "Penumpang : Bus"
+        },
+        {
+          "key": "E",
+          "text": "Pensil : Menulis"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Relasi kata: [profesi] : [aktivitas utama/pekerjaan]. Guru bertugas mengajar; koki bertugas memasak.",
+      "trick": "Pastikan kelas katanya sama: Kata Benda (profesi) : Kata Kerja.",
+      "trap": "Opsi A adalah profesi : tempat kerja, dan E adalah alat : fungsi."
+    },
+    {
+      "id": 63,
+      "category": "TIU",
+      "topic": "Analogi Kata",
+      "text": "KEPALAKOTA / SINONIM — Pilih sinonim terdekat dari kata 'PROSEDURAL':",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bertele-tele"
+        },
+        {
+          "key": "B",
+          "text": "Sesuai aturan/tahapan"
+        },
+        {
+          "key": "C",
+          "text": "Sementara waktu"
+        },
+        {
+          "key": "D",
+          "text": "Bersifat rahasia"
+        },
+        {
+          "key": "E",
+          "text": "Tanpa perencanaan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Prosedural bermakna dilaksanakan menurut prosedur, tahapan, atau aturan yang berlaku.",
+      "trick": "Kenali akar katanya: 'prosedur' = tahapan resmi.",
+      "trap": "Jangan mengasosiasikan 'prosedural' dengan stigma 'bertele-tele'."
+    },
+    {
+      "id": 64,
+      "category": "TIU",
+      "topic": "Analogi Kata",
+      "text": "Pilih antonim (lawan kata) paling tepat dari kata 'HETEROGEN':",
+      "options": [
+        {
+          "key": "A",
+          "text": "Beragam"
+        },
+        {
+          "key": "B",
+          "text": "Homogen"
+        },
+        {
+          "key": "C",
+          "text": "Kompleks"
+        },
+        {
+          "key": "D",
+          "text": "Bercampur"
+        },
+        {
+          "key": "E",
+          "text": "Dinamis"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Heterogen berarti terdiri atas berbagai unsur berbeda. Lawan katanya adalah homogen (serba sama/sejenis).",
+      "trick": "Prefiks hetero- (berbeda) berlawanan dengan homo- (sama).",
+      "trap": "Opsi A, C, D justru mendekati sinonim."
+    },
+    {
+      "id": 65,
+      "category": "TIU",
+      "topic": "Analogi Kata",
+      "text": "PANAS : DINGIN = TERANG : ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lampu"
+        },
+        {
+          "key": "B",
+          "text": "Siang"
+        },
+        {
+          "key": "C",
+          "text": "Gelap"
+        },
+        {
+          "key": "D",
+          "text": "Bintang"
+        },
+        {
+          "key": "E",
+          "text": "Matahari"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Relasi antonim langsung: panas berlawanan dengan dingin, terang berlawanan dengan gelap.",
+      "trick": "Cari pasangan lawan kata yang setara sifatnya (kata sifat : kata sifat).",
+      "trap": "Opsi A dan E adalah sumber cahaya, bukan lawan kata."
+    },
+    {
+      "id": 66,
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "text": "Seorang warga lansia bingung memakai mesin antrean digital di ruang layanan saat antrean sedang padat. Tindakan Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengabaikan karena tugas Anda hanya melayani nomor yang dipanggil.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meminta warga lansia bertanya kepada satpam di luar gedung.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyuruhnya menunggu sampai semua antrean selesai baru dibantu.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menunjukkan arah tombol mesin dari jauh sambil tetap duduk.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyapa ramah dan membantu mengambilkan nomor antrean atau mengoordinasikan rekan piket untuk mendampingi layanan prioritas.",
+          "score": 5
+        }
+      ],
+      "explanation": "ASN wajib memberi pelayanan inklusif dan ramah bagi kelompok rentan/lansia secara sigap.",
+      "trick": "Skor 5 TKP = ramah + proaktif + solutif.",
+      "trap": "Hindari sikap pasif atau melempar tugas."
+    },
+    {
+      "id": 67,
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "text": "Warga memprotes dengan nada tinggi karena dokumennya melewati estimasi selesai akibat gangguan sistem pusat. Respons Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membalas dengan nada tinggi karena bukan kesalahan pribadi Anda.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyalahkan tim IT pusat agar warga berhenti marah pada Anda.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyuruh warga pulang tanpa kepastian jadwal baru.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Diam menunggu warga selesai marah tanpa memberi penjelasan.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Tetap tenang, meminta maaf atas ketidaknyamanan, menjelaskan progres nyata, dan memberikan estimasi serta kanal pemantauan resmi.",
+          "score": 5
+        }
+      ],
+      "explanation": "Pengendalian emosi, empati, transparansi, dan kepastian waktu adalah standar layanan prima.",
+      "trick": "Jangan pernah menyalahkan sesama unit di depan publik.",
+      "trap": "Membalas emosi (A) selalu bernilai 1."
+    },
+    {
+      "id": 68,
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "text": "Menjelang jam pulang, seorang warga datang dengan satu lampiran kurang, padahal besok pagi batas akhir pengumpulan berkas. Tindakan Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menutup layanan tanpa penjelasan apa pun.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meloloskan berkas tidak lengkap meski melanggar persyaratan.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyalahkan warga karena kurang teliti membaca pengumuman.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyuruhnya menghubungi pimpinan langsung malam ini.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan kekurangan dengan ramah, memeriksa berkas yang sudah ada, dan memberi arahan jelas untuk melengkapi pada awal jam kerja besok sesuai aturan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Menjaga aturan sambil tetap memberi solusi dan kepastian yang manusiawi.",
+      "trick": "Patuh prosedur + empati = skor 5.",
+      "trap": "Melanggar aturan demi memuaskan warga (B) justru salah."
+    },
+    {
+      "id": 69,
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "text": "Antrean tatap muka menumpuk akibat satu loket gangguan jaringan. Apa langkah terbaik Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menutup loket tambahan agar beban tidak bertambah.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Bekerja lambat menunggu koneksi pulih sendiri.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Membiarkan warga menebak-nebak penyebab antrean.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Membantu pelayanan manual semampunya tanpa memberi informasi perkiraan waktu.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan gangguan secara tenang, mencatat kebutuhan mendesak warga, dan segera berkoordinasi dengan teknisi agar antrean terkendali.",
+          "score": 5
+        }
+      ],
+      "explanation": "Komunikasi terbuka dan koordinasi cepat meredam keluhan serta menjaga mutu layanan.",
+      "trick": "Kombinasi info transparan + tindakan teknis = skor 5.",
+      "trap": "Jangan membiarkan warga menunggu tanpa kabar."
+    },
+    {
+      "id": 70,
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "text": "Seorang penerima layanan menanyakan prosedur yang sebenarnya ditangani oleh unit sebelah. Sikap terbaik Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjawab ketus bahwa itu bukan urusan Anda.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyuruhnya mencari sendiri papan informasi.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Memberikan informasi seadanya meski tidak yakin benar.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyebutkan nama unit sebelah saja tanpa arahan lanjutan.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan secara singkat arah unit terkait dan memastikan ia tahu lokasi/petugas yang harus ditemui.",
+          "score": 5
+        }
+      ],
+      "explanation": "Semangat satu pintu layanan membuat warga merasa terbantu dan dihargai.",
+      "trick": "Arahkan dengan jelas meski bukan tupoksi langsung.",
+      "trap": "Memberi info yang belum pasti (C) merugikan warga."
+    },
+    {
+      "id": 71,
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "text": "Warga dari daerah terpencil kesulitan memahami istilah teknis pada formulir layanan daring. Apa tindakan Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta warga membaca ulang sendiri sampai paham.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menertawakan ketidakpahamannya di depan antrean.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya mengisi sembarangan agar cepat selesai.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengisi seluruh data secara diam-diam tanpa konfirmasi warga.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan maksud istilah tersebut dengan bahasa sederhana dan membimbing pengisian hingga benar.",
+          "score": 5
+        }
+      ],
+      "explanation": "Pelayanan yang setara mengharuskan ASN menyesuaikan bahasa komunikasi dengan penerima layanan.",
+      "trick": "Sederhanakan bahasa teknis tanpa mengurangi akurasi.",
+      "trap": "Mengisi tanpa konfirmasi warga berisiko salah data."
+    },
+    {
+      "id": 72,
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "text": "Terdapat kotak saran berisi kritik pedas terhadap kecepatan layanan unit Anda. Respons terbaik Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Merobek kertas saran karena dianggap merendahkan tim.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyimpan saja tanpa pernah dibaca di rapat.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mencari tahu siapa penulisnya untuk ditegur.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Membaca sekilas lalu menyalahkan kurangnya jumlah pegawai.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Membawa masukan tersebut sebagai bahan evaluasi objektif tim untuk menyusun perbaikan konkret alur layanan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Kritik publik adalah peluang emas meningkatkan kualitas pelayanan birokrasi.",
+      "trick": "Ubah kritik menjadi rencana perbaikan terukur.",
+      "trap": "Sikap defensif selalu memotong skor TKP."
+    },
+    {
+      "id": 73,
+      "category": "TKP",
+      "topic": "Pelayanan Publik",
+      "text": "Warga menawarkan sejumlah kecil uang agar berkasnya didahulukan dari antrean. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima uangnya dan menyelipkan berkas di posisi teratas.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyuruh rekan lain yang mengurusnya.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Membiarkan warga menunggu tanpa menegur praktiknya.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menolak tetapi tanpa menjelaskan bahwa layanan berdasarkan urutan resmi.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menolak dengan santun dan tegas serta menegaskan bahwa seluruh warga dilayani adil sesuai urutan tanpa biaya tambahan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Menjaga keadilan antrean sekaligus menutup celah pungutan liar.",
+      "trick": "Tolak santun + tegaskan aturan adil.",
+      "trap": "Sikap ragu atau permisif berisiko tinggi."
+    },
+    {
+      "id": 74,
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "text": "Anda masuk ke tim lintas bidang yang berisi rekan-rekan baru. Langkah awal terbaik agar kerja sama lancar adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hanya berkomunikasi dengan teman dari bidang sendiri.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Langsung bekerja sendiri tanpa koordinasi.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menunggu instruksi rinci tanpa pernah memperkenalkan diri.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengamati dari jauh selama berminggu-minggu sebelum berkontribusi.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Memperkenalkan diri terbuka, menyamakan tujuan dan ritme kerja tim, serta menawarkan kontribusi sesuai keahlian.",
+          "score": 5
+        }
+      ],
+      "explanation": "Inisiatif membangun relasi lintas unit mempercepat pencapaian target bersama.",
+      "trick": "Jejaring kerja = aktif + terbuka + berorientasi tim.",
+      "trap": "Menutup diri memperlambat kolaborasi."
+    },
+    {
+      "id": 75,
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "text": "Terjadi konflik pembagian tugas menjelang tenggat laporan tim sehingga diskusi memanas. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Keluar dari tim agar tidak terseret konflik.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyalahkan anggota yang paling banyak berargumen.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengerjakan semua tugas sendiri tanpa mengajak anggota lain.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menunggu pimpinan turun tangan tanpa mencoba menengahi.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menengahi secara objektif, memfokuskan tim pada tujuan bersama, dan menyepakati ulang pembagian peran sesuai kekuatan anggota.",
+          "score": 5
+        }
+      ],
+      "explanation": "Kolaborasi sehat menyelesaikan perbedaan lewat kesepakatan objektif, bukan dominasi atau menghindari konflik.",
+      "trick": "Mediasi + fokus target + pembagian adil = skor 5.",
+      "trap": "Mengerjakan sendiri (C) memang selesai, tapi lemah nilai kerja timnya."
+    },
+    {
+      "id": 76,
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "text": "Rekan dari divisi lain meminta data resmi untuk rapat pimpinan besok, sementara Anda sedang sibuk mengejar laporan bulanan. Tindakan Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak mentah-mentah karena tugas Anda lebih penting.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Tidak membalas pesan hingga besok pagi.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyuruhnya meminta langsung ke pimpinan.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengirim file mentah tanpa mengecek kerahasiaan data.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Merespons cepat, membagikan data yang diizinkan sesuai prosedur, atau menyepakati jam pengiriman pasti hari ini.",
+          "score": 5
+        }
+      ],
+      "explanation": "Mendukung lintas unit sambil tetap mematuhi prosedur dan tenggat waktu.",
+      "trick": "Komunikasi cepat + kepatuhan prosedur.",
+      "trap": "Mengirim data tanpa seleksi berisiko bocor."
+    },
+    {
+      "id": 77,
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "text": "Seorang rekan tampak kesulitan menyelesaikan bagian tugasnya karena baru pertama kali menangani sistem itu. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya gagal agar terlihat siapa yang lebih mampu.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengeluh di grup tim tentang kelambatannya.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Langsung mengambil alih seluruh tugasnya tanpa mengajari.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyuruhnya mencari tutorial di internet sendiri.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Meluangkan waktu membimbing langkah intinya agar ia mandiri dan target tim tetap aman tepat waktu.",
+          "score": 5
+        }
+      ],
+      "explanation": "Transfer pengetahuan memperkuat kapasitas tim dalam jangka panjang.",
+      "trick": "Mengajari > mengambil alih sepihak.",
+      "trap": "Kompetisi tidak sehat (A) merusak kinerja organisasi."
+    },
+    {
+      "id": 78,
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "text": "Ide Anda dalam rapat tim tidak dipilih dan tim sepakat memakai usulan rekan lain. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak membantu pelaksanaan ide yang terpilih.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyindir ide yang terpilih saat pengerjaan.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Tetap diam dan bekerja setengah hati.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Ikut menjalankan sambil sesekali mengingatkan ide Anda lebih baik.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menerima keputusan bersama secara lapang dada dan mendukung penuh pelaksanaan program agar berhasil.",
+          "score": 5
+        }
+      ],
+      "explanation": "Kematangan profesional terlihat saat tetap berkomitmen penuh pada keputusan kolektif.",
+      "trick": "Keputusan tim = tanggung jawab bersama.",
+      "trap": "Sikap baper menghambat sinergi."
+    },
+    {
+      "id": 79,
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "text": "Anda mendapat undangan koordinasi dengan instansi mitra di luar kantor pada jam yang bertabrakan dengan rapat internal rutin. Langkah terbaik?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak menghadiri keduanya tanpa kabar.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Hanya datang ke acara yang lebih nyaman bagi Anda.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menitip tanda tangan kehadiran tanpa hadir.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengabari salah satu pihak secara mendadak saat acara sudah mulai.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengoordinasikan prioritas dengan atasan dan mengusulkan delegasi atau penjadwalan ulang sehingga kedua agenda tetap terlayani.",
+          "score": 5
+        }
+      ],
+      "explanation": "Komunikasi awal dan manajemen delegasi menjaga kepercayaan mitra eksternal maupun internal.",
+      "trick": "Konflik jadwal → koordinasi atasan + solusi delegasi.",
+      "trap": "Absen tanpa kabar menurunkan kredibilitas."
+    },
+    {
+      "id": 80,
+      "category": "TKP",
+      "topic": "Jejaring Kerja",
+      "text": "Sebuah proyek bersama mitra berhasil meraih hasil sangat baik. Bagaimana Anda menyikapi apresiasi pimpinan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengklaim seluruh keberhasilan sebagai hasil kerja pribadi.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meremehkan peran rekan lain yang bekerja di balik layar.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menerima pujian tanpa pernah menyebut anggota tim.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengapresiasi sebagian rekan dekat saja.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengucapkan terima kasih dan membagikan apresiasi kepada seluruh anggota tim serta mitra yang berkontribusi.",
+          "score": 5
+        }
+      ],
+      "explanation": "Menghargai kontribusi semua pihak memperkuat kepercayaan untuk kolaborasi berikutnya.",
+      "trick": "Keberhasilan tim dibagikan merata.",
+      "trap": "Mengklaim sendiri merusak jejaring."
+    },
+    {
+      "id": 81,
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "text": "Anda ditempatkan di lingkungan kerja baru dengan budaya dan dialek lokal yang berbeda dari daerah asal Anda. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hanya bergaul dengan rekan sedaerah.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meminta rekan lokal menyesuaikan dengan kebiasaan Anda.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menjaga jarak karena takut salah ucap.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Hanya berinteraksi pada urusan formal tanpa bersosialisasi.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Terbuka mempelajari adat setempat, santun berbahasa Indonesia, dan aktif berbaur dalam kegiatan bersama.",
+          "score": 5
+        }
+      ],
+      "explanation": "Adaptabilitas sosial budaya membantu ASN menjadi perekat bangsa di mana pun bertugas.",
+      "trick": "Terbuka + hormati lokalitas + inklusif.",
+      "trap": "Eksklusif per daerah (A) berlawanan dengan nilai ASN."
+    },
+    {
+      "id": 82,
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "text": "Dalam rapat acara kantor, pegawai berbeda latar budaya mengusulkan tradisi penyambutan berbeda. Sikap terbaik Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memaksakan tradisi daerah Anda sendiri.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menolak seluruh acara karena dinilai merepotkan.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Memilih diam agar tidak menyinggung siapa pun.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti suara kelompok paling vokal agar cepat selesai.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan musyawarah untuk memadukan unsur yang inklusif dan menghormati semua keberagaman.",
+          "score": 5
+        }
+      ],
+      "explanation": "Musyawarah inklusif memelihara keharmonisan di lingkungan multikultural.",
+      "trick": "Cari titik temu yang menghormati semua.",
+      "trap": "Dominasi suara vokal bukan mufakat sehat."
+    },
+    {
+      "id": 83,
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "text": "Warga yang datang ke layanan lebih nyaman memakai bahasa daerah yang belum fasih Anda kuasai. Apa tindakan Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak melayani sebelum ia lancar berbahasa Indonesia.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menertawakan aksennya untuk mencairkan suasana.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menjawab singkat tanpa memastikan ia paham.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan lain mengambil alih sepenuhnya tanpa belajar.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Tetap melayani santun dengan bahasa Indonesia sederhana, mempelajari kosakata dasar setempat, dan meminta bantuan rekan lokal bila perlu.",
+          "score": 5
+        }
+      ],
+      "explanation": "Kepekaan bahasa menjembatani pelayanan publik di wilayah Indonesia yang beragam.",
+      "trick": "Hargai bahasa daerah + jembatan komunikasi.",
+      "trap": "Menertawakan logat sangat tidak pantas."
+    },
+    {
+      "id": 84,
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "text": "Rekan kerja Anda tidak dapat mengikuti kegiatan makan bersama tim karena aturan ibadah/pantangan tertentu. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memaksanya ikut mencicipi demi kebersamaan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyindirnya sebagai orang yang terlalu kaku.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Tidak mengajaknya sama sekali di acara berikutnya.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Membiarkannya bingung mencari makanan sendiri.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menghormati pilihannya dan memastikan tersedia opsi makanan serta waktu yang ramah bagi semua rekan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Toleransi nyata tampak dari penghormatan praktis tanpa meminggirkan rekan.",
+      "trick": "Rancang kegiatan yang nyaman untuk semua.",
+      "trap": "Mengajak tanpa mempertimbangkan pantangan kurang empatik."
+    },
+    {
+      "id": 85,
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "text": "Muncul candaan bernada stereotip suku dari seorang rekan saat jam istirahat. Respons Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikut menertawakan dan menambahi lelucon serupa.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Merekam diam-diam lalu menyebarkannya ke media sosial.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Memarahinya dengan kata kasar di hadapan banyak orang.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengalihkan pembicaraan tanpa pernah memberi pemahaman.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengingatkan dengan tenang dan santun bahwa candaan stereotip bisa menyinggung serta mengajak menjaga suasana saling menghargai.",
+          "score": 5
+        }
+      ],
+      "explanation": "Menjaga ruang kerja aman dan inklusif dengan teguran yang elegan.",
+      "trick": "Tegur santun + jaga martabat bersama.",
+      "trap": "Ikut menertawakan (A) menormalisasi diskriminasi."
+    },
+    {
+      "id": 86,
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "text": "Anda diminta membantu kegiatan sosial lingkungan sekitar kantor bersama masyarakat setempat. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak karena bukan bagian tertulis dari SK jabatan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Datang hanya untuk foto lalu pulang.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengamati dari jauh tanpa ikut bekerja.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyumbang dana kecil tetapi enggan berinteraksi.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Berpartisipasi aktif sesuai kemampuan untuk mempererat hubungan baik antara instansi dan masyarakat.",
+          "score": 5
+        }
+      ],
+      "explanation": "Kepekaan sosial membangun citra positif ASN sebagai bagian dari masyarakat.",
+      "trick": "Hadir nyata dan rendah hati.",
+      "trap": "Datang demi pencitraan (B) tidak berintegritas."
+    },
+    {
+      "id": 87,
+      "category": "TKP",
+      "topic": "Sosial Budaya",
+      "text": "Di kelas atau unit Anda ada peserta baru penyandang disabilitas yang butuh penyesuaian akses. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta ia menyesuaikan diri sendiri tanpa bantuan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Merasa terbebani karena harus menyiapkan fasilitas tambahan.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menempatkannya di ruang terpisah agar tidak merepotkan.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Membantu seadanya saat ia terlihat sangat kesulitan saja.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Berkoordinasi menyiapkan aksesibilitas yang layak dan menciptakan lingkungan yang setara serta suportif.",
+          "score": 5
+        }
+      ],
+      "explanation": "Pelayanan publik dan pendidikan wajib ramah disabilitas dan non-diskriminatif.",
+      "trick": "Akses setara = kewajiban ASN.",
+      "trap": "Memisahkan secara sepihak justru diskriminatif."
+    },
+    {
+      "id": 88,
+      "category": "TKP",
+      "topic": "TIK",
+      "text": "Instansi mewajibkan peralihan laporan dari buku manual ke aplikasi daring baru dan banyak rekan kebingungan. Langkah Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikut mengeluh dan menolak beralih.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menunggu hingga ada sanksi baru mau belajar.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Tetap memakai cara manual agar tidak salah input.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menguasai sendiri tanpa peduli rekan lain tertinggal.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mempelajari aplikasi hingga lancar lalu membuat panduan singkat atau sesi berbagi agar seluruh tim siap.",
+          "score": 5
+        }
+      ],
+      "explanation": "Penguasaan TIK tertinggi adalah saat ASN mampu mempercepat adopsi teknologi bagi tim.",
+      "trick": "Adaptasi cepat + tularkan ke tim = skor 5.",
+      "trap": "Pintar sendiri tanpa berbagi (D) masih skor 4."
+    },
+    {
+      "id": 89,
+      "category": "TKP",
+      "topic": "TIK",
+      "text": "Anda menerima email mencurigakan yang mengaku tim IT dan meminta kata sandi untuk 'verifikasi mendesak'. Tindakan Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Langsung mengklik tautan dan memasukkan kata sandi.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meneruskan email tersebut ke semua grup kantor.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menghapusnya diam-diam tanpa memberi peringatan.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Membalas email menanyakan siapa pengirimnya.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Tidak mengklik tautan, memverifikasi lewat kanal resmi IT, dan melaporkan indikasi phishing agar rekan lain aman.",
+          "score": 5
+        }
+      ],
+      "explanation": "Kesadaran keamanan siber (anti-phishing) melindungi aset data instansi.",
+      "trick": "Cek kanal resmi + lapor keamanan.",
+      "trap": "Jangan pernah membalas atau mengklik tautan mencurigakan."
+    },
+    {
+      "id": 90,
+      "category": "TKP",
+      "topic": "TIK",
+      "text": "Tim membutuhkan berbagi file panduan resmi ke ratusan peserta secara cepat. Cara paling tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta peserta datang membawa flashdisk.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengirim foto halaman dokumen satu per satu lewat chat.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengunggah file dengan akses edit terbuka agar mudah.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengirim file besar mentah tanpa keterangan judul.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengunggah PDF terstruktur ke cloud resmi dengan izin 'hanya lihat' dan membagikan satu tautan ringkas.",
+          "score": 5
+        }
+      ],
+      "explanation": "Efisien, rapi, mudah diakses, dan aman dari pengubahan tidak sah.",
+      "trick": "Cloud resmi + view-only + tautan rapi.",
+      "trap": "Akses edit terbuka berisiko dokumen dirusak."
+    },
+    {
+      "id": 91,
+      "category": "TKP",
+      "topic": "TIK",
+      "text": "Rekan mengusulkan membagikan rekap data yang memuat NIK siswa dengan tautan publik 'siapa saja dapat melihat'. Respons Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Langsung setuju karena paling cepat.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengirimkannya ke grup lain tanpa mengatur izin akses.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menolak tegas tanpa menawarkan solusi berbagi file aman.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menunda pengiriman sampai besok dengan cetak kertas.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengirim versi ringkas tanpa data pribadi sensitif dan membatasi akses hanya ke email resmi peserta rapat.",
+          "score": 5
+        }
+      ],
+      "explanation": "Perlindungan data pribadi (minimasi data & akses terbatas) harus sejalan dengan kecepatan TIK.",
+      "trick": "Samarkan NIK + batasi email penerima.",
+      "trap": "Tautan publik untuk NIK sangat berbahaya."
+    },
+    {
+      "id": 92,
+      "category": "TKP",
+      "topic": "TIK",
+      "text": "Saat presentasi penting, proyektor tiba-tiba gagal menampilkan gambar dari laptop Anda. Tindakan terbaik?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Panik dan membatalkan presentasi.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyalahkan panitia atas peralatan yang rusak.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menunggu teknisi tanpa melanjutkan penjelasan.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Berbicara cepat tanpa memedulikan peserta tidak melihat materi.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Tetap tenang, segera membagikan salinan PDF lewat tautan/grup peserta, dan melanjutkan pemaparan inti sambil teknisi memperbaiki proyektor.",
+          "score": 5
+        }
+      ],
+      "explanation": "Kesiapan cadangan digital menjaga efektivitas acara tanpa drama.",
+      "trick": "Tenang + backup digital + lanjutkan inti.",
+      "trap": "Selalu siapkan rencana cadangan."
+    },
+    {
+      "id": 93,
+      "category": "TKP",
+      "topic": "TIK",
+      "text": "Muncul fitur AI/aplikasi otomatisasi baru yang dapat mempercepat rekap administrasi tim. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak karena takut tersaingi teknologi.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Langsung memasukkan seluruh data rahasia tanpa cek kebijakan.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Acuh tak acuh terhadap perkembangan alat kerja baru.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mencoba sendiri untuk tugas pribadi tanpa menilai keamanannya.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mempelajari potensi efisiensinya dengan tetap menjaga etika, verifikasi akurasi hasil, dan keamanan data instansi.",
+          "score": 5
+        }
+      ],
+      "explanation": "Inovasi TIK yang matang selalu dibarengi verifikasi fakta dan perlindungan data.",
+      "trick": "Adaptif + etis + verifikasi manual.",
+      "trap": "Asal unggah data rahasia melanggar keamanan informasi."
+    },
+    {
+      "id": 94,
+      "category": "TKP",
+      "topic": "TIK",
+      "text": "Anda menemukan tautan arsip kerja lama di komputer bersama dalam kondisi terbuka tanpa kata sandi. Tindakan Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membuka seluruh folder pribadi rekan untuk melihat isinya.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyalin file ke flashdisk pribadi tanpa izin.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya terbuka begitu saja.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menutup aplikasi lalu melupakannya.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Segera mengamankan/keluar dari akses terbuka tersebut dan memberi tahu pemilik akun atau admin agar mengatur proteksi.",
+          "score": 5
+        }
+      ],
+      "explanation": "Menghormati privasi data dan menjaga keamanan sistem bersama.",
+      "trick": "Amankan + informasikan pemilik/admin.",
+      "trap": "Mengintip data orang lain melanggar etika."
+    },
+    {
+      "id": 95,
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "text": "Atasan memberi tugas mendadak sore ini sementara jadwal pekerjaan rutin Anda sedang padat. Cara mengelolanya?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengeluh karena merasa rencana kerja selalu terganggu.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menerima semua tanpa rencana hingga keduanya gagal tepat waktu.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Langsung menolak tugas mendadak tanpa solusi.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengerjakan tugas mendadak sambil meninggalkan tugas rutin tanpa kabar.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyusun ulang prioritas berdasarkan urgensi dan dampak, mengomunikasikan estimasi waktu kepada atasan, dan mengeksekusi fokus.",
+          "score": 5
+        }
+      ],
+      "explanation": "Manajemen prioritas yang jelas dan komunikasi transparan adalah ciri ASN profesional.",
+      "trick": "Prioritaskan + konfirmasi estimasi ke atasan.",
+      "trap": "Diam-diam mengorbankan tugas lain (D) memicu masalah baru."
+    },
+    {
+      "id": 96,
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "text": "Masukan atasan terhadap hasil kerja Anda cukup kritis meski disampaikan sopan. Respons Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tersinggung dan membela diri habis-habisan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengangguk lalu tetap bekerja dengan cara lama.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta pindah tim agar jarang dievaluasi.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menerima di depan atasan tetapi mengeluh di belakang.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menerima dengan terbuka, mencatat poin perbaikan spesifik, dan menerapkannya pada tugas berikutnya.",
+          "score": 5
+        }
+      ],
+      "explanation": "Growth mindset mendorong perbaikan kualitas berkelanjutan.",
+      "trick": "Kritik = data untuk berkembang.",
+      "trap": "Defensif menghambat kenaikan kompetensi."
+    },
+    {
+      "id": 97,
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "text": "Sebagian pekerjaan rutin Anda terasa monoton sehingga semangat mulai menurun. Langkah paling profesional adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sering datang terlambat untuk menyegarkan pikiran.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengerjakan asal selesai yang penting tidak ditegur.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menunggu atasan memberi variasi tugas baru.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengeluh setiap hari kepada rekan kerja.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mencari cara kerja lebih efektif/inovatif sesuai aturan dan menetapkan target perbaikan kecil untuk menjaga mutu.",
+          "score": 5
+        }
+      ],
+      "explanation": "ASN profesional menjaga standar kerja dan inisiatif perbaikan meski tanpa pengawasan ketat.",
+      "trick": "Inovasi kecil pada proses rutin menjaga produktivitas.",
+      "trap": "Penurunan mutu merugikan organisasi."
+    },
+    {
+      "id": 98,
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "text": "Batas waktu pengumpulan laporan tinggal 2 jam, dan Anda baru menyadari kurang satu tabel pendukung. Tindakan Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengirim laporan seadanya sambil berharap tidak dicek.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengisi angka perkiraan agar tabel terlihat lengkap.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menunda pengiriman sampai besok tanpa pemberitahuan.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengirim laporan tanpa tabel dan baru mengabari bila ditanya.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Berfokus melengkapi tabel dengan data valid secepat mungkin, dan bila benar-benar butuh tambahan waktu segera melapor transparan kepada atasan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Akurasi data dan komunikasi tepat waktu jauh lebih penting daripada memanipulasi angka.",
+      "trick": "Validitas > asal lengkap.",
+      "trap": "Mengisi angka fiktif (B) adalah pelanggaran berat."
+    },
+    {
+      "id": 99,
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "text": "Anda ditugaskan menangani bidang kerja baru yang belum pernah Anda geluti sebelumnya. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak karena takut hasilnya tidak maksimal.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menerima sambil terus meragukan diri sendiri di depan tim.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta orang lain mengerjakan penuh sampai Anda siap.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Bekerja seadanya sambil menunggu pelatihan resmi tahun depan.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menerima tantangan dengan antusias, mempelajari regulasi/referensi secara cepat, dan aktif berdiskusi dengan rekan berpengalaman.",
+          "score": 5
+        }
+      ],
+      "explanation": "Kemauan belajar cepat (learning agility) sangat dihargai dalam birokrasi modern.",
+      "trick": "Terima tantangan + belajar mandiri + kolaborasi.",
+      "trap": "Menunggu pelatihan formal (D) terlalu pasif."
+    },
+    {
+      "id": 100,
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "text": "Seorang rekan sering menunda pekerjaan yang berdampak pada tahap kerja Anda. Langkah terbaik Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya lalu menyalahkannya saat laporan terlambat.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyindirnya di grup besar agar segera sadar.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengerjakan terus bagiannya selamanya tanpa bicara.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Langsung meminta atasan memindahkannya.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Berbicara secara pribadi dengan santun untuk memahami kendala dan menyepakati jadwal serah terima yang realistis.",
+          "score": 5
+        }
+      ],
+      "explanation": "Komunikasi asertif dan personal menyelesaikan hambatan tanpa mempermalukan rekan.",
+      "trick": "Bicara empat mata + sepakati tenggat.",
+      "trap": "Menyindir di grup merusak budaya kerja."
+    },
+    {
+      "id": 101,
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "text": "Pekerjaan kantor sudah selesai 20 menit lebih cepat dari jam pulang. Apa yang sebaiknya Anda lakukan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Langsung pulang diam-diam sebelum waktu absensi.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Bermain gim atau menonton video keras-keras di meja.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Duduk diam tanpa melakukan apa pun hingga jam pulang.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengobrol santai mengganggu rekan yang masih sibuk.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Merapikan dokumentasi kerja, mengecek ulang rencana esok hari, atau menawarkan bantuan kepada rekan yang masih membutuhkan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Disiplin jam kerja dan kesadaran kontribusi tetap dijaga hingga waktu selesai.",
+      "trick": "Manfaatkan sisa waktu untuk persiapan esok atau bantu tim.",
+      "trap": "Pulang lebih awal tanpa izin melanggar disiplin."
+    },
+    {
+      "id": 102,
+      "category": "TKP",
+      "topic": "Profesionalisme",
+      "text": "Di tengah kesibukan tinggi, Anda diminta mengikuti pelatihan peningkatan kompetensi singkat secara daring. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Login saja lalu mematikan suara untuk ditinggal pergi.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menolak karena merasa sudah cukup mahir.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengikuti sekilas sambil terus mengerjakan hal lain.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menghadiri penuh namun enggan menerapkan materinya.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengatur jadwal agar bisa menyimak aktif dan mencoba menerapkan poin relevan ke pekerjaan nyata.",
+          "score": 5
+        }
+      ],
+      "explanation": "ASN diharapkan pembelajar sepanjang hayat yang menerjemahkan ilmu menjadi dampak.",
+      "trick": "Simak aktif + terapkan.",
+      "trap": "Absensi formalitas (A) tidak menambah nilai."
+    },
+    {
+      "id": 103,
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "text": "Di grup lintas pegawai, seseorang membagikan tautan provokatif yang menyerang kelompok tertentu dan mengajak menolak kebijakan resmi secara emosional. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikut membagikan tautan tersebut ke grup lain.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Membalas dengan komentar kasar agar ia malu.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Keluar dari grup diam-diam tanpa respons.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Membiarkannya berlalu begitu saja meski terus berulang.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Tetap tenang, mengingatkan sopan agar grup fokus pada info terverifikasi dan netralitas ASN, lalu melapor ke admin/atasan bila terus berulang.",
+          "score": 5
+        }
+      ],
+      "explanation": "Menjaga ruang digital ASN tetap kondusif, berimbang, dan setia pada aturan.",
+      "trick": "Tenang + cek fakta + eskalasi terukur.",
+      "trap": "Berdebat kasar justru memperluas penyebaran provokasi."
+    },
+    {
+      "id": 104,
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "text": "Anda diajak bergabung ke komunitas tertutup yang mempromosikan perubahan sistem negara di luar jalur konstitusi. Respons Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bergabung karena penasaran ingin melihat isinya.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyebarkan ajakan itu ke rekan kantor.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menunda jawaban agar tidak menyinggung pengajak.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Ikut sekali sebagai formalitas pertemanan.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menolak tegas karena bertentangan dengan Pancasila, UUD 1945, dan sumpah ASN, serta melapor melalui jalur resmi bila ada ancaman nyata.",
+          "score": 5
+        }
+      ],
+      "explanation": "Kesetiaan ASN pada konstitusi bersifat mutlak tanpa ruang abu-abu.",
+      "trick": "Tolak tegas segala gerakan inkonstitusional.",
+      "trap": "Sikap penasaran (A) dapat berisiko keterlibatan."
+    },
+    {
+      "id": 105,
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "text": "Pegawai baru sering melontarkan ujaran merendahkan kelompok minoritas. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyetujui pendapatnya demi menjaga pertemanan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengucilkannya tanpa pernah mengajaknya bicara.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Berdebat panas setiap hari di ruang layanan.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Membiarkannya karena dianggap sekadar candaan.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Bersikap objektif, mengingatkan nilai saling menghormati serta kebangsaan dalam bertugas, dan melaporkan secara berjenjang bila mengarah ke tindakan ekstrem.",
+          "score": 5
+        }
+      ],
+      "explanation": "Pendekatan edukatif yang tegas menjaga budaya kerja moderat dan aman.",
+      "trick": "Edukasi nilai kebangsaan + pantau berjenjang.",
+      "trap": "Menormalisasi ujaran kebencian sangat berisiko."
+    },
+    {
+      "id": 106,
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "text": "Anda menemukan stiker atau selebaran bernada ekstremis terpasang di papan pengumuman umum kantor. Tindakan Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya terpasang karena bukan wewenang Anda.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Memotret dan mengunggahnya ke media sosial pribadi.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mencopotnya lalu membagikannya kepada teman sebagai bahan gosip.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mencari sendiri pelakunya lalu menuduh pegawai tertentu.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Melaporkan temuan tersebut kepada bagian keamanan/pimpinan untuk didokumentasikan dan ditertibkan sesuai prosedur.",
+          "score": 5
+        }
+      ],
+      "explanation": "Penanganan insiden ekstremisme harus terukur, tertib, dan tidak menyebarkan ulang materi provokatif.",
+      "trick": "Lapor keamanan/pimpinan, jangan diviralkan!",
+      "trap": "Menuduh tanpa bukti memicu konflik internal."
+    },
+    {
+      "id": 107,
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "text": "Seorang rekan mengajak memboikot rapat resmi pemerintah karena ketidakpuasan pribadi terhadap kebijakan baru. Sikap Anda?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikut memboikot sebagai bentuk solidaritas.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyebarkan ajakan boikot ke unit lain.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyindirnya di depan pimpinan tanpa mengajaknya bicara.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Diam dan tetap tidak hadir karena malas berdebat.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Tetap menghadiri rapat sesuai kewajiban dan menyarankan rekan menyampaikan masukan secara konstruktif lewat jalur resmi.",
+          "score": 5
+        }
+      ],
+      "explanation": "Disiplin organisasi tetap berjalan sambil membuka kanal penyampaian aspirasi resmi.",
+      "trick": "Patuh tugas + kanal aspirasi resmi.",
+      "trap": "Boikot merusak tata kelola pelayanan."
+    },
+    {
+      "id": 108,
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "text": "Berita hoaks tentang kebijakan negara viral di grup keluarga besar Anda. Sikap paling tepat?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikut menyebarkannya ke grup lain.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menambahkan komentar yang semakin memanaskan suasana.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyerang anggota keluarga yang mengirim berita dengan kata kasar.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Membiarkan tanpa pernah meluruskan fakta.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Meluruskan informasi secara sopan dengan menyertakan tautan atau rujukan resmi yang mudah dipahami.",
+          "score": 5
+        }
+      ],
+      "explanation": "ASN menjadi teladan literasi informasi dan penyejuk di ruang sosial terdekat.",
+      "trick": "Sopan + rujukan resmi.",
+      "trap": "Sikap kasar membuat keluarga menolak fakta."
+    },
+    {
+      "id": 109,
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "text": "Menurut Anda, kunci utama menjaga kerukunan di instansi yang pegawainya sangat beragam adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyeragamkan semua kebiasaan sesuai mayoritas.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menghindari interaksi dengan pegawai yang berbeda latar.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menganggap perbedaan selalu menjadi sumber konflik.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Membiarkan kelompok bekerja sendiri-sendiri tanpa aturan bersama.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menjunjung tinggi Pancasila, profesionalisme, dialog terbuka, serta saling menghormati di atas perbedaan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Persatuan tumbuh dari sikap menghormati perbedaan dan komitmen pada tujuan bersama.",
+      "trick": "Nilai Pancasila + profesionalisme = perekat kuat.",
+      "trap": "Penyeragaman paksa meniadakan kebhinekaan."
+    },
+    {
+      "id": 110,
+      "category": "TKP",
+      "topic": "Anti-Radikalisme",
+      "text": "Ketika mendengar diskusi yang mengarah pada intoleransi di ruang istirahat, langkah terbaik Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikut menimpali dengan contoh stereotip lain.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Memanaskan diskusi agar makin ramai.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyebarkan isi diskusi sebagai gosip ke luar kantor.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Segera meninggalkan ruangan sambil membanting pintu.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengarahkan kembali percakapan secara halus ke sudut pandang saling menghormati dan fakta yang objektif.",
+          "score": 5
+        }
+      ],
+      "explanation": "Kemampuan meredam eskalasi dengan elegan menunjukkan kematangan anti-radikalisme.",
+      "trick": "Alihkan secara halus ke perspektif inklusif.",
+      "trap": "Reaksi emosional justru memperburuk polarisasi."
+    }
+  ]
+}
