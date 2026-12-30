@@ -84,6 +84,23 @@
         "summary": "40 Pedagogik • 60 Mapel IPA (100 soal)",
         "durationMin": 90
       }
+    },
+    {
+      "id": "paket-06",
+      "title": "Paket 06 — Full SKD & SKB Guru IPA",
+      "description": "Simulasi paket keenam dengan bank soal baru: SKD 110 soal (30 TWK, 35 TIU, 45 TKP) dan SKB Guru IPA 100 soal (40 Pedagogik, 60 Profesional IPA) lengkap dengan pembahasan, trik cepat, dan jebakan.",
+      "skd": {
+        "id": "paket-06-skd",
+        "file": "data/paket-06-skd.json",
+        "summary": "30 TWK • 35 TIU • 45 TKP (110 soal)",
+        "durationMin": 100
+      },
+      "skb": {
+        "id": "paket-06-skb",
+        "file": "data/paket-06-skb.json",
+        "summary": "40 Pedagogik • 60 Mapel IPA (100 soal)",
+        "durationMin": 90
+      }
     }
   ]
 }
