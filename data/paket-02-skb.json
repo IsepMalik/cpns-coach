@@ -1,0 +1,3210 @@
+{
+  "id": "paket-02-skb",
+  "type": "SKB",
+  "title": "Paket 02 — SKB Guru IPA (100 Soal)",
+  "description": "Simulasi SKB CAT Guru Ahli Pertama – IPA paket kedua (soal baru seluruhnya): 40 Pedagogik & 60 Profesional IPA selama 90 menit dengan pembahasan mendetail.",
+  "durationMin": 90,
+  "passing": {},
+  "questions": [
+    {
+      "id": 1,
+      "category": "PEDAGOGIK",
+      "topic": "Teori Belajar",
+      "text": "Teori belajar Ausubel menekankan pentingnya 'belajar bermakna' (meaningful learning), yaitu proses ketika...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Siswa menghafal seluruh definisi tanpa memahami konteks."
+        },
+        {
+          "key": "B",
+          "text": "Informasi baru dikaitkan secara logis dengan struktur pengetahuan yang sudah dimiliki siswa."
+        },
+        {
+          "key": "C",
+          "text": "Siswa hanya menyalin materi dari buku paket."
+        },
+        {
+          "key": "D",
+          "text": "Guru memberi hadiah setiap kali siswa diam."
+        },
+        {
+          "key": "E",
+          "text": "Pembelajaran dilakukan tanpa asesmen awal."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ausubel membedakan belajar hafalan (rote learning) dengan belajar bermakna yang menghubungkan konsep baru ke pengetahuan awal (advance organizer).",
+      "trick": "Ausubel = meaningful learning + advance organizer.",
+      "trap": "Jangan tertukar dengan Bruner (discovery learning)."
+    },
+    {
+      "id": 2,
+      "category": "PEDAGOGIK",
+      "topic": "Teori Belajar",
+      "text": "Jerome Bruner dikenal dengan pendekatan belajar penemuan (discovery learning) serta tiga tahap representasi belajar, yaitu...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Enaktif, ikonik, dan simbolik."
+        },
+        {
+          "key": "B",
+          "text": "Sensorimotor, praoperasional, dan formal."
+        },
+        {
+          "key": "C",
+          "text": "Visual, auditori, dan kinestetik."
+        },
+        {
+          "key": "D",
+          "text": "Hafalan, ulangan, dan nilai."
+        },
+        {
+          "key": "E",
+          "text": "Stimulus, respons, dan refleks."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Enaktif (melakukan tindakan langsung/benda nyata), ikonik (gambar/diagram), dan simbolik (bahasa/rumus abstrak).",
+      "trick": "Bruner = E-I-S (Enaktif → Ikonik → Simbolik).",
+      "trap": "Sensorimotor-formal adalah milik Piaget."
+    },
+    {
+      "id": 3,
+      "category": "PEDAGOGIK",
+      "topic": "Teori Belajar",
+      "text": "Menurut Bandura (teori belajar sosial), siswa dapat mempelajari keterampilan baru secara efektif melalui...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pengamatan dan peniruan (modeling) terhadap contoh nyata."
+        },
+        {
+          "key": "B",
+          "text": "Hukuman berat setiap pertemuan."
+        },
+        {
+          "key": "C",
+          "text": "Menghafal daftar istilah dalam diam."
+        },
+        {
+          "key": "D",
+          "text": "Menghindari kerja kelompok."
+        },
+        {
+          "key": "E",
+          "text": "Menunggu bakat muncul sendiri."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Observational learning/modeling menjelaskan bahwa siswa belajar teknik praktikum atau sikap ilmiah dengan mengamati demonstrasi guru atau teman sebaya.",
+      "trick": "Bandura = Modeling / Social Learning.",
+      "trap": "Pastikan demonstrasi diikuti kesempatan praktik dan umpan balik."
+    },
+    {
+      "id": 4,
+      "category": "PEDAGOGIK",
+      "topic": "Teori Belajar",
+      "text": "Dalam teori humanistik (Maslow), agar siswa siap berpikir tingkat tinggi di kelas, kebutuhan dasar yang perlu diperhatikan terlebih dahulu meliputi...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rasa aman, diterima, dan dihargai di lingkungan kelas."
+        },
+        {
+          "key": "B",
+          "text": "Tekanan kompetisi ekstrem antarteman."
+        },
+        {
+          "key": "C",
+          "text": "Tugas hafalan puluhan halaman."
+        },
+        {
+          "key": "D",
+          "text": "Jadwal ujian setiap hari."
+        },
+        {
+          "key": "E",
+          "text": "Perbandingan nilai secara terbuka."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Hierarki kebutuhan Maslow menempatkan kebutuhan fisiologis dan rasa aman sebelum aktualisasi diri/belajar puncak.",
+      "trick": "Siswa cemas/takut tidak akan optimal berpikir HOTS.",
+      "trap": "Lingkungan suportif bukan berarti tanpa aturan."
+    },
+    {
+      "id": 5,
+      "category": "PEDAGOGIK",
+      "topic": "Teori Belajar",
+      "text": "Menyajikan fenomena nyata di awal pelajaran yang memicu rasa heran atau pertanyaan siswa bertujuan membangun...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ketakutan menghadapi ulangan."
+        },
+        {
+          "key": "B",
+          "text": "Konflik kognitif / rasa ingin tahu ilmiah (apersepsi kuat)."
+        },
+        {
+          "key": "C",
+          "text": "Kebingungan tanpa tindak lanjut."
+        },
+        {
+          "key": "D",
+          "text": "Hafalan rumus cepat."
+        },
+        {
+          "key": "E",
+          "text": "Kepatuhan pasif."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Apersepsi kontekstual (discrepant event) menggugah skema awal siswa dan memotivasi mereka menyelidiki konsep secara aktif.",
+      "trick": "Fenomena pemantik = pintu masuk inkuiri & deep learning.",
+      "trap": "Pastikan guru memandu siswa menjawab pertanyaan tersebut sepanjang pelajaran."
+    },
+    {
+      "id": 6,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen Pembelajaran",
+      "text": "Asesmen 'as learning' (penilaian sebagai proses belajar) paling kuat terlihat ketika siswa...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hanya menunggu skor akhir dari guru."
+        },
+        {
+          "key": "B",
+          "text": "Melakukan penilaian diri (self-assessment) dan penilaian antarteman (peer-assessment) menggunakan rubrik jelas."
+        },
+        {
+          "key": "C",
+          "text": "Mengerjakan soal ujian nasional."
+        },
+        {
+          "key": "D",
+          "text": "Melihat peringkat kelas di papan pengumuman."
+        },
+        {
+          "key": "E",
+          "text": "Mengumpulkan tugas tanpa refleksi."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Assessment as learning melatih metakognisi siswa agar sadar akan kekuatan dan kelemahan belajarnya sendiri.",
+      "trick": "For = perbaikan guru/siswa (formatif). As = refleksi/penilaian diri. Of = hasil akhir (sumatif).",
+      "trap": "Tiga istilah 'for/as/of' sangat sering muncul di SKB Guru."
+    },
+    {
+      "id": 7,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen Pembelajaran",
+      "text": "Prinsip keadilan dalam asesmen berarti...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua siswa wajib mendapat angka yang sama."
+        },
+        {
+          "key": "B",
+          "text": "Penilaian bebas dari bias latar belakang, memakai kriteria transparan, dan memberi kesempatan setara sesuai kebutuhan belajar."
+        },
+        {
+          "key": "C",
+          "text": "Guru boleh memberi nilai lebih tinggi bagi siswa yang akrab."
+        },
+        {
+          "key": "D",
+          "text": "Soal ujian sengaja disembunyikan kriterianya."
+        },
+        {
+          "key": "E",
+          "text": "Hanya siswa berprestasi yang diberi umpan balik."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Asesmen yang adil (fairness) menilai ketercapaian kriteria objektif tanpa diskriminasi maupun keberpihakan pribadi.",
+      "trick": "Adil = objektif + kriteria jelas + bebas bias.",
+      "trap": "Nilai akhir tetap mencerminkan penguasaan nyata masing-masing siswa."
+    },
+    {
+      "id": 8,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen Pembelajaran",
+      "text": "Rubrik analitik lebih unggul dibanding penilaian holistik kasar ketika guru ingin...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi angka cepat tanpa catatan."
+        },
+        {
+          "key": "B",
+          "text": "Memberikan umpan balik rinci pada setiap aspek kinerja (misalnya alat, prosedur, data, dan kesimpulan laporan lab)."
+        },
+        {
+          "key": "C",
+          "text": "Menghindari komunikasi dengan siswa."
+        },
+        {
+          "key": "D",
+          "text": "Menyamakan seluruh kesalahan."
+        },
+        {
+          "key": "E",
+          "text": "Mengurangi waktu membaca laporan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Rubrik analitik memecah penilaian ke beberapa indikator terpisah dengan deskriptor level jelas sehingga sangat informatif bagi siswa.",
+      "trick": "Analitik = rinci per aspek. Holistik = skor tunggal menyeluruh.",
+      "trap": "Cocok untuk laporan praktikum, proyek, dan presentasi."
+    },
+    {
+      "id": 9,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen Pembelajaran",
+      "text": "Kisi-kisi soal (blueprint) perlu disusun sebelum menulis butir soal ujian dengan tujuan utama...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mempertebal map administrasi."
+        },
+        {
+          "key": "B",
+          "text": "Menjamin sebaran indikator tujuan pembelajaran, level kognitif, dan tingkat kesukaran proporsional."
+        },
+        {
+          "key": "C",
+          "text": "Menyulitkan siswa agar banyak yang gagal."
+        },
+        {
+          "key": "D",
+          "text": "Mengurangi jumlah halaman soal."
+        },
+        {
+          "key": "E",
+          "text": "Mengganti kunci jawaban."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kisi-kisi memastikan validitas isi (content validity) sehingga tes benar-benar mewakili seluruh materi penting.",
+      "trick": "Kisi-kisi = jaminan validitas isi soal.",
+      "trap": "Tanpa kisi-kisi, soal mudah menumpuk di satu bab saja."
+    },
+    {
+      "id": 10,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen Pembelajaran",
+      "text": "Kriteria Ketercapaian Tujuan Pembelajaran (KKTP) dalam Kurikulum Merdeka dapat ditentukan menggunakan pendekatan berikut, KECUALI...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Deskripsi kriteria"
+        },
+        {
+          "key": "B",
+          "text": "Rubrik penilaian"
+        },
+        {
+          "key": "C",
+          "text": "Interval nilai dengan tindak lanjut berbeda"
+        },
+        {
+          "key": "D",
+          "text": "Menetapkan satu angka kaku untuk semua konteks tanpa mempertimbangkan indikator"
+        },
+        {
+          "key": "E",
+          "text": "Analisis bukti ketercapaian proyek"
+        }
+      ],
+      "answer": "D",
+      "explanation": "KKTP bersifat lebih fleksibel dan bermakna dibanding sekadar angka tunggal tanpa deskripsi tindak lanjut remedial/pengayaan.",
+      "trick": "KKTP bisa memakai deskripsi kriteria, rubrik, atau interval nilai.",
+      "trap": "Fokus KKTP adalah membantu guru mengambil keputusan pembelajaran selanjutnya."
+    },
+    {
+      "id": 11,
+      "category": "PEDAGOGIK",
+      "topic": "Pembelajaran Berdiferensiasi",
+      "text": "Menyediakan pilihan aktivitas belajar berupa eksperimen langsung, simulasi digital, atau analisis data tabel untuk mempelajari Hukum Ohm termasuk diferensiasi...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Proses"
+        },
+        {
+          "key": "B",
+          "text": "Konten semata"
+        },
+        {
+          "key": "C",
+          "text": "Nilai rapor"
+        },
+        {
+          "key": "D",
+          "text": "Kalender pendidikan"
+        },
+        {
+          "key": "E",
+          "text": "Tata tertib sekolah"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Diferensiasi proses memberi ragam cara siswa memproses dan memahami konsep yang sama sesuai gaya/kesiapan belajar.",
+      "trick": "Beda cara beraktivitas memahami konsep = diferensiasi proses.",
+      "trap": "Hasil akhir tetap diarahkan ke pemahaman Hukum Ohm yang utuh."
+    },
+    {
+      "id": 12,
+      "category": "PEDAGOGIK",
+      "topic": "Pembelajaran Berdiferensiasi",
+      "text": "Tiga pemetaan dasar kebutuhan belajar siswa dalam pembelajaran berdiferensiasi adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tinggi badan, warna seragam, dan jarak rumah."
+        },
+        {
+          "key": "B",
+          "text": "Kesiapan belajar (readiness), minat, dan profil belajar."
+        },
+        {
+          "key": "C",
+          "text": "Nama depan, nomor absen, dan tanggal lahir."
+        },
+        {
+          "key": "D",
+          "text": "Nilai semester lalu saja."
+        },
+        {
+          "key": "E",
+          "text": "Usia orang tua."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Menurut Carol Ann Tomlinson, diferensiasi didasarkan pada readiness (kesiapan), interest (minat), dan learning profile (profil belajar).",
+      "trick": "3 pilar Tomlinson: Kesiapan – Minat – Profil belajar.",
+      "trap": "Pemetaan dilakukan lewat asesmen awal, bukan tebakan."
+    },
+    {
+      "id": 13,
+      "category": "PEDAGOGIK",
+      "topic": "Pembelajaran Berdiferensiasi",
+      "text": "Mengapa pengelompokan siswa berdasarkan kesiapan belajar harus bersifat fleksibel (tidak permanen sepanjang tahun)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Agar kemampuan siswa dapat berkembang dan tidak terjebak label 'kelompok kurang' secara permanen."
+        },
+        {
+          "key": "B",
+          "text": "Agar guru bingung mengingat nama siswa."
+        },
+        {
+          "key": "C",
+          "text": "Karena ruang kelas selalu berubah."
+        },
+        {
+          "key": "D",
+          "text": "Supaya siswa pintar tidak pernah berdiskusi."
+        },
+        {
+          "key": "E",
+          "text": "Untuk memperpanjang absensi."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pengelompokan fleksibel menyesuaikan materi/topik tertentu karena kekuatan siswa berbeda-beda di tiap konsep IPA.",
+      "trick": "Flexible grouping = cegah pelabelan tetap.",
+      "trap": "Kelompok boleh berganti setiap topik atau proyek baru."
+    },
+    {
+      "id": 14,
+      "category": "PEDAGOGIK",
+      "topic": "Model Pembelajaran",
+      "text": "Pada model pembelajaran Cooperative Learning tipe Jigsaw, ciri utamanya adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua siswa mengerjakan soal sendiri dalam diam."
+        },
+        {
+          "key": "B",
+          "text": "Setiap anggota kelompok mempelajari bagian materi berbeda di 'kelompok ahli', lalu kembali mengajarkannya di 'kelompok asal'."
+        },
+        {
+          "key": "C",
+          "text": "Guru berceramah 2 jam penuh."
+        },
+        {
+          "key": "D",
+          "text": "Hanya ketua kelompok yang membaca buku."
+        },
+        {
+          "key": "E",
+          "text": "Siswa bertanding fisik di lapangan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Jigsaw membangun saling ketergantungan positif: setiap siswa menjadi 'ahli' pada subtopik tertentu dan bertanggung jawab menjelaskan ke teman kelompok asalnya.",
+      "trick": "Jigsaw = kelompok asal ↔ kelompok ahli.",
+      "trap": "Contoh materi IPA ideal: jenis energi, sistem organ, atau planet."
+    },
+    {
+      "id": 15,
+      "category": "PEDAGOGIK",
+      "topic": "Model Pembelajaran",
+      "text": "Model pembelajaran Think-Pair-Share (TPS) berjalan dengan urutan...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diskusi besar → Ulangan → Berpikir."
+        },
+        {
+          "key": "B",
+          "text": "Berpikir mandiri (Think) → Berdiskusi berpasangan (Pair) → Berbagi ke kelas (Share)."
+        },
+        {
+          "key": "C",
+          "text": "Berpasangan → Tidur → Presentasi."
+        },
+        {
+          "key": "D",
+          "text": "Ceramah → Menyalin → Pulang."
+        },
+        {
+          "key": "E",
+          "text": "Ujian akhir → Berpikir → Berpasangan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "TPS memberi waktu tunggu berpikir mandiri agar siswa pemalu juga punya ide matang sebelum berpasangan dan berbicara di kelas.",
+      "trick": "Think (sendiri) → Pair (berdua) → Share (pleno).",
+      "trap": "Sederhana namun sangat ampuh mengaktifkan kelas pasif."
+    },
+    {
+      "id": 16,
+      "category": "PEDAGOGIK",
+      "topic": "Model Pembelajaran",
+      "text": "Integrasi pendekatan STEM (Science, Technology, Engineering, Mathematics) pada proyek penjernihan air sederhana tampak ketika siswa...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hanya menghafal rumus kimia air."
+        },
+        {
+          "key": "B",
+          "text": "Menerapkan konsep filtrasi (S), memanfaatkan media ukur digital/alat (T), merancang dan menguji prototipe filter (E), serta menghitung laju/efisiensi penyaringan (M)."
+        },
+        {
+          "key": "C",
+          "text": "Menggambar pemandangan sungai tanpa analisis."
+        },
+        {
+          "key": "D",
+          "text": "Menulis puisi tentang air."
+        },
+        {
+          "key": "E",
+          "text": "Menonton video tanpa merancang apa pun."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Engineering design process (merancang-menguji-memperbaiki prototipe) menjadi ciri pembeda kuat pembelajaran STEM.",
+      "trick": "STEM = Sains + Teknologi + Rekayasa prototipe + Hitungan/data.",
+      "trap": "Bukan sekadar menggabungkan dua pelajaran tanpa desain solusi."
+    },
+    {
+      "id": 17,
+      "category": "PEDAGOGIK",
+      "topic": "Kurikulum & Modul Ajar",
+      "text": "Profil Lulusan / dimensi karakter yang menekankan kemampuan memeriksa keabsahan informasi, menganalisis sebab-akibat, dan menarik kesimpulan berbasis bukti adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Penalaran kritis"
+        },
+        {
+          "key": "B",
+          "text": "Kreativitas semata"
+        },
+        {
+          "key": "C",
+          "text": "Individualisme"
+        },
+        {
+          "key": "D",
+          "text": "Hafalan cepat"
+        },
+        {
+          "key": "E",
+          "text": "Kepatuhan tanpa tanya"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Penalaran kritis sangat sentral dalam IPA agar siswa tidak mudah percaya hoaks sains dan mampu menilai validitas data.",
+      "trick": "Bukti + analisis sebab-akibat = penalaran kritis.",
+      "trap": "Kreativitas berfokus pada menghasilkan ide/karya baru orisinal."
+    },
+    {
+      "id": 18,
+      "category": "PEDAGOGIK",
+      "topic": "Kurikulum & Modul Ajar",
+      "text": "Perbedaan utama antara Capaian Pembelajaran (CP) dan Tujuan Pembelajaran (TP) adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "CP berlaku per minggu, TP berlaku per jenjang."
+        },
+        {
+          "key": "B",
+          "text": "CP merupakan kompetensi akhir per fase yang ditetapkan pemerintah, sedangkan TP dirumuskan guru secara lebih operasional untuk dicapai bertahap."
+        },
+        {
+          "key": "C",
+          "text": "CP hanya untuk pelajaran olahraga."
+        },
+        {
+          "key": "D",
+          "text": "TP tidak perlu selaras dengan asesmen."
+        },
+        {
+          "key": "E",
+          "text": "Keduanya identik kata demi kata."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Guru menurunkan CP (per fase) menjadi serangkaian TP yang terukur dan menyusunnya menjadi Alur Tujuan Pembelajaran (ATP).",
+      "trick": "CP (pusat, per fase) → TP (guru, operasional) → ATP (urutan logis).",
+      "trap": "Memahami alur ini krusial dalam penyusunan perangkat ajar."
+    },
+    {
+      "id": 19,
+      "category": "PEDAGOGIK",
+      "topic": "Kurikulum & Modul Ajar",
+      "text": "Pada jenjang SMA/SMK kelas X, capaian pembelajaran termasuk ke dalam...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fase C"
+        },
+        {
+          "key": "B",
+          "text": "Fase D"
+        },
+        {
+          "key": "C",
+          "text": "Fase E"
+        },
+        {
+          "key": "D",
+          "text": "Fase F"
+        },
+        {
+          "key": "E",
+          "text": "Fase A"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Fase D = kelas VII–IX SMP, Fase E = kelas X SMA/SMK, Fase F = kelas XI–XII SMA/SMK.",
+      "trick": "SMP = D, Kelas 10 = E, Kelas 11–12 = F.",
+      "trap": "Jangan tertukar dengan Fase D milik SMP."
+    },
+    {
+      "id": 20,
+      "category": "PEDAGOGIK",
+      "topic": "Pengelolaan Kelas",
+      "text": "Ketika melakukan eksperimen IPA berkelompok, langkah terbaik mencegah kerusakan alat dan kegaduhan kelas adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membagikan alat sebelum instruksi selesai."
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan prosedur, aturan K3, batas waktu, serta menunjuk penanggung jawab alat di tiap kelompok sebelum praktikum dimulai."
+        },
+        {
+          "key": "C",
+          "text": "Membiarkan siswa berebut mengambil alat."
+        },
+        {
+          "key": "D",
+          "text": "Menghukum seluruh kelas sebelum mulai."
+        },
+        {
+          "key": "E",
+          "text": "Mengunci lemari alat selamanya."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Manajemen praktikum yang terstruktur menjaga keamanan, efisiensi waktu, dan akuntabilitas pemakaian alat lab.",
+      "trick": "Instruksi + K3 + pembagian tugas alat SEBELUM alat turun.",
+      "trap": "Membagikan alat saat guru masih bicara selalu memecah fokus siswa."
+    },
+    {
+      "id": 21,
+      "category": "PEDAGOGIK",
+      "topic": "Pengelolaan Kelas",
+      "text": "Pertanyaan pemantik bertipe 'terbuka' (open-ended) yang tepat dalam pembelajaran IPA adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apakah air mendidih pada 100 °C? (Ya/Tidak)"
+        },
+        {
+          "key": "B",
+          "text": "Mengapa es dapat mengapung di atas air cair, dan apa dampaknya bagi kehidupan di danau saat musim dingin?"
+        },
+        {
+          "key": "C",
+          "text": "Siapa penemu termometer?"
+        },
+        {
+          "key": "D",
+          "text": "Berapa simbol unsur oksigen?"
+        },
+        {
+          "key": "E",
+          "text": "Ada berapa warna pelangi?"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pertanyaan terbuka mendorong penalaran tingkat tinggi, diskusi banyak sudut pandang, dan pengaitan konsep dengan kehidupan nyata.",
+      "trick": "Ciri open-ended: dimulai 'Mengapa / Bagaimana / Apa jadinya jika...'.",
+      "trap": "Pertanyaan tertutup hanya menuntut jawaban satu kata."
+    },
+    {
+      "id": 22,
+      "category": "PEDAGOGIK",
+      "topic": "Pengelolaan Kelas",
+      "text": "Teknik 'wait time' (memberi jeda 3–5 detik setelah mengajukan pertanyaan) terbukti bermanfaat karena...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membuat kelas membosankan."
+        },
+        {
+          "key": "B",
+          "text": "Memberi waktu berpikir sehingga kualitas dan pemerataan jawaban siswa meningkat."
+        },
+        {
+          "key": "C",
+          "text": "Mengurangi waktu diskusi kelompok."
+        },
+        {
+          "key": "D",
+          "text": "Membuat siswa lupa pertanyaannya."
+        },
+        {
+          "key": "E",
+          "text": "Hanya cocok untuk ujian akhir."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Jeda berpikir singkat memberi kesempatan siswa pemalu dan pemikir mendalam merumuskan jawaban bermutu sebelum guru menunjuk.",
+      "trick": "Tanya → diam 3–5 detik → baru panggil penjawab.",
+      "trap": "Jangan langsung menjawab sendiri pertanyaan yang baru diajukan."
+    },
+    {
+      "id": 23,
+      "category": "PEDAGOGIK",
+      "topic": "Literasi & Numerasi",
+      "text": "Kegiatan membaca grafik suhu terhadap waktu saat pemanasan es menjadi uap air melatih kompetensi...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membaca cepat fiksi"
+        },
+        {
+          "key": "B",
+          "text": "Interpretasi representasi data/grafik (literasi & numerasi sains)"
+        },
+        {
+          "key": "C",
+          "text": "Menghafal biografi ilmuwan"
+        },
+        {
+          "key": "D",
+          "text": "Keterampilan menggambar dekoratif"
+        },
+        {
+          "key": "E",
+          "text": "Menulis surat resmi"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Siswa perlu membaca sumbu x/y, tren naik/datar (kalor laten saat perubahan wujud), serta menyimpulkan hubungan antarvariabel.",
+      "trick": "Grafik datar saat memanas = perubahan wujud (kalor laten).",
+      "trap": "Salah baca satuan sumbu sering memicu kesalahan numerasi."
+    },
+    {
+      "id": 24,
+      "category": "PEDAGOGIK",
+      "topic": "Literasi & Numerasi",
+      "text": "Untuk membantu siswa memahami konsep perbandingan tekanan secara kontekstual, guru sebaiknya memulai dengan...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menuliskan 10 soal aljabar rumit di papan."
+        },
+        {
+          "key": "B",
+          "text": "Mengaitkan pengalaman sehari-hari seperti ujung paku runcing vs tumpul atau sepatu hak tinggi vs sepatu datar di tanah lembek."
+        },
+        {
+          "key": "C",
+          "text": "Menyuruh menghafal nama penemu satuan Pascal saja."
+        },
+        {
+          "key": "D",
+          "text": "Langsung memberi ujian sumatif."
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan kalkulus diferensial."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Konteks nyata menjembatani konsep abstrak menuju pemahaman rumus P = F/A secara bermakna.",
+      "trick": "Konkret/dekat dengan siswa → baru simbol/rumus.",
+      "trap": "Pendekatan CPA (Concrete–Pictorial–Abstract) sangat efektif di SMP."
+    },
+    {
+      "id": 25,
+      "category": "PEDAGOGIK",
+      "topic": "TIK Pendidikan",
+      "text": "Prinsip utama keamanan digital saat guru mengajak siswa mencari referensi sains di internet adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengambil informasi dari blog mana pun tanpa cek sumber."
+        },
+        {
+          "key": "B",
+          "text": "Melatih verifikasi kredibilitas sumber, etika kutipan (anti-plagiasi), serta menjaga privasi data pribadi siswa."
+        },
+        {
+          "key": "C",
+          "text": "Membagikan foto dan alamat rumah siswa secara publik."
+        },
+        {
+          "key": "D",
+          "text": "Menyalin bulat-bulat artikel orang lain."
+        },
+        {
+          "key": "E",
+          "text": "Mengklik semua iklan pop-up."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kewargaan digital menuntut verifikasi fakta (sumber tepercaya/ilmiah), penghargaan hak cipta, dan perlindungan data anak.",
+      "trick": "Cek sumber + cantumkan rujukan + jaga privasi siswa.",
+      "trap": "Guru menjadi teladan utama dalam mengutip sumber gambar dan teks."
+    },
+    {
+      "id": 26,
+      "category": "PEDAGOGIK",
+      "topic": "TIK Pendidikan",
+      "text": "Pemanfaatan kuis interaktif digital berbasis umpan balik langsung di kelas paling tepat difungsikan sebagai...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pengganti seluruh proses diskusi dan eksperimen."
+        },
+        {
+          "key": "B",
+          "text": "Asesmen formatif cepat untuk mendeteksi miskonsepsi kelas secara real-time."
+        },
+        {
+          "key": "C",
+          "text": "Alat mempermalukan siswa dengan skor terendah di layar besar."
+        },
+        {
+          "key": "D",
+          "text": "Satu-satunya penentu kenaikan kelas."
+        },
+        {
+          "key": "E",
+          "text": "Kegiatan hiburan tanpa kaitan tujuan belajar."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kuis cepat digital membantu guru langsung melihat soal mana yang paling banyak salah sehingga dapat meluruskan miskonsepsi saat itu juga.",
+      "trick": "Kuis digital = radar miskonsepsi cepat.",
+      "trap": "Jangan menampilkan peringkat terbawah secara terbuka jika membuat siswa minder."
+    },
+    {
+      "id": 27,
+      "category": "PEDAGOGIK",
+      "topic": "Pendidikan Inklusif",
+      "text": "Prinsip Universal Design for Learning (UDL) mendorong guru untuk menyediakan...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Satu metode ceramah tunggal untuk semua siswa."
+        },
+        {
+          "key": "B",
+          "text": "Beragam cara penyajian materi, beragam cara keterlibatan siswa, dan beragam cara siswa menunjukkan pemahaman."
+        },
+        {
+          "key": "C",
+          "text": "Standar soal seragam tanpa adaptasi akses."
+        },
+        {
+          "key": "D",
+          "text": "Hanya buku cetak huruf kecil."
+        },
+        {
+          "key": "E",
+          "text": "Penghapusan seluruh evaluasi."
+        }
+      ],
+      "answer": "B",
+      "explanation": "UDL merancang pembelajaran yang aksesibel sejak awal bagi keragaman kemampuan siswa tanpa harus menunggu ada kendala.",
+      "trick": "3 prinsip UDL: Multiple means of Representation, Engagement, Action/Expression.",
+      "trap": "Sejalan erat dengan semangat pembelajaran berdiferensiasi."
+    },
+    {
+      "id": 28,
+      "category": "PEDAGOGIK",
+      "topic": "Kode Etik & Regulasi",
+      "text": "Salah satu kewajiban guru sesuai Kode Etik Guru Indonesia terhadap peserta didik adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membedakan perlakuan berdasarkan status ekonomi orang tua."
+        },
+        {
+          "key": "B",
+          "text": "Membimbing peserta didik seutuhnya dengan adil, menghormati martabatnya, dan menjaga kerahasiaan informasi pribadinya."
+        },
+        {
+          "key": "C",
+          "text": "Menggunakan kekerasan fisik agar siswa patuh."
+        },
+        {
+          "key": "D",
+          "text": "Mengunggah kesalahan siswa ke media sosial pribadi."
+        },
+        {
+          "key": "E",
+          "text": "Membocorkan soal ujian kepada siswa les privat."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Integritas profesi guru menuntut keadilan, perlindungan martabat anak, dan kerahasiaan catatan pribadi siswa.",
+      "trick": "Adil + jaga martabat + jaga kerahasiaan + anti-konflik kepentingan.",
+      "trap": "Membocorkan soal pada siswa bimbingan pribadi melanggar etika berat."
+    },
+    {
+      "id": 29,
+      "category": "PEDAGOGIK",
+      "topic": "Kode Etik & Regulasi",
+      "text": "Guru yang rutin mengikuti komunitas belajar/MGMP, membaca jurnal, dan mencoba inovasi ajar baru sedang mengembangkan...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hobi pribadi tanpa dampak."
+        },
+        {
+          "key": "B",
+          "text": "Pengembangan Keprofesian Berkelanjutan (PKB)."
+        },
+        {
+          "key": "C",
+          "text": "Konflik internal sekolah."
+        },
+        {
+          "key": "D",
+          "text": "Beban administrasi fiktif."
+        },
+        {
+          "key": "E",
+          "text": "Persaingan tidak sehat antarguru."
+        }
+      ],
+      "answer": "B",
+      "explanation": "PKB menjaga relevansi kompetensi pedagogik dan profesional guru mengikuti perkembangan ilmu dan kurikulum.",
+      "trick": "PKB = pengembangan diri, publikasi ilmiah/karya inovatif, dan komunitas belajar.",
+      "trap": "Belajar guru adalah kunci utama meningkatnya mutu belajar siswa."
+    },
+    {
+      "id": 30,
+      "category": "PEDAGOGIK",
+      "topic": "Kode Etik & Regulasi",
+      "text": "Jika terjadi dugaan kekerasan di lingkungan sekolah, langkah sesuai prosedur yang wajib dilakukan guru adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menutupi kasus agar reputasi sekolah aman."
+        },
+        {
+          "key": "B",
+          "text": "Segera mengamankan/melindungi korban, mencatat fakta objektif, dan melapor kepada pimpinan serta Tim Pencegahan dan Penanganan Kekerasan (TPPK) sekolah."
+        },
+        {
+          "key": "C",
+          "text": "Menghakimi pelaku di hadapan umum tanpa klarifikasi."
+        },
+        {
+          "key": "D",
+          "text": "Menyebarkan video kejadian ke grup publik."
+        },
+        {
+          "key": "E",
+          "text": "Meminta korban diam saja."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Prioritas pertama selalu keselamatan korban, kerahasiaan data anak, dan penanganan sesuai prosedur TPPK.",
+      "trick": "Lindungi korban → dokumentasi objektif → lapor TPPK/pimpinan.",
+      "trap": "Menyebarkan video anak melanggar perlindungan anak."
+    },
+    {
+      "id": 31,
+      "category": "PEDAGOGIK",
+      "topic": "Metodologi Penelitian Kelas",
+      "text": "Dalam PTK, mengapa kolaborasi dengan rekan guru sejawat (observer) sangat dianjurkan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Agar tugas mengajar bisa ditinggalkan."
+        },
+        {
+          "key": "B",
+          "text": "Membantu mengamati jalannya pembelajaran dan keterlibatan siswa secara lebih objektif sehingga refleksi lebih tajam."
+        },
+        {
+          "key": "C",
+          "text": "Untuk memindahkan tanggung jawab kelas."
+        },
+        {
+          "key": "D",
+          "text": "Supaya nilai siswa otomatis naik."
+        },
+        {
+          "key": "E",
+          "text": "Agar tidak perlu menyusun rencana ajar."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pengamat sejawat dapat menangkap detail interaksi siswa yang mungkin terlewat saat guru fokus mengajar.",
+      "trick": "Kolaborasi observer = objektivitas data observasi PTK.",
+      "trap": "Data triangulasi membuat kesimpulan PTK makin kuat."
+    },
+    {
+      "id": 32,
+      "category": "PEDAGOGIK",
+      "topic": "Metodologi Penelitian Kelas",
+      "text": "Indikator keberhasilan dalam Penelitian Tindakan Kelas (PTK) dirumuskan untuk...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menentukan kapan siklus PTK dapat dihentikan karena target perbaikan telah tercapai."
+        },
+        {
+          "key": "B",
+          "text": "Menghukum siswa yang tidak hadir."
+        },
+        {
+          "key": "C",
+          "text": "Mengganti kepala sekolah."
+        },
+        {
+          "key": "D",
+          "text": "Menentukan jumlah gaji guru."
+        },
+        {
+          "key": "E",
+          "text": "Menghapus mata pelajaran lain."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Indikator keberhasilan yang terukur (mis. ketuntasan dan keaktifan) menjadi tolok ukur objektif evaluasi tiap siklus.",
+      "trick": "Belum tercapai → lanjut siklus berikutnya dengan perbaikan.",
+      "trap": "Target harus realistis dan sesuai data awal."
+    },
+    {
+      "id": 33,
+      "category": "PEDAGOGIK",
+      "topic": "Evaluasi Pembelajaran",
+      "text": "Daya pembeda (discrimination index) suatu butir soal yang baik berarti soal tersebut...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dapat dijawab benar oleh 100% siswa termasuk yang belum belajar."
+        },
+        {
+          "key": "B",
+          "text": "Mampu membedakan antara siswa yang sudah menguasai materi (kelompok atas) dan yang belum (kelompok bawah)."
+        },
+        {
+          "key": "C",
+          "text": "Tidak ada satu pun siswa yang bisa menjawab."
+        },
+        {
+          "key": "D",
+          "text": "Hanya bisa dijawab dengan menebak."
+        },
+        {
+          "key": "E",
+          "text": "Berisi kalimat panjang membingungkan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Soal yang terlalu mudah (100% benar) atau terlalu sulit (0% benar) memiliki daya pembeda mendekati nol.",
+      "trick": "Daya pembeda baik = kelompok atas jauh lebih banyak benar dari kelompok bawah.",
+      "trap": "Jika daya pembeda negatif, curigai kunci jawaban salah atau soal mengecoh siswa pintar."
+    },
+    {
+      "id": 34,
+      "category": "PEDAGOGIK",
+      "topic": "Evaluasi Pembelajaran",
+      "text": "Tingkat kesukaran soal yang dianggap 'sedang' umumnya berada pada proporsi menjawab benar sekitar...",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,00 – 0,10"
+        },
+        {
+          "key": "B",
+          "text": "0,31 – 0,70"
+        },
+        {
+          "key": "C",
+          "text": "0,95 – 1,00"
+        },
+        {
+          "key": "D",
+          "text": "Selalu negatif"
+        },
+        {
+          "key": "E",
+          "text": "Di atas 1,50"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Indeks kesukaran (P): < 0,30 sukar; 0,31–0,70 sedang; > 0,70 mudah.",
+      "trick": "Proporsi ideal paket ujian seimbang: mudah–sedang–sukar (dominan sedang).",
+      "trap": "P makin besar berarti soal makin MUDAH (jangan kebalik!)."
+    },
+    {
+      "id": 35,
+      "category": "PEDAGOGIK",
+      "topic": "Evaluasi Pembelajaran",
+      "text": "Penilaian portofolio siswa paling tepat digunakan untuk melihat...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kecepatan menghafal dalam 5 menit."
+        },
+        {
+          "key": "B",
+          "text": "Perkembangan/pertumbuhan karya dan pemahaman siswa secara berkelanjutan dari waktu ke waktu."
+        },
+        {
+          "key": "C",
+          "text": "Kehadiran harian semata."
+        },
+        {
+          "key": "D",
+          "text": "Skor ujian pilihan ganda satu kali."
+        },
+        {
+          "key": "E",
+          "text": "Nilai kerapian seragam."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Portofolio mengumpulkan artefak karya terbaik beserta refleksi proses belajar siswa sepanjang periode tertentu.",
+      "trick": "Portofolio = rekam jejak progres karya dari awal hingga akhir.",
+      "trap": "Dilengkapi catatan refleksi siswa agar bermakna."
+    },
+    {
+      "id": 36,
+      "category": "PEDAGOGIK",
+      "topic": "Komunikasi Efektif",
+      "text": "Ketika menghadapi orang tua yang emosi karena merasa nilai anaknya tidak sesuai harapan, sikap guru yang tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikut membentak agar orang tua diam."
+        },
+        {
+          "key": "B",
+          "text": "Mendengarkan dengan tenang tanpa memotong, memvalidasi kepedulian orang tua, lalu menunjukkan bukti data asesmen secara objektif beserta rencana pendampingan."
+        },
+        {
+          "key": "C",
+          "text": "Langsung menaikkan nilai agar rapat cepat selesai."
+        },
+        {
+          "key": "D",
+          "text": "Mengusir orang tua dari sekolah."
+        },
+        {
+          "key": "E",
+          "text": "Membahas kekurangan siswa di depan kelas."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Data autentik (rubrik, lembar kerja, catatan observasi) menjaga diskusi tetap tenang, adil, dan berorientasi solusi bagi anak.",
+      "trick": "Tenang → dengar → tunjukkan bukti data → solusi bersama.",
+      "trap": "Mengubah nilai tanpa bukti mencederai keadilan kelas."
+    },
+    {
+      "id": 37,
+      "category": "PEDAGOGIK",
+      "topic": "Refleksi Guru",
+      "text": "Pertanyaan refleksi yang paling bermutu untuk siswa di akhir sesi belajar IPA adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apakah kamu senang bel pulang sudah dekat?"
+        },
+        {
+          "key": "B",
+          "text": "Konsep apa yang paling kamu pahami hari ini, bagian mana yang masih membingungkan, dan apa yang ingin kamu cari tahu lebih lanjut?"
+        },
+        {
+          "key": "C",
+          "text": "Siapa temanmu yang paling ribut?"
+        },
+        {
+          "key": "D",
+          "text": "Berapa nomor halaman buku hari ini?"
+        },
+        {
+          "key": "E",
+          "text": "Apakah papan tulisnya sudah bersih?"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Refleksi metakognitif membantu siswa mengonsolidasikan konsep dan memberi data berharga bagi guru merancang pertemuan berikutnya.",
+      "trick": "3 poin refleksi siswa: Sudah paham – Masih bingung – Rencana tindak lanjut.",
+      "trap": "Jauh lebih bermakna dari sekadar 'Sudah paham semua?'."
+    },
+    {
+      "id": 38,
+      "category": "PEDAGOGIK",
+      "topic": "Keselamatan Laboratorium",
+      "text": "Limbah bahan kimia sisa praktikum di laboratorium sebaiknya...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Langsung dibuang semua ke saluran air hujan tanpa pemilahan."
+        },
+        {
+          "key": "B",
+          "text": "Dipilah sesuai sifat kimianya, diberi label wadah limbah, dan ditangani/dinetralkan sesuai prosedur K3 sebelum dibuang."
+        },
+        {
+          "key": "C",
+          "text": "Disimpan di botol minuman bekas tanpa label."
+        },
+        {
+          "key": "D",
+          "text": "Dibawa pulang oleh siswa."
+        },
+        {
+          "key": "E",
+          "text": "Dicampur semua dalam satu ember terbuka."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pemilahan dan pelabelan limbah mencegah reaksi tak terduga dan pencemaran lingkungan.",
+      "trick": "Jangan pernah menaruh bahan kimia/limbah di wadah makanan/minuman!",
+      "trap": "Pelabelan jelas adalah aturan dasar K3 lab."
+    },
+    {
+      "id": 39,
+      "category": "PEDAGOGIK",
+      "topic": "Lingkungan Belajar",
+      "text": "Guru mengatur posisi duduk kelas secara fleksibel (U-shape atau berkelompok kecil) ketika materi IPA menekankan diskusi penyelidikan. Tujuan utamanya adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memudahkan siswa mencontek ujian."
+        },
+        {
+          "key": "B",
+          "text": "Mendorong interaksi tatap muka, kolaborasi aktif, dan memudahkan guru berkeliling membimbing."
+        },
+        {
+          "key": "C",
+          "text": "Mengurangi ruang gerak guru."
+        },
+        {
+          "key": "D",
+          "text": "Menghapus kebutuhan papan tulis."
+        },
+        {
+          "key": "E",
+          "text": "Menyamakan semua ruangan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tata ruang fisik memengaruhi pola komunikasi dan efektivitas metode pembelajaran yang dipakai.",
+      "trick": "Ceramah ≠ diskusi: tata ruang mengikuti tujuan aktivitas.",
+      "trap": "Untuk ujian individu, barisan terpisah tetap lebih tepat."
+    },
+    {
+      "id": 40,
+      "category": "PEDAGOGIK",
+      "topic": "Asesmen Pembelajaran",
+      "text": "Tindak lanjut paling tepat ketika hasil asesmen awal menunjukkan 40% siswa belum menguasai prasyarat matematika dasar untuk menghitung kelajuan IPA adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap mengejar bab berikutnya dengan kecepatan maksimal."
+        },
+        {
+          "key": "B",
+          "text": "Memberi penguatan singkat konsep prasyarat (pembagian & konversi satuan) bagi kelompok tersebut sebelum masuk soal kompleks."
+        },
+        {
+          "key": "C",
+          "text": "Memberi nilai merah pada seluruh siswa."
+        },
+        {
+          "key": "D",
+          "text": "Menghapus materi gerak selamanya."
+        },
+        {
+          "key": "E",
+          "text": "Menyalahkan guru matematika."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fungsi utama asesmen awal adalah menjadi dasar intervensi cepat (teaching at the right level/TaRL) agar tidak ada siswa tertinggal.",
+      "trick": "Celah prasyarat → tambal dulu sebentar → baru naik level.",
+      "trap": "Jauh lebih hemat waktu daripada memaksa maju saat fondasi rapuh."
+    },
+    {
+      "id": 41,
+      "category": "IPA",
+      "topic": "Fisika – Pengukuran",
+      "text": "Alat ukur yang paling teliti untuk mengukur diameter luar sebuah kawat tipis (ketelitian 0,01 mm) adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mistar"
+        },
+        {
+          "key": "B",
+          "text": "Meteran gulung"
+        },
+        {
+          "key": "C",
+          "text": "Jangka sorong"
+        },
+        {
+          "key": "D",
+          "text": "Mikrometer sekrup"
+        },
+        {
+          "key": "E",
+          "text": "Neraca pegas"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ketelitian mistar = 1 mm (0,1 cm), jangka sorong = 0,1 mm (0,01 cm), mikrometer sekrup = 0,01 mm (0,001 cm).",
+      "trick": "Mistar 1 mm → Jangka sorong 0,1 mm → Mikrometer 0,01 mm.",
+      "trap": "Jangka sorong ideal untuk diameter pipa/tabung yang lebih besar."
+    },
+    {
+      "id": 42,
+      "category": "IPA",
+      "topic": "Fisika – Pengukuran",
+      "text": "Massa jenis benda bermassa 200 gram dan bervolume 50 cm³ adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,25 g/cm³"
+        },
+        {
+          "key": "B",
+          "text": "2 g/cm³"
+        },
+        {
+          "key": "C",
+          "text": "4 g/cm³"
+        },
+        {
+          "key": "D",
+          "text": "10 g/cm³"
+        },
+        {
+          "key": "E",
+          "text": "250 g/cm³"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ρ = m / V = 200 g ÷ 50 cm³ = 4 g/cm³ (setara 4.000 kg/m³).",
+      "trick": "1 g/cm³ = 1.000 kg/m³.",
+      "trap": "Air murni bermassa jenis 1 g/cm³ (benda 4 g/cm³ akan tenggelam)."
+    },
+    {
+      "id": 43,
+      "category": "IPA",
+      "topic": "Fisika – Gerak",
+      "text": "Benda awalnya diam lalu dipercepat beraturan sebesar 3 m/s² selama 4 detik. Kecepatan akhirnya adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,75 m/s"
+        },
+        {
+          "key": "B",
+          "text": "7 m/s"
+        },
+        {
+          "key": "C",
+          "text": "12 m/s"
+        },
+        {
+          "key": "D",
+          "text": "16 m/s"
+        },
+        {
+          "key": "E",
+          "text": "24 m/s"
+        }
+      ],
+      "answer": "C",
+      "explanation": "GLBB: vt = v0 + a·t = 0 + (3 × 4) = 12 m/s.",
+      "trick": "Benda mula-mula diam → v0 = 0.",
+      "trap": "Bedakan dengan rumus jarak s = v0·t + ½ a·t²."
+    },
+    {
+      "id": 44,
+      "category": "IPA",
+      "topic": "Fisika – Gaya",
+      "text": "Dua gaya segaris masing-masing 30 N ke kanan dan 12 N ke kiri bekerja pada sebuah balok. Resultan gayanya adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "42 N ke kanan"
+        },
+        {
+          "key": "B",
+          "text": "18 N ke kanan"
+        },
+        {
+          "key": "C",
+          "text": "18 N ke kiri"
+        },
+        {
+          "key": "D",
+          "text": "42 N ke kiri"
+        },
+        {
+          "key": "E",
+          "text": "0 N"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gaya berlawanan arah dikurangkan dan mengikuti arah gaya yang lebih besar: 30 − 12 = 18 N ke kanan.",
+      "trick": "Searah = jumlah. Berlawanan = kurang, ikut gaya terbesar.",
+      "trap": "Arah resultan menentukan arah percepatan benda."
+    },
+    {
+      "id": 45,
+      "category": "IPA",
+      "topic": "Fisika – Gaya",
+      "text": "Saat kita mendorong tembok dengan gaya 50 N, tembok tidak bergerak namun tangan merasakan dorongan balik sebesar 50 N ke arah berlawanan. Ini sesuai...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hukum I Newton"
+        },
+        {
+          "key": "B",
+          "text": "Hukum II Newton"
+        },
+        {
+          "key": "C",
+          "text": "Hukum III Newton (aksi-reaksi)"
+        },
+        {
+          "key": "D",
+          "text": "Hukum Pascal"
+        },
+        {
+          "key": "E",
+          "text": "Hukum Boyle"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Hukum III Newton: F_aksi = −F_reaksi, sama besar, berlawanan arah, dan bekerja pada DUA benda berbeda.",
+      "trick": "Syarat aksi-reaksi: bekerja pada 2 benda berbeda.",
+      "trap": "Gaya berat dan gaya normal pada buku diam di meja BUKAN aksi-reaksi karena bekerja pada benda yang sama."
+    },
+    {
+      "id": 46,
+      "category": "IPA",
+      "topic": "Fisika – Energi",
+      "text": "Energi mekanik total sebuah benda yang jatuh bebas (tanpa gesekan udara) bersifat...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Selalu berkurang hingga nol"
+        },
+        {
+          "key": "B",
+          "text": "Selalu bertambah tanpa batas"
+        },
+        {
+          "key": "C",
+          "text": "Tetap (konstan) di setiap titik lintasan"
+        },
+        {
+          "key": "D",
+          "text": "Berubah menjadi nol di tengah lintasan"
+        },
+        {
+          "key": "E",
+          "text": "Selalu sama dengan energi kimia"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Hukum Kekekalan Energi Mekanik: Em = Ep + Ek = konstan bila tidak ada gaya gesek/hambatan.",
+      "trick": "Turun → Ep mengecil, Ek membesar, jumlahnya tetap.",
+      "trap": "Di titik tertinggi v = 0 (Ek = 0, Ep maks)."
+    },
+    {
+      "id": 47,
+      "category": "IPA",
+      "topic": "Fisika – Daya",
+      "text": "Sebuah mesin melakukan usaha 600 J dalam waktu 12 detik. Berapakah daya mesin tersebut?",
+      "options": [
+        {
+          "key": "A",
+          "text": "25 W"
+        },
+        {
+          "key": "B",
+          "text": "50 W"
+        },
+        {
+          "key": "C",
+          "text": "72 W"
+        },
+        {
+          "key": "D",
+          "text": "100 W"
+        },
+        {
+          "key": "E",
+          "text": "7.200 W"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Daya P = W / t = 600 J ÷ 12 s = 50 Watt.",
+      "trick": "P = W / t (1 Watt = 1 Joule/sekon).",
+      "trap": "Semakin singkat waktu untuk usaha sama, semakin besar dayanya."
+    },
+    {
+      "id": 48,
+      "category": "IPA",
+      "topic": "Fisika – Pesawat Sederhana",
+      "text": "Keuntungan mekanis (KM) sebuah katrol bergerak tunggal adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "4"
+        },
+        {
+          "key": "E",
+          "text": "0,5"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Katrol tetap KM = 1 (hanya ubah arah gaya). Katrol bergerak tunggal KM = 2 (gaya kuasa cukup setengah berat beban).",
+      "trick": "Hitung jumlah tali yang menopang beban untuk KM katrol.",
+      "trap": "Katrol majemuk/takal memiliki KM sesuai jumlah tali penopang beban."
+    },
+    {
+      "id": 49,
+      "category": "IPA",
+      "topic": "Fisika – Fluida",
+      "text": "Prinsip kerja dongkrak hidrolik memanfaatkan hukum...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hukum Archimedes"
+        },
+        {
+          "key": "B",
+          "text": "Hukum Pascal"
+        },
+        {
+          "key": "C",
+          "text": "Hukum Ohm"
+        },
+        {
+          "key": "D",
+          "text": "Hukum Faraday"
+        },
+        {
+          "key": "E",
+          "text": "Hukum Kepler"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hukum Pascal: tekanan yang diberikan pada zat cair dalam ruang tertutup diteruskan sama besar ke segala arah (F1/A1 = F2/A2).",
+      "trick": "Hidrolik / rem cakram → Hukum Pascal.",
+      "trap": "Kapal selam / benda mengapung-melayang-tenggelam → Hukum Archimedes."
+    },
+    {
+      "id": 50,
+      "category": "IPA",
+      "topic": "Fisika – Fluida",
+      "text": "Benda dikatakan MELAYANG di dalam zat cair apabila...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Massa jenis benda > massa jenis zat cair"
+        },
+        {
+          "key": "B",
+          "text": "Massa jenis benda = massa jenis zat cair"
+        },
+        {
+          "key": "C",
+          "text": "Massa jenis benda < massa jenis zat cair"
+        },
+        {
+          "key": "D",
+          "text": "Gaya apung = 0"
+        },
+        {
+          "key": "E",
+          "text": "Berat benda = 0"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Mengapung: ρb < ρc. Melayang: ρb = ρc. Tenggelam: ρb > ρc.",
+      "trick": "Bandingkan massa jenis benda (ρb) vs cairan (ρc).",
+      "trap": "Saat melayang, gaya berat sama dengan gaya apung (w = Fa)."
+    },
+    {
+      "id": 51,
+      "category": "IPA",
+      "topic": "Fisika – Kalor",
+      "text": "Peristiwa terjadinya angin darat dan angin laut merupakan contoh perpindahan kalor secara...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Konduksi"
+        },
+        {
+          "key": "B",
+          "text": "Konveksi"
+        },
+        {
+          "key": "C",
+          "text": "Radiasi"
+        },
+        {
+          "key": "D",
+          "text": "Refleksi"
+        },
+        {
+          "key": "E",
+          "text": "Refraksi"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Konveksi adalah perpindahan kalor disertai perpindahan partikel fluida (udara/air) akibat perbedaan suhu dan massa jenis.",
+      "trick": "Angin darat/laut & air mendidih = konveksi.",
+      "trap": "Angin laut bertiup siang hari (darat lebih cepat panas)."
+    },
+    {
+      "id": 52,
+      "category": "IPA",
+      "topic": "Fisika – Kalor",
+      "text": "Air pada suhu 0 °C akan membeku menjadi es 0 °C. Selama proses pembekuan tersebut, suhu air...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Terus turun drastis"
+        },
+        {
+          "key": "B",
+          "text": "Terus naik"
+        },
+        {
+          "key": "C",
+          "text": "Tetap konstan (kalor dilepas sebagai kalor laten)"
+        },
+        {
+          "key": "D",
+          "text": "Langsung melonjak ke 100 °C"
+        },
+        {
+          "key": "E",
+          "text": "Berfluktuasi acak"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Saat berubah wujud, kalor dipakai mengubah susunan partikel zat (kalor laten Q = m·L), bukan mengubah suhu.",
+      "trick": "Ubah wujud → suhu TETAP.",
+      "trap": "Pada pembekuan, kalor DILEPASKAN oleh air ke lingkungan."
+    },
+    {
+      "id": 53,
+      "category": "IPA",
+      "topic": "Fisika – Getaran",
+      "text": "Sebuah bandul melakukan 20 getaran penuh dalam waktu 10 detik. Berapa frekuensi getarannya?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,5 Hz"
+        },
+        {
+          "key": "B",
+          "text": "2 Hz"
+        },
+        {
+          "key": "C",
+          "text": "10 Hz"
+        },
+        {
+          "key": "D",
+          "text": "20 Hz"
+        },
+        {
+          "key": "E",
+          "text": "200 Hz"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Frekuensi f = n / t = 20 ÷ 10 = 2 Hz. Periodenya T = 1/f = 0,5 s.",
+      "trick": "f = n/t (Hertz). T = t/n (sekon).",
+      "trap": "Jangan terbalik antara f dan T!"
+    },
+    {
+      "id": 54,
+      "category": "IPA",
+      "topic": "Fisika – Gelombang",
+      "text": "Berdasarkan arah getar terhadap arah rambatnya, gelombang BUNYI termasuk gelombang...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Transversal"
+        },
+        {
+          "key": "B",
+          "text": "Longitudinal"
+        },
+        {
+          "key": "C",
+          "text": "Elektromagnetik"
+        },
+        {
+          "key": "D",
+          "text": "Diam/stasioner"
+        },
+        {
+          "key": "E",
+          "text": "Mekanik tanpa medium"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gelombang bunyi adalah gelombang mekanik (butuh medium) sekaligus longitudinal (arah getar sejajar arah rambat: rapatan–regangan).",
+      "trick": "Bunyi = mekanik + longitudinal. Cahaya = elektromagnetik + transversal.",
+      "trap": "Bunyi tidak dapat merambat di ruang hampa."
+    },
+    {
+      "id": 55,
+      "category": "IPA",
+      "topic": "Fisika – Cahaya",
+      "text": "Sifat bayangan yang dibentuk oleh cermin DATAR selalu...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nyata, terbalik, diperbesar"
+        },
+        {
+          "key": "B",
+          "text": "Maya, tegak, sama besar"
+        },
+        {
+          "key": "C",
+          "text": "Nyata, tegak, diperkecil"
+        },
+        {
+          "key": "D",
+          "text": "Maya, terbalik, diperkecil"
+        },
+        {
+          "key": "E",
+          "text": "Selalu hilang"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cermin datar membentuk bayangan maya, tegak, sama besar, dengan jarak bayangan sama dengan jarak benda.",
+      "trick": "Cermin datar: maya, tegak, sama besar (berkebalikan kiri-kanan).",
+      "trap": "Cermin cembung (spion) selalu maya, tegak, diperkecil."
+    },
+    {
+      "id": 56,
+      "category": "IPA",
+      "topic": "Fisika – Cahaya",
+      "text": "Cacat mata hipermetropi (rabun dekat) ditolong dengan kacamata berlensa...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cekung (−)"
+        },
+        {
+          "key": "B",
+          "text": "Cembung (+)"
+        },
+        {
+          "key": "C",
+          "text": "Datar"
+        },
+        {
+          "key": "D",
+          "text": "Prisma"
+        },
+        {
+          "key": "E",
+          "text": "Kaca pembesar ganda"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pada hipermetropi, bayangan jatuh di belakang retina sehingga perlu lensa cembung (konvergen/positif) untuk memajukan bayangan ke retina.",
+      "trick": "Hipermetropi = dekat → Cembung (+).",
+      "trap": "Lensa cembung bersifat mengumpulkan cahaya."
+    },
+    {
+      "id": 57,
+      "category": "IPA",
+      "topic": "Fisika – Listrik",
+      "text": "Dua hambatan masing-masing 6 Ω disusun PARALEL. Berapa hambatan penggantinya?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1,5 Ω"
+        },
+        {
+          "key": "B",
+          "text": "3 Ω"
+        },
+        {
+          "key": "C",
+          "text": "6 Ω"
+        },
+        {
+          "key": "D",
+          "text": "12 Ω"
+        },
+        {
+          "key": "E",
+          "text": "36 Ω"
+        }
+      ],
+      "answer": "B",
+      "explanation": "1/Rp = 1/6 + 1/6 = 2/6 → Rp = 6/2 = 3 Ω.",
+      "trick": "Jika R sama disusun paralel: Rp = R ÷ jumlah resistor → 6 ÷ 2 = 3 Ω.",
+      "trap": "Pada paralel, Rp selalu lebih kecil dari hambatan terkecil."
+    },
+    {
+      "id": 58,
+      "category": "IPA",
+      "topic": "Fisika – Listrik",
+      "text": "Alat ukur yang dipasang secara SERI dalam rangkaian untuk mengukur kuat arus listrik adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Voltmeter"
+        },
+        {
+          "key": "B",
+          "text": "Amperemeter"
+        },
+        {
+          "key": "C",
+          "text": "Ohmmeter"
+        },
+        {
+          "key": "D",
+          "text": "Barometer"
+        },
+        {
+          "key": "E",
+          "text": "Dinamometer"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Amperemeter (ukur arus) dipasang SERI. Voltmeter (ukur tegangan) dipasang PARALEL.",
+      "trick": "A-S (Amperemeter-Seri), V-P (Voltmeter-Paralel).",
+      "trap": "Memasang amperemeter paralel dapat menyebabkan korsleting."
+    },
+    {
+      "id": 59,
+      "category": "IPA",
+      "topic": "Fisika – Kemagnetan",
+      "text": "Jika sebuah magnet batang dipotong menjadi dua bagian tepat di tengah, maka...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Satu potong hanya berkutub Utara, satu lagi hanya Selatan."
+        },
+        {
+          "key": "B",
+          "text": "Masing-masing potongan tetap menjadi magnet utuh dengan kutub Utara dan Selatan."
+        },
+        {
+          "key": "C",
+          "text": "Sifat kemagnetannya langsung hilang."
+        },
+        {
+          "key": "D",
+          "text": "Keduanya menjadi bermuatan listrik."
+        },
+        {
+          "key": "E",
+          "text": "Ukurannya berubah menjadi isolator."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Magnet tidak dapat memiliki kutub tunggal (monopole); setiap potongan selalu membentuk dipol Utara–Selatan baru.",
+      "trick": "Potong magnet → lahir dua magnet baru yang tetap punya U dan S.",
+      "trap": "Kutub magnet yang sama selalu tolak-menolak."
+    },
+    {
+      "id": 60,
+      "category": "IPA",
+      "topic": "Fisika – Induksi Elektromagnetik",
+      "text": "Transformator (trafo) penaik tegangan (step-up) memiliki ciri...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Np > Ns dan Vp > Vs"
+        },
+        {
+          "key": "B",
+          "text": "Ns > Np dan Vs > Vp"
+        },
+        {
+          "key": "C",
+          "text": "Np = Ns"
+        },
+        {
+          "key": "D",
+          "text": "Vp = 0"
+        },
+        {
+          "key": "E",
+          "text": "Bekerja pada arus searah (DC) konstan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Trafo step-up menaikkan tegangan sehingga jumlah lilitan sekunder (Ns) lebih banyak daripada primer (Np), dengan rumus Vp/Vs = Np/Ns.",
+      "trick": "Step-UP → lilitan S lebih banyak (Ns > Np).",
+      "trap": "Trafo hanya bekerja pada arus bolak-balik (AC)."
+    },
+    {
+      "id": 61,
+      "category": "IPA",
+      "topic": "Kimia – Wujud Zat",
+      "text": "Peristiwa terbentuknya embun pada daun di pagi hari merupakan contoh perubahan wujud...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menguap"
+        },
+        {
+          "key": "B",
+          "text": "Mengembun (kondensasi)"
+        },
+        {
+          "key": "C",
+          "text": "Mencair"
+        },
+        {
+          "key": "D",
+          "text": "Membeku"
+        },
+        {
+          "key": "E",
+          "text": "Menyublim"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Uap air di udara berubah menjadi titik air cair saat suhu turun → mengembun (melepas kalor).",
+      "trick": "Gas → cair = mengembun (lepas kalor).",
+      "trap": "Menguap (cair → gas) justru menyerap kalor."
+    },
+    {
+      "id": 62,
+      "category": "IPA",
+      "topic": "Kimia – Perubahan Zat",
+      "text": "Contoh perubahan FISIKA dalam kehidupan sehari-hari adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Buah membusuk"
+        },
+        {
+          "key": "B",
+          "text": "Kayu terbakar menjadi arang"
+        },
+        {
+          "key": "C",
+          "text": "Gula dilarutkan dalam air"
+        },
+        {
+          "key": "D",
+          "text": "Susu menjadi basi"
+        },
+        {
+          "key": "E",
+          "text": "Paku berkarat"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Melarutkan gula tidak membentuk zat baru; sifat manis gula dan air tetap ada dan dapat dipisahkan kembali.",
+      "trick": "Fisika = tidak ada zat baru, sifat asal tetap, mudah kembali.",
+      "trap": "Membusuk, terbakar, basi, berkarat = perubahan kimia."
+    },
+    {
+      "id": 63,
+      "category": "IPA",
+      "topic": "Kimia – Campuran",
+      "text": "Campuran homogen yang tidak dapat dibedakan lagi antara pelarut dan zat terlarutnya meskipun dengan mikroskop biasa disebut...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Suspensi"
+        },
+        {
+          "key": "B",
+          "text": "Larutan"
+        },
+        {
+          "key": "C",
+          "text": "Emulsi kasar"
+        },
+        {
+          "key": "D",
+          "text": "Campuran mekanis"
+        },
+        {
+          "key": "E",
+          "text": "Endapan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Larutan (contoh: air gula, air garam) bersifat homogen dan tidak mengendap.",
+      "trick": "Homogen stabil = larutan. Keruh & mengendap = suspensi (mis. air pasir).",
+      "trap": "Koloid (susu, asap) tampak homogen namun menunjukkan efek Tyndall."
+    },
+    {
+      "id": 64,
+      "category": "IPA",
+      "topic": "Kimia – Pemisahan Campuran",
+      "text": "Untuk memisahkan pasir yang bercampur dengan air sungai, metode paling sederhana dan cepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Distilasi"
+        },
+        {
+          "key": "B",
+          "text": "Filtrasi (penyaringan)"
+        },
+        {
+          "key": "C",
+          "text": "Kromatografi"
+        },
+        {
+          "key": "D",
+          "text": "Elektrolisis"
+        },
+        {
+          "key": "E",
+          "text": "Sublimasi"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Filtrasi memisahkan padatan tak larut dari cairan berdasarkan perbedaan ukuran partikel.",
+      "trick": "Padat tak larut + cair → filtrasi.",
+      "trap": "Distilasi dipakai untuk cairan bercampur dengan perbedaan titik didih."
+    },
+    {
+      "id": 65,
+      "category": "IPA",
+      "topic": "Kimia – Pemisahan Campuran",
+      "text": "Pembuatan garam dapur dari air laut oleh petani garam tradisional memanfaatkan prinsip...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Evaporasi dan kristalisasi"
+        },
+        {
+          "key": "B",
+          "text": "Kromatografi"
+        },
+        {
+          "key": "C",
+          "text": "Sentrifugasi"
+        },
+        {
+          "key": "D",
+          "text": "Sublimasi"
+        },
+        {
+          "key": "E",
+          "text": "Destilasi bertingkat"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Air laut diuapkan oleh panas matahari (evaporasi) hingga garam tertinggal dan membentuk kristal (kristalisasi).",
+      "trick": "Air laut → garam = penguapan/kristalisasi.",
+      "trap": "Untuk memperoleh air murninya dipakai distilasi."
+    },
+    {
+      "id": 66,
+      "category": "IPA",
+      "topic": "Kimia – Asam Basa",
+      "text": "Zat alami berikut yang dapat digunakan sebagai indikator asam-basa adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Garam dapur"
+        },
+        {
+          "key": "B",
+          "text": "Ekstrak kunyit atau kubis ungu"
+        },
+        {
+          "key": "C",
+          "text": "Air suling murni"
+        },
+        {
+          "key": "D",
+          "text": "Pasir kuarsa"
+        },
+        {
+          "key": "E",
+          "text": "Minyak goreng"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kunyit berwarna kuning dalam asam/netral dan berubah merah-kecokelatan dalam basa. Kubis ungu memberi spektrum warna jelas dari merah (asam) hingga hijau-kuning (basa).",
+      "trick": "Indikator alami klasik: kunyit, kubis ungu, kembang sepatu.",
+      "trap": "Kertas lakmus adalah indikator buatan."
+    },
+    {
+      "id": 67,
+      "category": "IPA",
+      "topic": "Kimia – Asam Basa",
+      "text": "Reaksi antara larutan asam dan larutan basa akan menghasilkan...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oksigen dan logam"
+        },
+        {
+          "key": "B",
+          "text": "Garam dan air (reaksi netralisasi)"
+        },
+        {
+          "key": "C",
+          "text": "Karbon dan hidrogen"
+        },
+        {
+          "key": "D",
+          "text": "Hanya gas beracun"
+        },
+        {
+          "key": "E",
+          "text": "Endapan gula"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Asam + Basa → Garam + Air. Contoh: HCl + NaOH → NaCl + H₂O.",
+      "trick": "Netralisasi: Asam + Basa = Garam + Air.",
+      "trap": "Pengobatan sakit maag memakai basa lemah (antasida) untuk menetralkan asam lambung."
+    },
+    {
+      "id": 68,
+      "category": "IPA",
+      "topic": "Kimia – Atom",
+      "text": "Sebuah atom netral memiliki nomor atom 17 dan nomor massa 35. Jumlah PROTON, ELEKTRON, dan NEUTRON berturut-turut adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "17, 17, 18"
+        },
+        {
+          "key": "B",
+          "text": "17, 18, 17"
+        },
+        {
+          "key": "C",
+          "text": "18, 17, 17"
+        },
+        {
+          "key": "D",
+          "text": "35, 17, 18"
+        },
+        {
+          "key": "E",
+          "text": "17, 35, 18"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Atom netral: proton = elektron = nomor atom (17). Neutron = nomor massa − nomor atom = 35 − 17 = 18.",
+      "trick": "Z = p = e (netral); n = A − Z.",
+      "trap": "Teliti urutan yang diminta: proton, elektron, neutron."
+    },
+    {
+      "id": 69,
+      "category": "IPA",
+      "topic": "Kimia – Unsur",
+      "text": "Simbol unsur kimia untuk Natrium, Kalium, dan Besi secara berurutan adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "N, K, B"
+        },
+        {
+          "key": "B",
+          "text": "Na, K, Fe"
+        },
+        {
+          "key": "C",
+          "text": "Na, Ca, Fe"
+        },
+        {
+          "key": "D",
+          "text": "Ni, K, Be"
+        },
+        {
+          "key": "E",
+          "text": "Na, P, F"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Natrium (Na, dari Latin natrium), Kalium (K, kalium), Besi (Fe, ferrum).",
+      "trick": "Na = Natrium, K = Kalium, Fe = Besi.",
+      "trap": "N = Nitrogen, Ca = Kalsium, P = Fosfor."
+    },
+    {
+      "id": 70,
+      "category": "IPA",
+      "topic": "Kimia – Ikatan Kimia",
+      "text": "Senyawa air (H₂O) dan karbon dioksida (CO₂) terbentuk melalui ikatan...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikatan ion"
+        },
+        {
+          "key": "B",
+          "text": "Ikatan kovalen (pemakaian bersama elektron)"
+        },
+        {
+          "key": "C",
+          "text": "Ikatan logam"
+        },
+        {
+          "key": "D",
+          "text": "Ikatan nuklir"
+        },
+        {
+          "key": "E",
+          "text": "Ikatan magnetik"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ikatan antara sesama unsur nonlogam (H–O, C–O) umumnya membentuk ikatan kovalen lewat pemakaian pasangan elektron bersama.",
+      "trick": "Nonlogam + nonlogam = kovalen.",
+      "trap": "Logam + nonlogam (seperti NaCl) = ion."
+    },
+    {
+      "id": 71,
+      "category": "IPA",
+      "topic": "Kimia – Zat Adiktif",
+      "text": "Zat adiktif dalam kopi dan teh yang bersifat stimulan ringan bagi sistem saraf pusat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nikotin"
+        },
+        {
+          "key": "B",
+          "text": "Kafein"
+        },
+        {
+          "key": "C",
+          "text": "Tar"
+        },
+        {
+          "key": "D",
+          "text": "Karbon monoksida"
+        },
+        {
+          "key": "E",
+          "text": "Alkohol"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kafein meningkatkan kewaspadaan sementara bila dikonsumsi wajar. Nikotin dan tar terdapat pada rokok.",
+      "trick": "Kopi/teh = kafein (stimulan). Rokok = nikotin + tar + CO.",
+      "trap": "Tar bersifat karsinogenik yang merusak paru-paru."
+    },
+    {
+      "id": 72,
+      "category": "IPA",
+      "topic": "Kimia – Korosi",
+      "text": "Cara efektif mencegah perkaratan (korosi) pada pagar besi adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Merendam pagar dalam air garam"
+        },
+        {
+          "key": "B",
+          "text": "Mengecat permukaan besi agar tidak kontak langsung dengan oksigen dan air"
+        },
+        {
+          "key": "C",
+          "text": "Membiarkan terkena hujan setiap hari"
+        },
+        {
+          "key": "D",
+          "text": "Menggosoknya dengan asam kuat"
+        },
+        {
+          "key": "E",
+          "text": "Menumpuknya di tempat lembap"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Korosi membutuhkan oksigen (O₂) dan air (H₂O). Pelapisan cat/oli/galvanisasi memutus kontak tersebut.",
+      "trick": "Putus O₂ atau H₂O = cegah karat.",
+      "trap": "Air garam justru mempercepat korosi."
+    },
+    {
+      "id": 73,
+      "category": "IPA",
+      "topic": "Kimia – Perubahan Energi",
+      "text": "Reaksi kimia yang melepaskan kalor ke lingkungan sehingga suhu sekitar meningkat disebut reaksi...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Endoterm"
+        },
+        {
+          "key": "B",
+          "text": "Eksoterm"
+        },
+        {
+          "key": "C",
+          "text": "Netralisasi dingin"
+        },
+        {
+          "key": "D",
+          "text": "Fotosintesis"
+        },
+        {
+          "key": "E",
+          "text": "Isoterm"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Eksoterm = 'ekso' (keluar), kalor keluar ke lingkungan (contoh: pembakaran). Endoterm = menyerap kalor dari lingkungan.",
+      "trick": "Ekso = keluar (lingkungan panas). Endo = masuk (lingkungan dingin).",
+      "trap": "Fotosintesis adalah contoh reaksi endoterm."
+    },
+    {
+      "id": 74,
+      "category": "IPA",
+      "topic": "Kimia – Gas Rumah Kaca",
+      "text": "Gas yang menipiskan lapisan ozon (O₃) di stratosfer sehingga meningkatkan paparan radiasi UV adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oksigen"
+        },
+        {
+          "key": "B",
+          "text": "CFC (klorofluorokarbon)"
+        },
+        {
+          "key": "C",
+          "text": "Nitrogen"
+        },
+        {
+          "key": "D",
+          "text": "Uap air"
+        },
+        {
+          "key": "E",
+          "text": "Argon"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Senyawa CFC dari pendingin/aerosol lawas memecah molekul ozon (O₃) di stratosfer.",
+      "trick": "Penipisan ozon → CFC. Pemanasan global → CO₂.",
+      "trap": "Jangan tertukar antara lubang ozon dan efek rumah kaca!"
+    },
+    {
+      "id": 75,
+      "category": "IPA",
+      "topic": "Kimia – Keselamatan Lab",
+      "text": "Simbol tengkorak dan tulang bersilang pada botol bahan kimia menunjukkan bahwa bahan tersebut bersifat...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mudah terbakar"
+        },
+        {
+          "key": "B",
+          "text": "Beracun (toxic)"
+        },
+        {
+          "key": "C",
+          "text": "Korosif"
+        },
+        {
+          "key": "D",
+          "text": "Mudah menguap"
+        },
+        {
+          "key": "E",
+          "text": "Aman diminum"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Simbol tengkorak menandakan bahaya toksisitas tinggi bila tertelan, terhirup, atau terserap kulit.",
+      "trick": "Tengkorak = Toxic/Beracun.",
+      "trap": "Jangan mencium gas kimia langsung di atas mulut tabung; kibaskan pelan dengan tangan."
+    },
+    {
+      "id": 76,
+      "category": "IPA",
+      "topic": "Biologi – Sel",
+      "text": "Organel yang berperan mengatur seluruh aktivitas sel dan menyimpan materi genetik (DNA) adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mitokondria"
+        },
+        {
+          "key": "B",
+          "text": "Nukleus (inti sel)"
+        },
+        {
+          "key": "C",
+          "text": "Ribosom"
+        },
+        {
+          "key": "D",
+          "text": "Dinding sel"
+        },
+        {
+          "key": "E",
+          "text": "Vakuola"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Nukleus mengendalikan metabolisme dan pembelahan sel serta membawa DNA/kromosom.",
+      "trick": "Nukleus = otak/pusat komando sel.",
+      "trap": "Ribosom berfungsi menyintesis protein."
+    },
+    {
+      "id": 77,
+      "category": "IPA",
+      "topic": "Biologi – Sel",
+      "text": "Jaringan pada tumbuhan yang berfungsi mengangkut air dan mineral dari akar menuju daun adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Floem"
+        },
+        {
+          "key": "B",
+          "text": "Xilem"
+        },
+        {
+          "key": "C",
+          "text": "Epidermis"
+        },
+        {
+          "key": "D",
+          "text": "Parenkim"
+        },
+        {
+          "key": "E",
+          "text": "Kolenkim"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Xilem mengangkut air & garam mineral dari akar ke daun. Floem mengangkut hasil fotosintesis dari daun ke seluruh tubuh tumbuhan.",
+      "trick": "Xilem = Air (Akar → Daun). Floem = Food/hasil fotosintesis.",
+      "trap": "Ingat huruf F pada Floem = Food."
+    },
+    {
+      "id": 78,
+      "category": "IPA",
+      "topic": "Biologi – Klasifikasi",
+      "text": "Penulisan nama ilmiah padi sesuai aturan binomial nomenklatur yang benar adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "oryza sativa"
+        },
+        {
+          "key": "B",
+          "text": "Oryza sativa (dicetak miring atau digarisbawahi terpisah)"
+        },
+        {
+          "key": "C",
+          "text": "ORYZA SATIVA"
+        },
+        {
+          "key": "D",
+          "text": "Oryza Sativa"
+        },
+        {
+          "key": "E",
+          "text": "oryza Sativa"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Aturan Linnaeus: dua kata Latin; kata pertama (genus) diawali huruf kapital, kata kedua (spesies) huruf kecil seluruhnya, dicetak miring atau digarisbawahi terpisah.",
+      "trick": "Kapital–kecil + miring/garis bawah terpisah.",
+      "trap": "Contoh salah klasik: kedua kata diawali kapital (Oryza Sativa)."
+    },
+    {
+      "id": 79,
+      "category": "IPA",
+      "topic": "Biologi – Sistem Pencernaan",
+      "text": "Penyerapan sari-sari makanan secara utama berlangsung di bagian...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mulut"
+        },
+        {
+          "key": "B",
+          "text": "Lambung"
+        },
+        {
+          "key": "C",
+          "text": "Usus halus (ileum dengan vili/jonjot usus)"
+        },
+        {
+          "key": "D",
+          "text": "Usus besar"
+        },
+        {
+          "key": "E",
+          "text": "Kerongkongan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Vili pada dinding usus halus memperluas bidang penyerapan sari makanan ke kapiler darah/limfa. Usus besar menyerap air dan membusukkan sisa.",
+      "trick": "Serap sari makanan → usus halus. Serap air → usus besar.",
+      "trap": "Lambung mencerna protein (pepsin) dan membunuh kuman (HCl)."
+    },
+    {
+      "id": 80,
+      "category": "IPA",
+      "topic": "Biologi – Sistem Peredaran Darah",
+      "text": "Ruang jantung yang bertugas memompa darah kaya oksigen ke seluruh tubuh melalui aorta adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Serambi kanan"
+        },
+        {
+          "key": "B",
+          "text": "Bilik kanan"
+        },
+        {
+          "key": "C",
+          "text": "Serambi kiri"
+        },
+        {
+          "key": "D",
+          "text": "Bilik kiri"
+        },
+        {
+          "key": "E",
+          "text": "Katup trikuspidalis"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bilik kiri memiliki dinding otot paling tebal karena memompa darah bertekanan tinggi ke seluruh tubuh (peredaran darah besar).",
+      "trick": "Kiri = kaya O₂. Bilik kiri paling tebal.",
+      "trap": "Bilik kanan memompa darah kaya CO₂ ke paru-paru."
+    },
+    {
+      "id": 81,
+      "category": "IPA",
+      "topic": "Biologi – Sistem Pernapasan",
+      "text": "Pada pernapasan dada, fase inspirasi (menarik napas) terjadi ketika...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Otot antartulang rusuk relaksasi sehingga volume dada mengecil."
+        },
+        {
+          "key": "B",
+          "text": "Otot antartulang rusuk berkontraksi sehingga tulang rusuk terangkat, volume rongga dada membesar, dan tekanan udara menurun."
+        },
+        {
+          "key": "C",
+          "text": "Diafragma melengkung ke atas maksimal."
+        },
+        {
+          "key": "D",
+          "text": "Paru-paru mengempis sepenuhnya."
+        },
+        {
+          "key": "E",
+          "text": "Tekanan udara dalam paru-paru lebih tinggi dari luar."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Udara mengalir dari tekanan tinggi (luar) ke tekanan rendah (dalam rongga dada yang membesar).",
+      "trick": "Tarik napas → volume BESAR, tekanan KECIL.",
+      "trap": "Hukum Boyle: volume dan tekanan berbanding terbalik."
+    },
+    {
+      "id": 82,
+      "category": "IPA",
+      "topic": "Biologi – Sistem Ekskresi",
+      "text": "Berikut yang termasuk pasangan organ ekskresi dan zat sisa utamanya yang BENAR adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paru-paru – urine"
+        },
+        {
+          "key": "B",
+          "text": "Ginjal – CO₂"
+        },
+        {
+          "key": "C",
+          "text": "Kulit – keringat"
+        },
+        {
+          "key": "D",
+          "text": "Hati – O₂"
+        },
+        {
+          "key": "E",
+          "text": "Lambung – empedu"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Empat organ ekskresi manusia: ginjal (urine), paru-paru (CO₂ & uap air), kulit (keringat), dan hati (cairan empedu/urea).",
+      "trick": "Gi-Pa-Ku-Ha: Ginjal, Paru-paru, Kulit, Hati.",
+      "trap": "Zat sisa feses bukan ekskresi, melainkan defekasi."
+    },
+    {
+      "id": 83,
+      "category": "IPA",
+      "topic": "Biologi – Sistem Gerak",
+      "text": "Sendi yang memungkinkan gerakan ke segala arah (contoh: hubungan tulang lengan atas dengan gelang bahu) disebut sendi...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Engsel"
+        },
+        {
+          "key": "B",
+          "text": "Peluru"
+        },
+        {
+          "key": "C",
+          "text": "Putar"
+        },
+        {
+          "key": "D",
+          "text": "Geser"
+        },
+        {
+          "key": "E",
+          "text": "Kaku"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sendi peluru (bahu & panggul) bergerak ke segala arah. Sendi engsel (siku & lutut) hanya satu arah.",
+      "trick": "Peluru = bebas segala arah (bahu, pinggul). Engsel = 1 arah (siku, lutut).",
+      "trap": "Sendi putar terdapat pada leher (atlas–aksis)."
+    },
+    {
+      "id": 84,
+      "category": "IPA",
+      "topic": "Biologi – Sistem Koordinasi",
+      "text": "Bagian otak yang berperan utama mengatur keseimbangan tubuh dan koordinasi gerakan halus adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Otak besar (serebrum)"
+        },
+        {
+          "key": "B",
+          "text": "Otak kecil (serebelum)"
+        },
+        {
+          "key": "C",
+          "text": "Sumsum lanjutan (medula oblongata)"
+        },
+        {
+          "key": "D",
+          "text": "Saraf tepi"
+        },
+        {
+          "key": "E",
+          "text": "Tulang tengkorak"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Serebelum mengatur keseimbangan & koordinasi otot. Serebrum mengatur berpikir sadar/memori. Medula oblongata mengatur napas & detak jantung.",
+      "trick": "Kecil = Keseimbangan.",
+      "trap": "Cidera pada otak kecil menyebabkan gangguan koordinasi gerak."
+    },
+    {
+      "id": 85,
+      "category": "IPA",
+      "topic": "Biologi – Ekosistem",
+      "text": "Dalam suatu ekosistem, bakteri dan jamur yang menguraikan sisa organisme mati menjadi unsur hara disebut...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Produsen"
+        },
+        {
+          "key": "B",
+          "text": "Konsumen primer"
+        },
+        {
+          "key": "C",
+          "text": "Dekomposer (pengurai)"
+        },
+        {
+          "key": "D",
+          "text": "Herbivora"
+        },
+        {
+          "key": "E",
+          "text": "Karnivora"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Dekomposer mengembalikan zat organik mati menjadi mineral anorganik agar kembali diserap produsen.",
+      "trick": "Pengurai = bakteri & jamur.",
+      "trap": "Menjaga keberlanjutan siklus materi ekosistem."
+    },
+    {
+      "id": 86,
+      "category": "IPA",
+      "topic": "Biologi – Ekosistem",
+      "text": "Perubahan drastis populasi ular di sawah akibat perburuan liar biasanya akan berdampak langsung pada...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Penurunan tajam populasi tikus"
+        },
+        {
+          "key": "B",
+          "text": "Lonjakan populasi tikus sehingga hasil padi menurun"
+        },
+        {
+          "key": "C",
+          "text": "Kenaikan populasi padi seketika"
+        },
+        {
+          "key": "D",
+          "text": "Hilangnya matahari"
+        },
+        {
+          "key": "E",
+          "text": "Bertambahnya hujan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dalam rantai Padi → Tikus → Ular, hilangnya predator (ular) membuat mangsanya (tikus) berkembang tak terkendali dan merusak padi.",
+      "trick": "Predator turun → mangsa langsung NAIK.",
+      "trap": "Menunjukkan pentingnya keseimbangan jaring makanan."
+    },
+    {
+      "id": 87,
+      "category": "IPA",
+      "topic": "Biologi – Genetika",
+      "text": "Molekul pembawa informasi genetik yang tersusun dalam bentuk untai ganda berpilin (double helix) disebut...",
+      "options": [
+        {
+          "key": "A",
+          "text": "ATP"
+        },
+        {
+          "key": "B",
+          "text": "DNA"
+        },
+        {
+          "key": "C",
+          "text": "Karbohidrat"
+        },
+        {
+          "key": "D",
+          "text": "Lipid"
+        },
+        {
+          "key": "E",
+          "text": "Klorofil"
+        }
+      ],
+      "answer": "B",
+      "explanation": "DNA (Deoxyribonucleic Acid) menyimpan kode genetik yang diwariskan dari induk ke keturunan.",
+      "trick": "DNA = double helix penyimpan gen.",
+      "trap": "Kromosom tersusun dari lilitan DNA dan protein histon."
+    },
+    {
+      "id": 88,
+      "category": "IPA",
+      "topic": "Biologi – Genetika",
+      "text": "Sifat yang tampak secara fisik pada suatu individu (seperti tinggi batang, warna bunga, bentuk biji) disebut...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Genotipe"
+        },
+        {
+          "key": "B",
+          "text": "Fenotipe"
+        },
+        {
+          "key": "C",
+          "text": "Alel resesif"
+        },
+        {
+          "key": "D",
+          "text": "Kromosom"
+        },
+        {
+          "key": "E",
+          "text": "Mutasi"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Fenotipe adalah sifat teramati (hasil interaksi genotipe dan lingkungan). Genotipe adalah susunan kode gen (mis. AA, Aa, aa).",
+      "trick": "Fenotipe = Fisik tampak. Genotipe = Gen/kode huruf.",
+      "trap": "Dua genotipe berbeda (AA dan Aa) dapat berfenotipe sama pada dominan penuh."
+    },
+    {
+      "id": 89,
+      "category": "IPA",
+      "topic": "Biologi – Reproduksi",
+      "text": "Pembelahan sel yang menghasilkan dua sel anakan identik dengan jumlah kromosom sama dengan induk (untuk pertumbuhan dan perbaikan jaringan) adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meiosis"
+        },
+        {
+          "key": "B",
+          "text": "Mitosis"
+        },
+        {
+          "key": "C",
+          "text": "Fertilisasi"
+        },
+        {
+          "key": "D",
+          "text": "Metamorfosis"
+        },
+        {
+          "key": "E",
+          "text": "Polinasi"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Mitosis menghasilkan 2 sel diploid (2n) identik. Meiosis menghasilkan 4 sel haploid (n) untuk sel kelamin/gamet.",
+      "trick": "Mitosis = tubuh/perbaikan (2 sel identik). Meiosis = gamet (4 sel setengah kromosom).",
+      "trap": "Huruf 't' pada Mitosis → tubuh."
+    },
+    {
+      "id": 90,
+      "category": "IPA",
+      "topic": "Biologi – Bioteknologi",
+      "text": "Mikroorganisme yang dimanfaatkan dalam pembuatan yoghurt dari susu adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rhizopus oryzae"
+        },
+        {
+          "key": "B",
+          "text": "Lactobacillus bulgaricus"
+        },
+        {
+          "key": "C",
+          "text": "Saccharomyces cerevisiae"
+        },
+        {
+          "key": "D",
+          "text": "Escherichia coli liar"
+        },
+        {
+          "key": "E",
+          "text": "Plasmodium"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bakteri asam laktat (Lactobacillus bulgaricus & Streptococcus thermophilus) memfermentasi laktosa susu menjadi asam laktat.",
+      "trick": "Yoghurt = Lactobacillus (susu).",
+      "trap": "Tempe = Rhizopus. Roti/tapai = Saccharomyces."
+    },
+    {
+      "id": 91,
+      "category": "IPA",
+      "topic": "Biologi – Lingkungan",
+      "text": "Proses peningkatan kadar zat pencemar (seperti logam berat/pestisida) secara berlipat di tubuh organisme tingkat trofik atas disebut...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eutrofikasi"
+        },
+        {
+          "key": "B",
+          "text": "Biomagnifikasi (akumulasi biologis)"
+        },
+        {
+          "key": "C",
+          "text": "Fotosintesis"
+        },
+        {
+          "key": "D",
+          "text": "Transpirasi"
+        },
+        {
+          "key": "E",
+          "text": "Respirasi"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Zat pencemar yang sulit terurai menumpuk makin tinggi konsentrasinya pada konsumen puncak.",
+      "trick": "Racun menumpuk makin atas → biomagnifikasi.",
+      "trap": "Eutrofikasi adalah ledakan alga akibat kelebihan nutrien (pupuk/detergen)."
+    },
+    {
+      "id": 92,
+      "category": "IPA",
+      "topic": "Biologi – Imunitas",
+      "text": "Pemberian vaksin bertujuan untuk merangsang tubuh membentuk...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bakteri berbahaya baru"
+        },
+        {
+          "key": "B",
+          "text": "Antibodi dan sel memori (kekebalan aktif buatan)"
+        },
+        {
+          "key": "C",
+          "text": "Penurunan daya tahan tubuh"
+        },
+        {
+          "key": "D",
+          "text": "Kelebihan gula darah"
+        },
+        {
+          "key": "E",
+          "text": "Keracunan logam"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Vaksinasi mengenalkan antigen lemah/mati agar sistem imun siap merespons cepat saat terpapar patogen sebenarnya.",
+      "trick": "Vaksin = kekebalan aktif buatan (sel memori).",
+      "trap": "Pemberian serum antibodi siap pakai termasuk kekebalan pasif."
+    },
+    {
+      "id": 93,
+      "category": "IPA",
+      "topic": "IPBA – Tata Surya",
+      "text": "Pergantian musim di belahan bumi utara dan selatan disebabkan oleh...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rotasi bumi 24 jam"
+        },
+        {
+          "key": "B",
+          "text": "Revolusi bumi mengelilingi matahari dengan kemiringan sumbu 23,5°"
+        },
+        {
+          "key": "C",
+          "text": "Gerhana bulan total"
+        },
+        {
+          "key": "D",
+          "text": "Pasang surut harian"
+        },
+        {
+          "key": "E",
+          "text": "Orbit bulan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kemiringan sumbu bumi 23,5° selama berevolusi membuat intensitas penyinaran matahari bergantian antara belahan utara dan selatan.",
+      "trick": "Revolusi + sumbu miring 23,5° = musim.",
+      "trap": "Rotasi bumi menyebabkan siang-malam."
+    },
+    {
+      "id": 94,
+      "category": "IPA",
+      "topic": "IPBA – Tata Surya",
+      "text": "Saat terjadi GERHANA MATAHARI, urutan posisi benda langit yang benar adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Matahari – Bumi – Bulan"
+        },
+        {
+          "key": "B",
+          "text": "Matahari – Bulan – Bumi"
+        },
+        {
+          "key": "C",
+          "text": "Bulan – Matahari – Bumi"
+        },
+        {
+          "key": "D",
+          "text": "Bumi – Matahari – Bulan"
+        },
+        {
+          "key": "E",
+          "text": "Matahari – Venus – Bulan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gerhana matahari terjadi saat Bulan berada di antara Matahari dan Bumi (fase bulan baru) sehingga bayangan Bulan jatuh ke permukaan Bumi.",
+      "trick": "Gerhana MATAHARI → BULAN di tengah.",
+      "trap": "Gerhana bulan → Bumi di tengah (purnama)."
+    },
+    {
+      "id": 95,
+      "category": "IPA",
+      "topic": "IPBA – Bumi",
+      "text": "Lapisan atmosfer yang mengandung lapisan ozon (O₃) untuk menyerap sebagian besar radiasi ultraviolet matahari adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Troposfer"
+        },
+        {
+          "key": "B",
+          "text": "Stratosfer"
+        },
+        {
+          "key": "C",
+          "text": "Mesosfer"
+        },
+        {
+          "key": "D",
+          "text": "Termosfer"
+        },
+        {
+          "key": "E",
+          "text": "Eksosfer"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Stratosfer berada di atas troposfer (12–50 km) dan menjadi rumah bagi lapisan ozon.",
+      "trick": "Strato = ozon (O₃).",
+      "trap": "Troposfer = cuaca; mesosfer = pembakaran meteor."
+    },
+    {
+      "id": 96,
+      "category": "IPA",
+      "topic": "IPBA – Litosfer",
+      "text": "Gempa bumi yang terjadi akibat pergeseran lempeng tektonik kerak bumi disebut gempa...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vulkanik"
+        },
+        {
+          "key": "B",
+          "text": "Tektonik"
+        },
+        {
+          "key": "C",
+          "text": "Runtuhan"
+        },
+        {
+          "key": "D",
+          "text": "Buatan"
+        },
+        {
+          "key": "E",
+          "text": "Meteorik"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sebagian besar gempa besar di Indonesia disebabkan aktivitas tumbukan/geseran lempeng tektonik (Cincin Api Pasifik).",
+      "trick": "Lempeng geser = tektonik. Gunung meletus = vulkanik.",
+      "trap": "Skala kekuatan gempa yang lazim dipakai adalah magnitudo/Richter."
+    },
+    {
+      "id": 97,
+      "category": "IPA",
+      "topic": "IPBA – Tata Surya",
+      "text": "Fenomena pasang purnama (pasang air laut maksimum) terjadi ketika...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Posisi Matahari, Bumi, dan Bulan membentuk sudut 90°"
+        },
+        {
+          "key": "B",
+          "text": "Posisi Matahari, Bumi, dan Bulan berada pada satu garis lurus (bulan baru atau purnama)"
+        },
+        {
+          "key": "C",
+          "text": "Bulan menghilang dari tata surya"
+        },
+        {
+          "key": "D",
+          "text": "Bumi berhenti berotasi"
+        },
+        {
+          "key": "E",
+          "text": "Hanya saat gerhana cincin"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gaya tarik gravitasi gabungan Matahari dan Bulan searah/segaris menghasilkan pasang naik tertinggi (spring tide).",
+      "trick": "Segaris (0°/180°) = pasang purnama. Siku-siku (90°) = pasang perbani.",
+      "trap": "Pasang air laut terutama dipengaruhi gravitasi Bulan."
+    },
+    {
+      "id": 98,
+      "category": "IPA",
+      "topic": "Metode Ilmiah",
+      "text": "Dugaan sementara yang logis dan dapat diuji melalui eksperimen dalam metode ilmiah disebut...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kesimpulan akhir"
+        },
+        {
+          "key": "B",
+          "text": "Hipotesis"
+        },
+        {
+          "key": "C",
+          "text": "Variabel kontrol"
+        },
+        {
+          "key": "D",
+          "text": "Daftar pustaka"
+        },
+        {
+          "key": "E",
+          "text": "Abstrak"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hipotesis dirumuskan berdasarkan kajian teori/observasi awal sebelum dibuktikan lewat pengumpulan data eksperimen.",
+      "trick": "Dugaan sementara teruji = hipotesis.",
+      "trap": "Hipotesis bisa terbukti diterima atau ditolak oleh data."
+    },
+    {
+      "id": 99,
+      "category": "IPA",
+      "topic": "Metode Ilmiah",
+      "text": "Pada percobaan membandingkan daya serap tiga merek tisu, volume air yang diteteskan pada masing-masing tisu disamakan 10 mL. Volume air 10 mL termasuk variabel...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Variabel bebas"
+        },
+        {
+          "key": "B",
+          "text": "Variabel terikat"
+        },
+        {
+          "key": "C",
+          "text": "Variabel kontrol"
+        },
+        {
+          "key": "D",
+          "text": "Variabel pengganggu acak"
+        },
+        {
+          "key": "E",
+          "text": "Variabel hasil"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Variabel kontrol adalah seluruh faktor selain variabel bebas yang sengaja dibuat sama agar hasil eksperimen adil/valid.",
+      "trick": "Disamakan = variabel kontrol.",
+      "trap": "Merek tisu = variabel bebas; banyaknya air terserap = variabel terikat."
+    },
+    {
+      "id": 100,
+      "category": "IPA",
+      "topic": "Keselamatan Lab",
+      "text": "Alat yang paling tepat digunakan untuk mengukur volume cairan sebanyak 25 mL secara cukup akurat di laboratorium IPA SMP adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gelas kimia (beaker) semata"
+        },
+        {
+          "key": "B",
+          "text": "Gelas ukur (measuring cylinder)"
+        },
+        {
+          "key": "C",
+          "text": "Kaki tiga"
+        },
+        {
+          "key": "D",
+          "text": "Tabung reaksi"
+        },
+        {
+          "key": "E",
+          "text": "Cawan penguap"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gelas ukur memiliki skala presisi untuk mengukur volume cairan. Gelas kimia lebih ditujukan untuk menampung/memanaskan larutan.",
+      "trick": "Ukur volume → gelas ukur (baca skala meniskus bawah pada posisi mata sejajar!).",
+      "trap": "Pembacaan miring dari atas/bawah menimbulkan kesalahan paralaks."
+    }
+  ]
+}
