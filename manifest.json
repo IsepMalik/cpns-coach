@@ -1,0 +1,106 @@
+{
+  "packages": [
+    {
+      "id": "paket-01",
+      "title": "Paket 01 — Full SKD & SKB Guru IPA",
+      "description": "Simulasi paket lengkap perdana: SKD 110 soal (30 TWK, 35 TIU, 45 TKP) dan SKB Guru IPA 100 soal (40 Pedagogik, 60 Profesional IPA) lengkap dengan pembahasan mendetail.",
+      "skd": {
+        "id": "paket-01-skd",
+        "file": "data/paket-01-skd.json",
+        "summary": "30 TWK • 35 TIU • 45 TKP (110 soal)",
+        "durationMin": 100
+      },
+      "skb": {
+        "id": "paket-01-skb",
+        "file": "data/paket-01-skb.json",
+        "summary": "40 Pedagogik • 60 Mapel IPA (100 soal)",
+        "durationMin": 90
+      }
+    },
+    {
+      "id": "paket-02",
+      "title": "Paket 02 — Full SKD & SKB Guru IPA",
+      "description": "Simulasi paket kedua dengan bank soal baru: SKD 110 soal (30 TWK, 35 TIU, 45 TKP) dan SKB Guru IPA 100 soal (40 Pedagogik, 60 Profesional IPA) lengkap dengan pembahasan, trik cepat, dan jebakan.",
+      "skd": {
+        "id": "paket-02-skd",
+        "file": "data/paket-02-skd.json",
+        "summary": "30 TWK • 35 TIU • 45 TKP (110 soal)",
+        "durationMin": 100
+      },
+      "skb": {
+        "id": "paket-02-skb",
+        "file": "data/paket-02-skb.json",
+        "summary": "40 Pedagogik • 60 Mapel IPA (100 soal)",
+        "durationMin": 90
+      }
+    },
+    {
+      "id": "paket-03",
+      "title": "Paket 03 — Full SKD & SKB Guru IPA",
+      "description": "Simulasi paket ketiga dengan bank soal baru: SKD 110 soal (30 TWK, 35 TIU, 45 TKP) dan SKB Guru IPA 100 soal (40 Pedagogik, 60 Profesional IPA) lengkap dengan pembahasan, trik cepat, dan jebakan.",
+      "skd": {
+        "id": "paket-03-skd",
+        "file": "data/paket-03-skd.json",
+        "summary": "30 TWK • 35 TIU • 45 TKP (110 soal)",
+        "durationMin": 100
+      },
+      "skb": {
+        "id": "paket-03-skb",
+        "file": "data/paket-03-skb.json",
+        "summary": "40 Pedagogik • 60 Mapel IPA (100 soal)",
+        "durationMin": 90
+      }
+    },
+    {
+      "id": "paket-04",
+      "title": "Paket 04 — Full SKD & SKB Guru IPA",
+      "description": "Simulasi paket keempat dengan bank soal baru: SKD 110 soal (30 TWK, 35 TIU, 45 TKP) dan SKB Guru IPA 100 soal (40 Pedagogik, 60 Profesional IPA) lengkap dengan pembahasan, trik cepat, dan jebakan.",
+      "skd": {
+        "id": "paket-04-skd",
+        "file": "data/paket-04-skd.json",
+        "summary": "30 TWK • 35 TIU • 45 TKP (110 soal)",
+        "durationMin": 100
+      },
+      "skb": {
+        "id": "paket-04-skb",
+        "file": "data/paket-04-skb.json",
+        "summary": "40 Pedagogik • 60 Mapel IPA (100 soal)",
+        "durationMin": 90
+      }
+    },
+    {
+      "id": "paket-05",
+      "title": "Paket 05 — Full SKD & SKB Guru IPA",
+      "description": "Simulasi paket kelima dengan bank soal baru: SKD 110 soal (30 TWK, 35 TIU, 45 TKP) dan SKB Guru IPA 100 soal (40 Pedagogik, 60 Profesional IPA) lengkap dengan pembahasan, trik cepat, dan jebakan.",
+      "skd": {
+        "id": "paket-05-skd",
+        "file": "data/paket-05-skd.json",
+        "summary": "30 TWK • 35 TIU • 45 TKP (110 soal)",
+        "durationMin": 100
+      },
+      "skb": {
+        "id": "paket-05-skb",
+        "file": "data/paket-05-skb.json",
+        "summary": "40 Pedagogik • 60 Mapel IPA (100 soal)",
+        "durationMin": 90
+      }
+    },
+    {
+      "id": "paket-06",
+      "title": "Paket 06 — Full SKD & SKB Guru IPA",
+      "description": "Simulasi paket keenam dengan bank soal baru: SKD 110 soal (30 TWK, 35 TIU, 45 TKP) dan SKB Guru IPA 100 soal (40 Pedagogik, 60 Profesional IPA) lengkap dengan pembahasan, trik cepat, dan jebakan.",
+      "skd": {
+        "id": "paket-06-skd",
+        "file": "data/paket-06-skd.json",
+        "summary": "30 TWK • 35 TIU • 45 TKP (110 soal)",
+        "durationMin": 100
+      },
+      "skb": {
+        "id": "paket-06-skb",
+        "file": "data/paket-06-skb.json",
+        "summary": "40 Pedagogik • 60 Mapel IPA (100 soal)",
+        "durationMin": 90
+      }
+    }
+  ]
+}
