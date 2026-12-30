@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulasi CAT CPNS — cpns-coach</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <a href="index.html" style="opacity:0.9;margin-right:4px;">← Hub</a>
+        <span id="pageTitle">Simulasi CAT CPNS</span>
+        <span class="brand-badge" id="examTypeBadge">SKD</span>
+      </div>
+      <div class="exam-meta hidden" id="examMeta">
+        <div class="timer-box" id="timerDisplay">100:00</div>
+        <button class="btn btn-danger btn-sm" id="btnFinishTop" type="button">Selesai</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- LOADING -->
+    <section id="loadingScreen" class="card" style="text-align:center;padding:40px;">
+      <strong>Memuat paket soal...</strong>
+    </section>
+
+    <!-- INTRO -->
+    <section id="introScreen" class="card hidden">
+      <h1 id="introTitle" style="margin:0 0 8px;color:var(--primary-dark);"></h1>
+      <p id="introDesc" style="margin:0 0 18px;color:var(--muted);"></p>
+
+      <div class="calc-grid" style="margin-bottom:20px;">
+        <div class="field">
+          <label for="participantName">Nama Peserta (opsional)</label>
+          <input type="text" id="participantName" placeholder="Contoh: Isep Abdul Malik" maxlength="60" />
+        </div>
+        <div class="field" style="display:flex;align-items:end;">
+          <label style="display:flex;align-items:center;gap:8px;background:var(--surface-alt);border:1px solid var(--border);padding:10px 14px;border-radius:10px;width:100%;cursor:pointer;">
+            <input type="checkbox" id="shuffleToggle" />
+            <span>Acak urutan soal</span>
+          </label>
+        </div>
+      </div>
+
+      <div id="introRules" style="background:var(--surface-alt);border:1px solid var(--border);border-radius:12px;padding:16px;font-size:0.92rem;"></div>
+
+      <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center;">
+        <button class="btn btn-primary btn-lg" id="btnStart" type="button">Mulai Ujian Sekarang →</button>
+        <button class="btn btn-secondary btn-lg" id="btnOpenReviewDirect" type="button">Langsung Lihat Pembahasan</button>
+        <a class="btn btn-secondary btn-lg" href="index.html">Kembali ke Hub</a>
+      </div>
+    </section>
+
+    <!-- EXAM -->
+    <section id="examScreen" class="hidden">
+      <div class="exam-grid">
+        <div class="card">
+          <div class="q-header">
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+              <strong id="qNumberLabel">Soal 1 / 110</strong>
+              <span class="q-badge" id="qCategoryBadge">TWK</span>
+              <span id="qTopicLabel" style="font-size:0.84rem;color:var(--muted);"></span>
+            </div>
+            <span id="qStatusLabel" style="font-size:0.82rem;font-weight:600;color:var(--muted);">Belum dijawab</span>
+          </div>
+
+          <p class="q-text" id="qText"></p>
+          <div class="options" id="optionsContainer"></div>
+
+          <div class="q-actions">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button class="btn btn-secondary" id="btnPrev" type="button">← Sebelumnya</button>
+              <button class="btn btn-warning" id="btnDoubt" type="button">Ragu-Ragu</button>
+            </div>
+            <button class="btn btn-primary" id="btnNext" type="button">Simpan & Lanjutkan →</button>
+          </div>
+          <div style="margin-top:10px;font-size:0.78rem;color:var(--muted);">Pintasan laptop: <strong>A–E</strong> pilih jawaban • <strong>←/→</strong> pindah soal • <strong>R</strong> tandai ragu-ragu.</div>
+        </div>
+
+        <aside class="card nav-panel">
+          <h3>Navigasi Soal</h3>
+          <div class="nav-filter" id="navFilter"></div>
+          <div class="nav-grid" id="navGrid"></div>
+          <div class="legend">
+            <div class="legend-row"><span class="dot" style="background:var(--answered);"></span> Hijau: Sudah dijawab (<span id="countAnswered">0</span>)</div>
+            <div class="legend-row"><span class="dot" style="background:#f59e0b;"></span> Kuning: Ragu-ragu (<span id="countDoubt">0</span>)</div>
+            <div class="legend-row"><span class="dot" style="background:var(--gray-btn);"></span> Abu-abu: Belum dijawab (<span id="countEmpty">0</span>)</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- RESULT / REVIEW -->
+    <section id="resultScreen" class="hidden">
+      <div class="card">
+        <div class="score-hero" id="scoreHero">
+          <div style="font-size:0.94rem;color:var(--muted);" id="resParticipant"></div>
+          <div class="score-total" id="resTotalScore">0 / 550</div>
+          <div id="resOverallBadge" class="status-pill status-pass">LULUS PG</div>
+          <p id="resSummaryText" style="margin:10px 0 0;color:var(--muted);font-size:0.93rem;"></p>
+        </div>
+
+        <div class="subtest-grid" id="subtestCards"></div>
+
+        <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:8px 0 24px;">
+          <button class="btn btn-primary btn-lg" id="btnRetry" type="button">↻ Ulangi Ujian (Reset Penuh)</button>
+          <a class="btn btn-secondary btn-lg" href="index.html">← Kembali ke Hub Paket</a>
+        </div>
+
+        <h3 style="margin:0 0 10px;color:var(--primary-dark);">Pembahasan Mendetail Setiap Soal</h3>
+        <div class="filter-row" id="reviewFilters"></div>
+        <div id="reviewContainer"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="confirmModal" class="modal-backdrop hidden">
+    <div class="modal">
+      <h3>Selesaikan Ujian?</h3>
+      <p id="modalText" style="color:var(--muted);margin:0 0 18px;"></p>
+      <div style="display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;">
+        <button class="btn btn-secondary" id="btnCancelModal" type="button">Lanjut Mengerjakan</button>
+        <button class="btn btn-danger" id="btnConfirmFinish" type="button">Ya, Kumpulkan</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const HISTORY_KEY = "cpns_coach_history_v1";
+    const params = new URLSearchParams(window.location.search);
+    const dataFile = params.get("file") || "data/paket-01-skd.json";
+    const pkgId = params.get("id") || dataFile;
+    const startInReview = params.get("mode") === "review";
+
+    let pack = null;
+    let activeQuestions = [];
+    let currentIndex = 0;
+    let answers = {};
+    let doubts = {};
+    let timeLeft = 0;
+    let timerId = null;
+    let participant = "Peserta CPNS";
+    let navCatFilter = "ALL";
+    let reviewFilter = "all";
+    let inExam = false;
+
+    const loadingScreen = document.getElementById("loadingScreen");
+    const introScreen = document.getElementById("introScreen");
+    const examScreen = document.getElementById("examScreen");
+    const resultScreen = document.getElementById("resultScreen");
+    const examMeta = document.getElementById("examMeta");
+    const timerDisplay = document.getElementById("timerDisplay");
+    const confirmModal = document.getElementById("confirmModal");
+
+    function saveResult(score, maxScore, passed) {
+      try {
+        const hist = JSON.parse(localStorage.getItem(HISTORY_KEY)) || {};
+        const prev = hist[pkgId];
+        if (!prev || score > prev.best) {
+          hist[pkgId] = { best: score, max: maxScore, passed, date: new Date().toISOString() };
+        }
+        localStorage.setItem(HISTORY_KEY, JSON.stringify(hist));
+      } catch {}
+    }
+
+    function shuffleArray(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function stopTimer() {
+      if (timerId !== null) { clearInterval(timerId); timerId = null; }
+    }
+
+    function startTimer() {
+      stopTimer();
+      updateTimerUI();
+      timerId = setInterval(() => {
+        timeLeft--;
+        updateTimerUI();
+        if (timeLeft <= 0) { stopTimer(); finishExam(true); }
+      }, 1000);
+    }
+
+    function updateTimerUI() {
+      timerDisplay.textContent = formatTime(Math.max(0, timeLeft));
+      timerDisplay.classList.remove("warning", "danger");
+      if (timeLeft <= 60) timerDisplay.classList.add("danger");
+      else if (timeLeft <= 300) timerDisplay.classList.add("warning");
+    }
+
+    function buildNavFilters() {
+      const cats = ["ALL", ...new Set(pack.questions.map(q => q.category))];
+      const el = document.getElementById("navFilter");
+      el.innerHTML = "";
+      cats.forEach(c => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "nav-chip" + (c === navCatFilter ? " active" : "");
+        b.textContent = c === "ALL" ? "Semua" : c;
+        b.addEventListener("click", () => {
+          navCatFilter = c;
+          el.querySelectorAll(".nav-chip").forEach(x => x.classList.toggle("active", x === b));
+          renderNav();
+        });
+        el.appendChild(b);
+      });
+    }
+
+    function buildReviewFilters() {
+      const cats = [...new Set(pack.questions.map(q => q.category))];
+      const el = document.getElementById("reviewFilters");
+      el.innerHTML = "";
+      const items = [
+        { key: "all", label: "Semua Soal" },
+        { key: "wrong", label: "Salah / Belum Maksimal" },
+        ...cats.map(c => ({ key: c, label: c }))
+      ];
+      items.forEach(it => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "filter-btn" + (reviewFilter === it.key ? " active" : "");
+        b.textContent = it.label;
+        b.addEventListener("click", () => {
+          reviewFilter = it.key;
+          el.querySelectorAll(".filter-btn").forEach(x => x.classList.toggle("active", x === b));
+          renderReview();
+        });
+        el.appendChild(b);
+      });
+    }
+
+    function scoreQuestion(q) {
+      const chosen = answers[q.id];
+      if (!chosen) return 0;
+      if (q.category === "TKP") {
+        const opt = q.options.find(o => o.key === chosen);
+        return opt ? opt.score : 0;
+      }
+      return chosen === q.answer ? 5 : 0;
+    }
+
+    function resetAndStartExam() {
+      stopTimer();
+      participant = document.getElementById("participantName").value.trim() || "Peserta CPNS";
+      const doShuffle = document.getElementById("shuffleToggle").checked;
+      activeQuestions = doShuffle ? shuffleArray(pack.questions) : [...pack.questions];
+      currentIndex = 0;
+      answers = {};
+      doubts = {};
+      navCatFilter = "ALL";
+      timeLeft = pack.durationMin * 60;
+      inExam = true;
+
+      introScreen.classList.add("hidden");
+      resultScreen.classList.add("hidden");
+      examScreen.classList.remove("hidden");
+      examMeta.classList.remove("hidden");
+
+      buildNavFilters();
+      renderQuestion();
+      renderNav();
+      startTimer();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderQuestion() {
+      const q = activeQuestions[currentIndex];
+      document.getElementById("qNumberLabel").textContent = `Soal ${currentIndex + 1} / ${activeQuestions.length}`;
+      const badge = document.getElementById("qCategoryBadge");
+      badge.textContent = q.category;
+      badge.className = `q-badge badge-${q.category}`;
+      document.getElementById("qTopicLabel").textContent = q.topic;
+      document.getElementById("qText").textContent = q.text;
+
+      const statusLabel = document.getElementById("qStatusLabel");
+      if (doubts[q.id]) {
+        statusLabel.textContent = "Ditandai Ragu-Ragu";
+        statusLabel.style.color = "var(--doubt)";
+      } else if (answers[q.id]) {
+        statusLabel.textContent = `Terjawab (${answers[q.id]})`;
+        statusLabel.style.color = "var(--answered)";
+      } else {
+        statusLabel.textContent = "Belum dijawab";
+        statusLabel.style.color = "var(--muted)";
+      }
+
+      const container = document.getElementById("optionsContainer");
+      container.innerHTML = "";
+      q.options.forEach(opt => {
+        const el = document.createElement("div");
+        el.className = "option" + (answers[q.id] === opt.key ? " selected" : "");
+        el.innerHTML = `<span class="option-key">${opt.key}</span><span>${opt.text}</span>`;
+        el.addEventListener("click", () => {
+          answers[q.id] = opt.key;
+          renderQuestion();
+          renderNav();
+        });
+        container.appendChild(el);
+      });
+
+      document.getElementById("btnPrev").disabled = currentIndex === 0;
+      document.getElementById("btnNext").textContent = currentIndex === activeQuestions.length - 1
+        ? "Selesai & Lihat Skor →"
+        : "Simpan & Lanjutkan →";
+      document.getElementById("btnDoubt").textContent = doubts[q.id] ? "Hapus Ragu-Ragu" : "Ragu-Ragu";
+    }
+
+    function renderNav() {
+      const grid = document.getElementById("navGrid");
+      grid.innerHTML = "";
+      let cA = 0, cD = 0, cE = 0;
+
+      activeQuestions.forEach((q, idx) => {
+        if (doubts[q.id]) cD++;
+        else if (answers[q.id]) cA++;
+        else cE++;
+
+        if (navCatFilter !== "ALL" && q.category !== navCatFilter) return;
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "nav-btn";
+        btn.textContent = idx + 1;
+        btn.title = `${q.category} • ${q.topic}`;
+        if (doubts[q.id]) btn.classList.add("doubt");
+        else if (answers[q.id]) btn.classList.add("answered");
+        if (idx === currentIndex) btn.classList.add("current");
+
+        btn.addEventListener("click", () => {
+          currentIndex = idx;
+          renderQuestion();
+          renderNav();
+        });
+        grid.appendChild(btn);
+      });
+
+      document.getElementById("countAnswered").textContent = cA;
+      document.getElementById("countDoubt").textContent = cD;
+      document.getElementById("countEmpty").textContent = cE;
+    }
+
+    function openConfirmModal() {
+      const emptyCount = activeQuestions.filter(q => !answers[q.id]).length;
+      const doubtCount = activeQuestions.filter(q => doubts[q.id]).length;
+      document.getElementById("modalText").textContent = (emptyCount > 0 || doubtCount > 0)
+        ? `Masih ada ${emptyCount} soal belum dijawab dan ${doubtCount} soal ragu-ragu. Yakin ingin mengumpulkan sekarang?`
+        : "Semua soal sudah terjawab. Yakin ingin mengakhiri simulasi dan melihat skor akhir?";
+      confirmModal.classList.remove("hidden");
+    }
+
+    function finishExam(isAuto = false, isReviewOnly = false) {
+      stopTimer();
+      inExam = false;
+      confirmModal.classList.add("hidden");
+      introScreen.classList.add("hidden");
+      examScreen.classList.add("hidden");
+      examMeta.classList.add("hidden");
+      resultScreen.classList.remove("hidden");
+
+      const scoreHero = document.getElementById("scoreHero");
+      const subtestCards = document.getElementById("subtestCards");
+      subtestCards.innerHTML = "";
+
+      if (isReviewOnly) {
+        activeQuestions = [...pack.questions];
+        document.getElementById("resParticipant").textContent = `Mode Baca & Pembahasan Mendetail • ${pack.title}`;
+        document.getElementById("resTotalScore").textContent = `${pack.questions.length} Soal`;
+        const b = document.getElementById("resOverallBadge");
+        b.textContent = pack.type;
+        b.className = "status-pill status-pass";
+        document.getElementById("resSummaryText").textContent = "Pelajari konsep inti, rumus cepat, dan jebakan pada setiap nomor. Klik 'Ulangi Ujian' kapan saja untuk simulasi ber-timer.";
+        reviewFilter = "all";
+        buildReviewFilters();
+        renderReview(true);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+
+      const byCat = {};
+      let totalScore = 0;
+      const maxTotal = activeQuestions.length * 5;
+
+      activeQuestions.forEach(q => {
+        if (!byCat[q.category]) byCat[q.category] = { score: 0, max: 0 };
+        const s = scoreQuestion(q);
+        byCat[q.category].score += s;
+        byCat[q.category].max += 5;
+        totalScore += s;
+      });
+
+      const hasPG = pack.passing && Object.keys(pack.passing).length > 0;
+      let allPassed = true;
+
+      Object.keys(byCat).forEach(cat => {
+        const d = byCat[cat];
+        const pg = hasPG ? pack.passing[cat] : null;
+        const passed = pg === null || d.score >= pg;
+        if (!passed) allPassed = false;
+        const pct = Math.round((d.score / d.max) * 100);
+
+        const card = document.createElement("div");
+        card.className = "subtest-card";
+        card.innerHTML = `
+          <h4>
+            <span>${cat}</span>
+            ${pg !== null
+              ? `<span class="status-pill ${passed ? "status-pass" : "status-fail"}">${passed ? "LULUS PG" : "BELUM PG"}</span>`
+              : `<span class="status-pill status-idle">${pct}%</span>`}
+          </h4>
+          <div style="font-size:1.5rem;font-weight:800;color:var(--primary-dark);">${d.score} <span style="font-size:0.9rem;color:var(--muted);font-weight:500;">/ ${d.max}</span></div>
+          <div class="bar-bg"><div class="bar-fill ${pg !== null ? (passed ? "pass" : "fail") : ""}" style="width:${pct}%"></div></div>
+          <span style="font-size:0.82rem;color:var(--muted);">${pg !== null ? `Ambang batas: ≥ ${pg}` : "Sistem peringkat akhir (bobot 60%)"}</span>
+        `;
+        subtestCards.appendChild(card);
+      });
+
+      saveResult(totalScore, maxTotal, hasPG ? allPassed : true);
+
+      document.getElementById("resParticipant").textContent = `${participant} • ${pack.title}${isAuto ? " (Waktu Habis — Auto Submit)" : ""}`;
+      document.getElementById("resTotalScore").textContent = `${totalScore} / ${maxTotal}`;
+      const badge = document.getElementById("resOverallBadge");
+      if (hasPG) {
+        badge.textContent = allPassed ? "LULUS PASSING GRADE" : "BELUM MEMENUHI PASSING GRADE";
+        badge.className = `status-pill ${allPassed ? "status-pass" : "status-fail"}`;
+        const kontribusi = ((totalScore / 550) * 40).toFixed(2);
+        document.getElementById("resSummaryText").textContent = `Kontribusi SKD (bobot 40%): ${kontribusi} poin. Cek pembahasan mendetail di bawah untuk mengasah kecepatan.`;
+      } else {
+        badge.textContent = "SKB SELESAI";
+        badge.className = "status-pill status-pass";
+        const kontribusi = ((totalScore / maxTotal) * 60).toFixed(2);
+        document.getElementById("resSummaryText").textContent = `Kontribusi SKB (bobot 60%): ${kontribusi} poin. Skor terbaik tersimpan otomatis di Portal Hub.`;
+      }
+
+      reviewFilter = "all";
+      buildReviewFilters();
+      renderReview(false);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderReview(isReviewOnly = false) {
+      const container = document.getElementById("reviewContainer");
+      container.innerHTML = "";
+
+      const filtered = activeQuestions.filter(q => {
+        if (reviewFilter === "wrong") return !isReviewOnly && scoreQuestion(q) < 5;
+        if (reviewFilter === "all") return true;
+        return q.category === reviewFilter;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<p style="color:var(--muted);text-align:center;padding:24px;">Tidak ada soal pada filter ini.</p>`;
+        return;
+      }
+
+      filtered.forEach(q => {
+        const origIdx = activeQuestions.findIndex(x => x.id === q.id);
+        const chosen = answers[q.id];
+        const s = scoreQuestion(q);
+        const cls = isReviewOnly ? "tkp" : (q.category === "TKP" ? "tkp" : (s === 5 ? "ok" : "bad"));
+
+        let keyHtml = "";
+        if (q.category === "TKP") {
+          const list = q.options.map(o => `${o.key}=${o.score}`).join(" • ");
+          keyHtml = isReviewOnly
+            ? `<div><strong>Bobot skor tiap opsi:</strong> ${list}</div>`
+            : `<div><strong>Jawaban Anda:</strong> ${chosen || "Kosong"} (Skor: <strong>${s}/5</strong>) • <strong>Bobot:</strong> ${list}</div>`;
+        } else {
+          const ansOpt = q.options.find(o => o.key === q.answer);
+          keyHtml = isReviewOnly
+            ? `<div><strong>Kunci Jawaban:</strong> ${q.answer}. ${ansOpt ? ansOpt.text : ""}</div>`
+            : `<div><strong>Jawaban Anda:</strong> ${chosen || "Kosong"} • <strong>Kunci:</strong> ${q.answer} (${ansOpt ? ansOpt.text : ""})</div>`;
+        }
+
+        const item = document.createElement("div");
+        item.className = `review-item ${cls}`;
+        item.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
+            <div><strong>No. ${origIdx + 1}</strong> <span class="q-badge badge-${q.category}">${q.category}</span> <span style="font-size:0.84rem;color:var(--muted);">${q.topic}</span></div>
+            ${isReviewOnly ? "" : `<strong style="color:${s === 5 ? "var(--answered)" : (s > 0 ? "var(--primary)" : "var(--danger)")};">+${s} poin</strong>`}
+          </div>
+          <p style="margin:0 0 10px;white-space:pre-line;">${q.text}</p>
+          <div style="font-size:0.88rem;color:var(--muted);display:grid;gap:3px;margin-bottom:6px;">
+            ${q.options.map(o => `<div><strong>${o.key}.</strong> ${o.text}${q.category === "TKP" ? ` <em>(${o.score} poin)</em>` : (o.key === q.answer ? ` <strong style="color:var(--answered);">✓</strong>` : "")}</div>`).join("")}
+          </div>
+          <div class="explain-box">
+            ${keyHtml}
+            <div class="explain-grid">
+              <p style="margin:4px 0 0;"><strong>Pembahasan Mendetail:</strong> ${q.explanation}</p>
+              ${q.trick ? `<div class="tip-line"><strong>Trik / Rumus Cepat:</strong> ${q.trick}</div>` : ""}
+              ${q.trap ? `<div class="trap-line"><strong>Waspada Jebakan:</strong> ${q.trap}</div>` : ""}
+            </div>
+          </div>
+        `;
+        container.appendChild(item);
+      });
+    }
+
+    async function init() {
+      try {
+        const res = await fetch(dataFile);
+        pack = await res.json();
+        document.getElementById("pageTitle").textContent = pack.title;
+        document.getElementById("examTypeBadge").textContent = pack.type;
+        document.getElementById("introTitle").textContent = pack.title;
+        document.getElementById("introDesc").textContent = pack.description;
+
+        const rulesEl = document.getElementById("introRules");
+        const pgInfo = pack.passing && Object.keys(pack.passing).length > 0
+          ? Object.entries(pack.passing).map(([k, v]) => `${k} ≥ ${v}`).join(" • ")
+          : "Tidak ada passing grade per subtes; nilai akhir digabung bobot SKD 40% + SKB 60%.";
+        rulesEl.innerHTML = `
+          <div><strong>Jumlah Soal:</strong> ${pack.questions.length} butir</div>
+          <div><strong>Durasi Waktu:</strong> ${pack.durationMin} menit (auto-submit saat waktu habis)</div>
+          <div><strong>Ambang Batas:</strong> ${pgInfo}</div>
+          <div><strong>Sistem Penilaian:</strong> ${pack.type === "SKD" ? "TWK/TIU benar 5, salah/kosong 0 • TKP skala 1–5, kosong 0" : "Benar 5, salah/kosong 0 (Skor maksimal " + (pack.questions.length * 5) + ")"}</div>
+        `;
+
+        loadingScreen.classList.add("hidden");
+        if (startInReview) {
+          finishExam(false, true);
+        } else {
+          introScreen.classList.remove("hidden");
+        }
+      } catch (e) {
+        loadingScreen.innerHTML = `<strong style="color:var(--danger);">Gagal memuat file paket soal (<code>${dataFile}</code>).</strong><p style="color:var(--muted);">Pastikan file di-host di GitHub Pages atau server lokal.</p><a class="btn btn-secondary" href="index.html">Kembali ke Hub</a>`;
+      }
+    }
+
+    document.getElementById("btnStart").addEventListener("click", resetAndStartExam);
+    document.getElementById("btnOpenReviewDirect").addEventListener("click", () => finishExam(false, true));
+    document.getElementById("btnRetry").addEventListener("click", resetAndStartExam);
+    document.getElementById("btnPrev").addEventListener("click", () => {
+      if (currentIndex > 0) { currentIndex--; renderQuestion(); renderNav(); }
+    });
+    document.getElementById("btnNext").addEventListener("click", () => {
+      if (currentIndex < activeQuestions.length - 1) { currentIndex++; renderQuestion(); renderNav(); }
+      else openConfirmModal();
+    });
+    document.getElementById("btnDoubt").addEventListener("click", () => {
+      const q = activeQuestions[currentIndex];
+      if (doubts[q.id]) delete doubts[q.id]; else doubts[q.id] = true;
+      renderQuestion(); renderNav();
+    });
+    document.getElementById("btnFinishTop").addEventListener("click", openConfirmModal);
+    document.getElementById("btnCancelModal").addEventListener("click", () => confirmModal.classList.add("hidden"));
+    document.getElementById("btnConfirmFinish").addEventListener("click", () => finishExam(false));
+
+    document.addEventListener("keydown", (e) => {
+      if (!inExam || !confirmModal.classList.contains("hidden")) return;
+      const key = e.key.toUpperCase();
+      if (["A", "B", "C", "D", "E"].includes(key)) {
+        const q = activeQuestions[currentIndex];
+        answers[q.id] = key;
+        renderQuestion(); renderNav();
+      } else if (e.key === "ArrowRight") {
+        if (currentIndex < activeQuestions.length - 1) { currentIndex++; renderQuestion(); renderNav(); }
+      } else if (e.key === "ArrowLeft") {
+        if (currentIndex > 0) { currentIndex--; renderQuestion(); renderNav(); }
+      } else if (key === "R") {
+        const q = activeQuestions[currentIndex];
+        if (doubts[q.id]) delete doubts[q.id]; else doubts[q.id] = true;
+        renderQuestion(); renderNav();
+      }
+    });
+
+    init();
+  </script>
+</body>
+</html>
